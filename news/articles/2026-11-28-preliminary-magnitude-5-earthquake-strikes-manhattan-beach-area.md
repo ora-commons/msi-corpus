@@ -51,12 +51,14 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
+  - Associated Press
   - The Guardian
   outlet_classes:
   - national_daily
-  highest_reliability_tier: 2
+  - wire
+  highest_reliability_tier: 1
   has_originating: true
   has_primary_document: false
 figures_aggregate:
@@ -231,3 +233,10 @@ An accompanying photograph showed a surfer catching a wave in Manhattan Beach on
 **Publication date:** 2026-11-28
 **Title:** Magnitude 5 earthquake hits Los Angeles area
 **URL:** https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake
+
+### src_late_de7a816d8c34e01d — Associated Press, wire, Tier 1, originating
+**Author:** Jessica Hill
+**Publication date:** 2026-11-28
+**Title:** A 5 magnitude earthquake hits California, USGS says
+**URL:** https://apnews.com/article/earthquake-california-manhattan-beach-460c69c2bd9ad3c3dc5a6de449a80d25
+**Added after publication:** true
