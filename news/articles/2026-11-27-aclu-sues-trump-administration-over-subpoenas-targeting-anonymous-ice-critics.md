@@ -62,7 +62,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -238,3 +238,10 @@ Chief Judge James Boasberg ordered the case unsealed Wednesday. He scheduled a J
 **Publication date:** 2026-11-27
 **Title:** ACLU seeks to stop Trump administration efforts to unmask ICE critics
 **URL:** https://apnews.com/article/trump-aclu-anonymous-ice-critics-social-media-5f2b57cdfd67d92b8eb6b810ca2607a0
+
+### src_late_b6d11add6dede235 — Associated Press, wire, Tier 1, originating
+**Author:** Michael Kunzelman, Associated Press
+**Publication date:** 2026-11-28
+**Title:** ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media
+**URL:** https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media
+**Added after publication:** true
