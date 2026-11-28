@@ -55,7 +55,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -230,3 +230,10 @@ In Middletown, where the Army stockpile was held, residents knew about the plans
 **Publication date:** 2026-11-28
 **Title:** EPA releases results of tests in SE Iowa following detonation
 **URL:** https://apnews.com/article/iowa-lead-detonation-epa-5a6f4ba4bfe9fe792a948db90cd299fb
+
+### src_late_7a8cd2d5cf0d2756 — Associated Press, wire, Tier 1, originating
+**Author:** Associated Press
+**Publication date:** 2026-11-28
+**Title:** EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa
+**URL:** https://www.pbs.org/newshour/nation/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa
+**Added after publication:** true
