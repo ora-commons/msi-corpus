@@ -30,7 +30,8 @@ primary_themes:
 topic_tags:
 - science and technology
 - international relations
-storyline_nexus: []
+storyline_nexus:
+- foreign-astronauts-on-china-s-tiangong-space-station
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -156,6 +157,7 @@ related_stories:
   relation: related
   strength: 0.871
 ---
+
 ## China launches Pakistan’s first astronaut to Tiangong station
 
 **Subtype:** fact

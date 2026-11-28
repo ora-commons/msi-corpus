@@ -31,7 +31,8 @@ primary_themes:
 - China and United States lunar programs
 topic_tags:
 - international relations
-storyline_nexus: []
+storyline_nexus:
+- foreign-astronauts-on-china-s-tiangong-space-station
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -152,6 +153,7 @@ cross_article_links:
 draft: false
 related_stories: []
 ---
+
 ## China readies Shenzhou 24 for first flight with a foreign astronaut
 
 **Subtype:** fact
