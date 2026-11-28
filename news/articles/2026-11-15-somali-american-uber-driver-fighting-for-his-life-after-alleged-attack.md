@@ -29,7 +29,8 @@ topic_tags:
 - transport
 - politics
 - religion
-storyline_nexus: []
+storyline_nexus:
+- criminal-case-over-the-assault-on-somali-american-uber-driver-mohamed-yu
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -150,6 +151,7 @@ cross_article_links:
 draft: false
 related_stories: []
 ---
+
 ## Somali-American Uber driver fighting for his life after alleged attack
 
 **Subtype:** fact

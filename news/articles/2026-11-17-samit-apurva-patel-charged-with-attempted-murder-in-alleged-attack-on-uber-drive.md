@@ -35,7 +35,8 @@ topic_tags:
 - transport
 - law
 - prosecution
-storyline_nexus: []
+storyline_nexus:
+- criminal-case-over-the-assault-on-somali-american-uber-driver-mohamed-yu
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -161,6 +162,7 @@ related_stories:
   relation: related
   strength: 0.7768
 ---
+
 ## Samit Apurva Patel charged with attempted murder in alleged attack on Uber driver
 
 **Subtype:** fact
