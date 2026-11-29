@@ -220,6 +220,8 @@ related_stories:
   publish_date: '2026-05-05'
   relation: related
   strength: 0.7615
+analyses:
+- '2026-11-29-kim-s-wildfire-fund-guarantees-coverage-while-leaving-its-financing-unsettled'
 ---
 ## Jane Kim proposes public fund for California wildfire insurance
 
@@ -272,3 +274,8 @@ Kim has said she will explore requiring insurers to contribute to starting capit
 **Publication date:** 2026-11-29
 **Title:** California's new insurance commissioner could reshape wildfire insurance
 **URL:** https://apnews.com/article/california-wildfires-insurance-commissioner-jane-kim-public-86bc25398378433a0d5c5690f127e84a
+
+---
+
+<!-- analysis-link:2026-11-29-kim-s-wildfire-fund-guarantees-coverage-while-leaving-its-financing-unsettled -->
+**Going deeper:** [Read MSI's analysis of California's proposed public wildfire insurance fund →](/analyses/2026-11-29-kim-s-wildfire-fund-guarantees-coverage-while-leaving-its-financing-unsettled)

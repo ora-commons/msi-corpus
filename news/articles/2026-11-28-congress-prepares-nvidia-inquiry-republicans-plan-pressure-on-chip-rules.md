@@ -216,6 +216,8 @@ related_stories:
   publish_date: '2026-11-24'
   relation: related
   strength: 0.792
+analyses:
+- '2026-11-28-congressional-hearings-test-trump-s-nvidia-ties-as-voter-skepticism-hardens'
 ---
 ## Congress prepares Nvidia inquiry; Republicans plan pressure on chip rules
 
@@ -264,3 +266,8 @@ MSI previously reported that President Donald Trump's push to restore Huang had 
 **Publication date:** 2026-11-28
 **Title:** The High Political Cost of Trump’s Loyalty to Jensen Huang
 **URL:** https://www.wsj.com/politics/policy/the-high-political-cost-of-trumps-loyalty-to-jensen-huang-7f0327db
+
+---
+
+<!-- analysis-link:2026-11-28-congressional-hearings-test-trump-s-nvidia-ties-as-voter-skepticism-hardens -->
+**Going deeper:** [Read MSI's analysis of Trump’s Nvidia ties and AI governance →](/analyses/2026-11-28-congressional-hearings-test-trump-s-nvidia-ties-as-voter-skepticism-hardens)

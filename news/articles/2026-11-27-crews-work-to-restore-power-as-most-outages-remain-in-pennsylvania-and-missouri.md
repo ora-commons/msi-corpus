@@ -210,6 +210,8 @@ related_stories:
   publish_date: '2026-11-25'
   relation: related
   strength: 0.6794
+analyses:
+- '2026-11-27-utility-crews-likely-restore-most-storm-hit-outages-before-sunday'
 ---
 ## Crews work to restore power as most outages remain in Pennsylvania and Missouri
 
@@ -255,3 +257,8 @@ A U.S. official told PBS NewsHour that hackers breached the Air Force's cloud co
 **Publication date:** 2026-11-27
 **Title:** News Wrap: Crews work to restore power for thousands after Thanksgiving storm
 **URL:** https://www.pbs.org/newshour/show/news-wrap-crews-work-to-restore-power-for-thousands-after-thanksgiving-storm
+
+---
+
+<!-- analysis-link:2026-11-27-utility-crews-likely-restore-most-storm-hit-outages-before-sunday -->
+**Going deeper:** [Read MSI's analysis of post-Thanksgiving storm restoration odds →](/analyses/2026-11-27-utility-crews-likely-restore-most-storm-hit-outages-before-sunday)
