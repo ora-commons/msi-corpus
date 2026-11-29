@@ -157,6 +157,8 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories: []
+analyses:
+- '2026-11-29-wilson-s-coalition-confronts-treaty-upper-house-and-delivery-bottlenecks-in-vict'
 ---
 ## Wilson-led Coalition outlines Victorian priorities after election win
 
@@ -196,3 +198,8 @@ Wilson, who held the shadow treasury portfolio before the election, has previous
 **Publication date:** 2026-11-29
 **Title:** Coffee, office and photos with the police commissioner: Jess Wilson ‘straight to work’ after Victorian election win
 **URL:** https://www.theguardian.com/australia-news/2026/nov/29/coffee-office-and-photos-with-the-police-commissioner-jess-wilson-straight-to-work-after-victorian-election-win
+
+---
+
+<!-- analysis-link:2026-11-29-wilson-s-coalition-confronts-treaty-upper-house-and-delivery-bottlenecks-in-vict -->
+**Going deeper:** [Read MSI's analysis of Victoria’s 100-day implementation bottlenecks →](/analyses/2026-11-29-wilson-s-coalition-confronts-treaty-upper-house-and-delivery-bottlenecks-in-vict)
