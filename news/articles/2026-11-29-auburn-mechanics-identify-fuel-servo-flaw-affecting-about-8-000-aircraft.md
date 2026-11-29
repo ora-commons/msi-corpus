@@ -64,7 +64,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - The Wall Street Journal
   outlet_classes:
@@ -244,3 +244,10 @@ A few weeks after the crash, Applin accepted an offer from an instructor on Aubu
 **Publication date:** 2026-11-29
 **Title:** The Blue Goo Causing Flight School Planes to Lose Power in Midair
 **URL:** https://www.wsj.com/business/airlines/blue-goo-flight-school-plane-crash-c458f272
+
+### src_late_eaae0ef05d4ffc17 — The Wall Street Journal, national_daily, Tier 1, originating
+**Author:** Emma Tucker
+**Publication date:** 2026-11-29
+**Title:** How Flight-School Mechanics Exposed an Aviation Safety Flaw
+**URL:** https://www.wsj.com/articles/how-flight-school-mechanics-exposed-an-aviation-safety-flaw-ff170f36
+**Added after publication:** true
