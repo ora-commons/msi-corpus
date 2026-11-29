@@ -205,6 +205,8 @@ related_stories:
   publish_date: '2026-04-24'
   relation: related
   strength: 0.7249
+analyses:
+- '2026-11-27-eu-leaders-carrying-a-majority-backed-ukraine-loan-into-a-year-end-deadline'
 ---
 ## EU leaders leave Ukraine loan unresolved after budget talks stall
 
@@ -257,3 +259,8 @@ As [MSI previously reported](/articles/2026-10-21-eu-leaders-seek-ukraine-fundin
 **Publication date:** 2026-11-27
 **Title:** A Ukraine loan is in limbo after EU budget talks stall. Leaders will try again
 **URL:** https://www.pbs.org/newshour/world/a-ukraine-loan-is-in-limbo-after-eu-budget-talks-stall-leaders-will-try-again
+
+---
+
+<!-- analysis-link:2026-11-27-eu-leaders-carrying-a-majority-backed-ukraine-loan-into-a-year-end-deadline -->
+**Going deeper:** [Read MSI's analysis of the EU budget-and-loan standoff →](/analyses/2026-11-27-eu-leaders-carrying-a-majority-backed-ukraine-loan-into-a-year-end-deadline)

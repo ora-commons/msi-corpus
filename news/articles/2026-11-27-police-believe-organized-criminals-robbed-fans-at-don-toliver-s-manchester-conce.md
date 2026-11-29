@@ -173,6 +173,8 @@ related_stories:
   publish_date: '2026-11-23'
   relation: related
   strength: 0.8014
+analyses:
+- '2026-11-27-police-inquiry-tests-link-between-substance-release-and-manchester-concert-robbe'
 ---
 ## Police believe organized criminals robbed fans at Don Toliver's Manchester concert
 
@@ -218,3 +220,8 @@ Earlier MSI coverage documented the initial evacuation and medical response: [a 
 **Publication date:** 2026-11-27
 **Title:** Police suspect criminals robbed fans at Manchester gig disrupted by ‘unknown substance’
 **URL:** https://www.theguardian.com/uk-news/2026/nov/27/police-believe-criminals-carried-out-robberies-during-don-toliver-manchester-gig-unknown-substance
+
+---
+
+<!-- analysis-link:2026-11-27-police-inquiry-tests-link-between-substance-release-and-manchester-concert-robbe -->
+**Going deeper:** [Read MSI's analysis of the Manchester concert robbery inquiry →](/analyses/2026-11-27-police-inquiry-tests-link-between-substance-release-and-manchester-concert-robbe)
