@@ -210,6 +210,8 @@ related_stories:
   publish_date: '2026-07-20'
   relation: related
   strength: 0.6953
+analyses:
+- '2026-11-27-u-s-blockade-enforcement-concentrates-immediate-costs-in-merchant-shipping'
 ---
 ## U.S. military disables another ship attempting to break Iran blockade
 
@@ -264,3 +266,8 @@ Earlier, [MSI reported that U.S. forces disabled the Palau-flagged M/T Settebell
 **Title:** U.S. military says it disabled another ship that tried to breach naval blockade on Iranian ports
 **URL:** https://www.pbs.org/newshour/world/u-s-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports
 **Added after publication:** true
+
+---
+
+<!-- analysis-link:2026-11-27-u-s-blockade-enforcement-concentrates-immediate-costs-in-merchant-shipping -->
+**Going deeper:** [Read MSI's analysis of the Iran blockade's stakeholder map →](/analyses/2026-11-27-u-s-blockade-enforcement-concentrates-immediate-costs-in-merchant-shipping)
