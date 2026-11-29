@@ -29,7 +29,8 @@ primary_themes:
 - hormone therapy safety
 topic_tags:
 - health
-storyline_nexus: []
+storyline_nexus:
+- menopause-hormone-therapy-policy-in-the-united-states
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -190,6 +191,7 @@ related_stories:
   relation: related
   strength: 0.6716
 ---
+
 ## FDA again removes black-box warnings from three more menopause patches
 
 **Subtype:** fact

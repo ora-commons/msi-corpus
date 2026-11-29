@@ -30,7 +30,8 @@ primary_themes:
 - Drug safety and supply
 topic_tags:
 - health
-storyline_nexus: []
+storyline_nexus:
+- menopause-hormone-therapy-policy-in-the-united-states
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -172,6 +173,7 @@ related_stories:
   relation: related
   strength: 0.6687
 ---
+
 ## Leading OB-GYN group updates menopause guidance for first time in 12 years
 
 **Subtype:** fact
