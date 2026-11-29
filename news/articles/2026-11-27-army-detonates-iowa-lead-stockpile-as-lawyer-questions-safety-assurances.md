@@ -196,6 +196,8 @@ related_stories:
   publish_date: '2026-11-25'
   relation: related
   strength: 0.8041
+analyses:
+- '2026-11-27-donziger-s-iowa-account-exposes-an-early-assurance-evidence-gap'
 ---
 ## Army detonates Iowa lead stockpile as lawyer questions safety assurances
 
@@ -258,3 +260,8 @@ Donziger called the Iowa situation a metaphor for much of what he said was wrong
 **Publication date:** 2026-11-27
 **Title:** The US army just detonated a poison bomb over Iowa | Steven Donziger
 **URL:** https://www.theguardian.com/commentisfree/2026/nov/27/army-lead-poison-bomb-iowa
+
+---
+
+<!-- analysis-link:2026-11-27-donziger-s-iowa-account-exposes-an-early-assurance-evidence-gap -->
+**Going deeper:** [Read MSI's analysis of Iowa blast safety assurances →](/analyses/2026-11-27-donziger-s-iowa-account-exposes-an-early-assurance-evidence-gap)
