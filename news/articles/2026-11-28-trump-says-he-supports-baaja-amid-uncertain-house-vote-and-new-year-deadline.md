@@ -203,6 +203,8 @@ related_stories:
   publish_date: '2026-11-16'
   relation: related
   strength: 0.7727
+analyses:
+- '2026-11-28-baaja-s-house-vote-collides-with-a-new-year-deadline-and-slow-transmission-build'
 ---
 ## Trump says he supports BAAJA amid uncertain House vote and new-year deadline
 
@@ -266,3 +268,8 @@ Trump has said he supports the permitting reform effort, and the measure should 
 **Publication date:** 2026-11-28
 **Title:** What the federal bill to speed up energy projects would mean for you
 **URL:** https://www.newsfromthestates.com/article/what-federal-bill-speed-energy-projects-would-mean-you
+
+---
+
+<!-- analysis-link:2026-11-28-baaja-s-house-vote-collides-with-a-new-year-deadline-and-slow-transmission-build -->
+**Going deeper:** [Read MSI's analysis of BAAJA's House vote and expiration deadline →](/analyses/2026-11-28-baaja-s-house-vote-collides-with-a-new-year-deadline-and-slow-transmission-build)

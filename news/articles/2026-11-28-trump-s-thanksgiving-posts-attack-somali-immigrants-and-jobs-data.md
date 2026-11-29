@@ -209,6 +209,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-11-28-congress-faces-fixed-deadlines-as-tariff-timing-stays-unknown'
 ---
 ## Trump's Thanksgiving posts attack Somali immigrants and jobs data
 
@@ -250,3 +252,8 @@ For the period between Thanksgiving and the holidays, the immediate agenda combi
 **Publication date:** 2026-11-28
 **Title:** Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list
 **URL:** https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list
+
+---
+
+<!-- analysis-link:2026-11-28-congress-faces-fixed-deadlines-as-tariff-timing-stays-unknown -->
+**Going deeper:** [Read MSI's analysis of tariff timing and congressional deadlines →](/analyses/2026-11-28-congress-faces-fixed-deadlines-as-tariff-timing-stays-unknown)
