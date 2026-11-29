@@ -69,7 +69,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -269,3 +269,10 @@ Adam Winkler, a law professor at the University of California, Los Angeles, ques
 **Publication date:** 2026-11-28
 **Title:** Supreme Court will decide if assault weapons bans violate the Constitution
 **URL:** https://apnews.com/article/supreme-court-assault-weapons-ar15-semiautomatic-bans-769ef245e755e5999d220a74253ff3d6
+
+### src_late_1a1dee86a60b5fcc — Associated Press, wire, Tier 1, originating
+**Author:** Lindsay Whitehurst, Associated Press
+**Publication date:** 2026-11-28
+**Title:** The Supreme Court will decide whether assault weapons bans violate the Second Amendment
+**URL:** https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment
+**Added after publication:** true
