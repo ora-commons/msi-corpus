@@ -63,7 +63,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - The Wall Street Journal
   outlet_classes:
@@ -261,3 +261,10 @@ The changes also threaten a rural health system in southeastern Iowa that relies
 **Publication date:** 2026-11-29
 **Title:** Immigration Crackdown Is Choking Off the White-Collar Worker Pipeline
 **URL:** https://www.wsj.com/politics/policy/immigration-crackdown-is-choking-off-the-white-collar-worker-pipeline-02627df8
+
+### src_late_ca212f2673297371 — The Wall Street Journal, national_daily, Tier 1, originating
+**Author:** WSJ Staff
+**Publication date:** 2026-11-29
+**Title:** Trump’s Immigration Crackdown Is Choking Off a White-Collar Talent Pipeline
+**URL:** https://www.wsj.com/articles/trumps-immigration-crackdown-is-choking-off-a-white-collar-talent-pipeline-dbcd5729
+**Added after publication:** true

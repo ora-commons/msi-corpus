@@ -58,7 +58,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -242,3 +242,10 @@ Separately, FRED's [advance retail sales series](https://fred.stlouisfed.org/ser
 **Publication date:** 2026-11-28
 **Title:** US retailers rang up billions in Black Friday sales
 **URL:** https://apnews.com/article/black-friday-shopping-spending-data-202af21d2cc7899131eaf7ecbf171b1b
+
+### src_late_4061b295f0e02c94 — Associated Press, wire, Tier 1, originating
+**Author:** Kaitlyn Huamani, Associated Press
+**Publication date:** 2026-11-29
+**Title:** U.S. shoppers spent billions on Black Friday while seeking wide-ranging deals
+**URL:** https://www.pbs.org/newshour/economy/u-s-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals
+**Added after publication:** true
