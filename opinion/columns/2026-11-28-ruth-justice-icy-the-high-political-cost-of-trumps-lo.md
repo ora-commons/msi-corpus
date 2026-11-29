@@ -1,7 +1,9 @@
 ---
 headline: Trump Owns the Stock, Takes the Money, Makes the Rules
 publish_date: '2026-11-28'
-lede: Donald Trump owns Nvidia stock worth $83 million, took $25 million for his White House ballroom and $1 million for his second inauguration, and then approved the chip deals Jensen Huang asked him for.
+lede: Donald Trump owns Nvidia stock worth $83 million, took $25 million for his White
+  House ballroom and $1 million for his second inauguration, and then approved the
+  chip deals Jensen Huang asked him for.
 pen_name: ruth-justice
 primary_entities:
 - Donald Trump
@@ -47,7 +49,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -68,7 +71,28 @@ cross_article_links:
   strength: 0.2671
   confidence: high
 draft: false
+image:
+  url: /cartoons/trump-owns-the-stock-takes-the-money-makes-the-rules.png
+  alt: 'Editorial cartoon by Hector Rentier: Trump Owns the Stock, Takes the Money,
+    Makes the Rules'
+  caption: He owns the stock. Then he approves the deals.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-11-28T22:04:56-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:google/gemini-3.1-flash-image
+  ai_prompt: 'Square, single-panel Nast-style wood engraving with dense black cross-hatching,
+    carved white highlights, and exactly one sepia accent (#6B4226). Donald Trump
+    sits centrally behind a broad White House '
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-11-28-hector-paired-with-2026-11-28-ruth-justice-icy-the-high-political-cost-of-trumps-lo
 ---
+
+![Editorial cartoon by Hector Rentier: Trump Owns the Stock, Takes the Money, Makes the Rules](/cartoons/trump-owns-the-stock-takes-the-money-makes-the-rules.png)
+*He owns the stock. Then he approves the deals.*
 
 Donald Trump owns Nvidia stock worth $83 million, took $25 million for his White House ballroom and $1 million for his second inauguration, and then approved the chip deals Jensen Huang asked him for.
 

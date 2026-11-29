@@ -44,7 +44,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -65,7 +66,29 @@ cross_article_links:
   strength: 0.8137
   confidence: high
 draft: false
+image:
+  url: /cartoons/senate-voted-to-strip-rural-communities-of-their-right-to.png
+  alt: 'Editorial cartoon by Hector Rentier: Senate Voted to Strip Rural Communities
+    of Their Right to Say No'
+  caption: 'Faster projects, less local standing: the Senate chose speed over rural
+    consent.'
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-11-28T22:03:34-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:google/gemini-3.1-flash-image
+  ai_prompt: 'Square 1:1, unbordered single panel in dense Nast-style wood engraving:
+    heavy cross-hatch, strong black masses, carved white highlights, and exactly one
+    restrained sepia accent (#6B4226) on the folded'
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-11-28-hector-paired-with-2026-11-28-mark-paulson-cluster_states_newsroom_2026-11-28_article-what-federal-bill-speed
 ---
+
+![Editorial cartoon by Hector Rentier: Senate Voted to Strip Rural Communities of Their Right to Say No](/cartoons/senate-voted-to-strip-rural-communities-of-their-right-to.png)
+*Faster projects, less local standing: the Senate chose speed over rural consent.*
 
 The Senate voted to strip rural communities of their right to say no.
 
