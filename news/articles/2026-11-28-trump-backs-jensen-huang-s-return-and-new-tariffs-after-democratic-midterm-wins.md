@@ -59,7 +59,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -257,3 +257,10 @@ On Thanksgiving, Trump accused the Commerce Department of releasing a “fake”
 **Publication date:** 2026-11-28
 **Title:** Trump doubles down on tariffs and tech billionaires
 **URL:** https://apnews.com/article/trump-huang-nvidia-midterms-tariffs-unpopular-billionaires-89678e61440def22506dff48bcdee301
+
+### src_late_8d9e8ef60ce0ec83 — Associated Press, wire, Tier 1, originating
+**Author:** Josh Boak, Associated Press
+**Publication date:** 2026-11-28
+**Title:** Voters delivered a rebuke. But Trump is sticking to his agenda
+**URL:** https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda
+**Added after publication:** true
