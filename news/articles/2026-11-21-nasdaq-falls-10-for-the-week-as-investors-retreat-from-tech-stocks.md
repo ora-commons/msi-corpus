@@ -27,7 +27,8 @@ primary_themes:
 - retirement savings exposure
 topic_tags:
 - economy
-storyline_nexus: []
+storyline_nexus:
+- the-tech-led-stock-market-slump
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -200,6 +201,7 @@ related_stories:
   relation: related
   strength: 0.6803
 ---
+
 ## Nasdaq falls 10% for the week as investors retreat from tech stocks
 
 **Subtype:** fact

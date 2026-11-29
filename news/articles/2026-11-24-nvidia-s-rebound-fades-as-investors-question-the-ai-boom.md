@@ -35,6 +35,7 @@ topic_tags:
 storyline_nexus:
 - trump-administration-ties-to-jensen-huang-and-nvidia
 - nvidia-leadership-transition-and-congressional-testimony
+- the-tech-led-stock-market-slump
 storyline_continuity:
   decision: direct
   selected_prior_ids:
@@ -215,6 +216,7 @@ image:
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
 ---
+
 ## Nvidia's rebound fades as investors question the AI boom
 
 **Subtype:** fact

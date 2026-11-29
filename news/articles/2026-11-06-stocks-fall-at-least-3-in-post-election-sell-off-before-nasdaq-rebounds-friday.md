@@ -40,7 +40,8 @@ topic_tags:
 - artificial intelligence
 - economy
 - election
-storyline_nexus: []
+storyline_nexus:
+- the-tech-led-stock-market-slump
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -213,6 +214,7 @@ related_stories:
   relation: related
   strength: 0.6916
 ---
+
 ## Stocks fall at least 3% in post-election sell-off before NASDAQ rebounds Friday
 
 **Subtype:** fact
