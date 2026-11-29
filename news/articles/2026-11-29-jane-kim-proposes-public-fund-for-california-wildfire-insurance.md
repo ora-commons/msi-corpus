@@ -72,7 +72,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -274,6 +274,13 @@ Kim has said she will explore requiring insurers to contribute to starting capit
 **Publication date:** 2026-11-29
 **Title:** California's new insurance commissioner could reshape wildfire insurance
 **URL:** https://apnews.com/article/california-wildfires-insurance-commissioner-jane-kim-public-86bc25398378433a0d5c5690f127e84a
+
+### src_late_2b8d926bf4cbd78e — Associated Press, wire, Tier 1, originating
+**Author:** Jaimie Ding, Associated Press
+**Publication date:** 2026-11-29
+**Title:** New California insurance commissioner has a bold plan for state-run wildfire insurance
+**URL:** https://www.pbs.org/newshour/nation/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance
+**Added after publication:** true
 
 ---
 
