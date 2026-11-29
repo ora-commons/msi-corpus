@@ -206,6 +206,8 @@ related_stories:
   publish_date: '2026-04-16'
   relation: related
   strength: 0.6613
+analyses:
+- '2026-11-28-donor-pullbacks-compound-hunger-risks-where-access-is-already-constrained'
 ---
 ## UN food agencies warn that hunger will worsen in 16 countries
 
@@ -253,3 +255,8 @@ Bechdol said the predictability of funding mattered as much as the amount becaus
 **Publication date:** 2026-11-28
 **Title:** UN warns hunger will deepen in the Middle East as war, fuel costs and aid cuts collide
 **URL:** https://www.pbs.org/newshour/world/un-warns-hunger-will-deepen-in-the-middle-east-as-war-fuel-costs-and-aid-cuts-collide
+
+---
+
+<!-- analysis-link:2026-11-28-donor-pullbacks-compound-hunger-risks-where-access-is-already-constrained -->
+**Going deeper:** [Read MSI's analysis of donor pullbacks, conflict and access →](/analyses/2026-11-28-donor-pullbacks-compound-hunger-risks-where-access-is-already-constrained)

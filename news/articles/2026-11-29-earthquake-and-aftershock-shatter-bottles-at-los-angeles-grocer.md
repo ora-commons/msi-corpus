@@ -175,6 +175,8 @@ related_stories:
   publish_date: '2026-11-28'
   relation: related
   strength: 0.709
+analyses:
+- '2026-11-29-boccato-s-unprotected-shelves-turn-an-earthquake-and-an-aftershock-into-about-45'
 ---
 ## Earthquake and aftershock shatter bottles at Los Angeles grocer
 
@@ -215,3 +217,8 @@ Herron said he could not remember a quake like this one since the 1994 Northridg
 **Publication date:** 2026-11-29
 **Title:** 'We lost a lot': Thousands of dollars of wine shatters on shop floor in LA earthquake
 **URL:** https://www.bbc.co.uk/news/articles/cr8684v6p73wo
+
+---
+
+<!-- analysis-link:2026-11-29-boccato-s-unprotected-shelves-turn-an-earthquake-and-an-aftershock-into-about-45 -->
+**Going deeper:** [Read MSI's analysis of earthquake shelf fragility at Boccato's →](/analyses/2026-11-29-boccato-s-unprotected-shelves-turn-an-earthquake-and-an-aftershock-into-about-45)
