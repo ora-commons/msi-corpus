@@ -64,7 +64,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -245,3 +245,10 @@ The woman involved in the affair was an executive at Megaspeed, a Singapore-base
 **Publication date:** 2026-11-30
 **Title:** US issues new warning to American companies about risks in China
 **URL:** https://apnews.com/article/us-china-nvidia-huang-15c8a251dd64e1de31eb6e3f72e9b8a0
+
+### src_late_9cfbaec92b160c40 — Associated Press, wire, Tier 1, originating
+**Author:** Matthew Lee, Associated Press
+**Publication date:** 2026-11-30
+**Title:** Trump administration issues new warning to U.S. companies about risks in China
+**URL:** https://www.pbs.org/newshour/politics/trump-administration-issues-new-warning-to-u-s-companies-about-risks-in-china
+**Added after publication:** true
