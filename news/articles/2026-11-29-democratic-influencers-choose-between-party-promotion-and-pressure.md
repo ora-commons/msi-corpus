@@ -54,7 +54,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -250,3 +250,10 @@ Tharp said: “You’re going to have some folks switching sides and going rogue
 **Publication date:** 2026-11-29
 **Title:** Left-wing creators consider how to champion Democrats and challenge them
 **URL:** https://apnews.com/article/democratic-influencers-creators-midterms-congress-dnc-af01ba6bb5a024356aad33511c5d0e77
+
+### src_late_1c03e6dfd0f0cbb3 — Associated Press, wire, Tier 1, originating
+**Author:** Ali Swenson, Associated Press
+**Publication date:** 2026-11-30
+**Title:** After midterm wins, left-wing creators consider how to champion and challenge Democrats
+**URL:** https://www.pbs.org/newshour/politics/after-midterm-wins-left-wing-creators-consider-how-to-champion-and-challenge-democrats
+**Added after publication:** true
