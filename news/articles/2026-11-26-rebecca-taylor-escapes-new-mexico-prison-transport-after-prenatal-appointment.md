@@ -27,7 +27,8 @@ primary_themes:
 - pregnancy-related custody decisions
 topic_tags:
 - law enforcement
-storyline_nexus: []
+storyline_nexus:
+- search-for-escaped-new-mexico-inmate-rebecca-taylor
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -148,6 +149,7 @@ cross_article_links:
 draft: false
 related_stories: []
 ---
+
 ## Rebecca Taylor escapes New Mexico prison transport after prenatal appointment
 
 **Subtype:** fact

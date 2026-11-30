@@ -11,7 +11,8 @@ topic_tags:
 - crime
 - law enforcement
 - judiciary
-storyline_nexus: []
+storyline_nexus:
+- search-for-escaped-new-mexico-inmate-rebecca-taylor
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -62,6 +63,7 @@ related_stories:
   relation: related
   strength: 0.6554
 ---
+
 ## New Mexico Corrections Department investigates transport escape by pregnant inmate
 
 **Subtype:** fact
