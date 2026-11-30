@@ -50,7 +50,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -183,3 +183,10 @@ The FDIC estimated that United Fidelity’s failure would cost the agency’s De
 **Publication date:** 2026-11-28
 **Title:** US shuts United Fidelity Bank in biggest bank failure since 2024
 **URL:** https://apnews.com/article/united-fidelity-bank-a01d066d778855d919761cc77e1b0b00
+
+### src_late_369581e3bcb08612 — Associated Press, wire, Tier 1, originating
+**Author:** The Associated Press
+**Publication date:** 2026-11-29
+**Title:** Regulador interviene United Fidelity Bank; es la mayor quiebra bancaria de EEUU desde 2024
+**URL:** https://apnews.com/article/eeuu-banco-quiebra-united-fidelity-bank-fdic-241c4cb1ed6ec99f68b2ce02aa650a36
+**Added after publication:** true
