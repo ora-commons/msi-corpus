@@ -2,8 +2,16 @@
 headline: Congo suspends cobalt exports from all mining operations
 secondary_headline: Congo accounts for roughly 75% of global cobalt supply
 publish_date: '2026-11-30'
-lede: Congo's mineral regulator has suspended all cobalt exports from mining operations beginning November 30, 2026, the authority said. The temporary ban covers industrial, semi-industrial, small-scale and artisanal operations and will remain in place until further notice. Congo is the world's biggest producer of the metal, accounting for roughly 75% of global supply.
-nut_graf: The export halt could affect global cobalt supplies and prices. Congo accounts for roughly 75% of global supply, and its regulator attributed the suspension to a persistent 2026 price decline linked to reduced global consumption and higher inventories. The action also comes as the United States seeks greater access to Congo's minerals to compete with China.
+lede: Congo's mineral regulator has suspended all cobalt exports from mining operations
+  beginning November 30, 2026, the authority said. The temporary ban covers industrial,
+  semi-industrial, small-scale and artisanal operations and will remain in place until
+  further notice. Congo is the world's biggest producer of the metal, accounting for
+  roughly 75% of global supply.
+nut_graf: The export halt could affect global cobalt supplies and prices. Congo accounts
+  for roughly 75% of global supply, and its regulator attributed the suspension to
+  a persistent 2026 price decline linked to reduced global consumption and higher
+  inventories. The action also comes as the United States seeks greater access to
+  Congo's minerals to compete with China.
 primary_entities:
 - Congo
 - Authority for the Regulation and Control of Strategic Mineral Substance Markets
@@ -40,7 +48,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -138,26 +147,6 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories:
-- slug: 2026-11-24-china-extends-u-s--bound-critical-material-export-pause-through-january
-  headline: China extends U.S.-bound critical-material export pause through January
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.6076
-- slug: 2026-11-09-botswana-backs-global-diamond-consortium-plans-30-stake-in-de-beers
-  headline: Botswana backs Global Diamond Consortium, plans 30% stake in De Beers
-  publish_date: '2026-11-09'
-  relation: related
-  strength: 0.6018
-- slug: 2026-10-29-oyu-tolgoi-says-china-border-restrictions-cut-copper-exports-about-70
-  headline: Oyu Tolgoi says China border restrictions cut copper exports about 70%
-  publish_date: '2026-10-29'
-  relation: related
-  strength: 0.6478
-- slug: 2026-09-18-us-sanctions-cuban-nickel-sector-entities-military-research-firms
-  headline: US sanctions Cuban nickel-sector entities, military research firms
-  publish_date: '2026-09-18'
-  relation: related
-  strength: 0.5939
 - slug: 2026-04-28-congo-launches-paramilitary-mining-guard-backed-by-u-s-and-uae-funding
   headline: Congo launches paramilitary mining guard backed by U.S. and UAE funding
   publish_date: '2026-04-28'
@@ -168,78 +157,7 @@ related_stories:
   publish_date: '2026-02-11'
   relation: related
   strength: 0.6783
-- slug: 2026-08-18-walz-suspends-minnesota-work-on-boundary-waters-mining-projects
-  headline: Walz suspends Minnesota work on Boundary Waters mining projects
-  publish_date: '2026-08-18'
-  relation: related
-  strength: 0.6055
-- slug: 2026-08-05-commerce-department-bans-battery-scrap-tungsten-waste-exports-for-one-year
-  headline: Commerce Department bans battery scrap, tungsten waste exports for one year
-  publish_date: '2026-08-05'
-  relation: related
-  strength: 0.6134
-- slug: 2026-07-10-china-invokes-foreign-trade-law-to-halt-helium-exports
-  headline: China invokes Foreign Trade Law to halt helium exports
-  publish_date: '2026-07-10'
-  relation: related
-  strength: 0.6022
-- slug: 2026-07-17-u-s-allocated-46-billion-for-critical-minerals-over-five-years-eight-times-eu-sp
-  headline: U.S. allocated $46 billion for critical minerals over five years, eight times EU spending, think tank finds
-  publish_date: '2026-07-17'
-  relation: related
-  strength: 0.5857
-- slug: 2026-03-09-west-african-cocoa-farmers-report-pain-from-commodity-s-recent-crash
-  headline: West African cocoa farmers report pain from commodity’s recent crash
-  publish_date: '2026-03-09'
-  relation: related
-  strength: 0.6248
-- slug: 2026-05-21-indonesia-launches-major-trade-takeover-for-coal-palm-oil-and-iron-alloys
-  headline: Indonesia launches major trade takeover for coal, palm oil and iron alloys
-  publish_date: '2026-05-21'
-  relation: related
-  strength: 0.6118
-- slug: 2026-03-05-demand-for-critical-minerals-to-triple-by-2030-un-chief-tells-security-council
-  headline: Demand for critical minerals to triple by 2030, UN chief tells Security Council
-  publish_date: '2026-03-05'
-  relation: related
-  strength: 0.6239
-- slug: 2026-05-01-us-sanctions-joseph-kabila-over-alleged-support-for-rebels-in-congo
-  headline: US sanctions Joseph Kabila over alleged support for rebels in Congo
-  publish_date: '2026-05-01'
-  relation: related
-  strength: 0.6141
-- slug: 2026-06-30-eu-halves-duty-free-steel-imports-gives-uk-better-terms
-  headline: EU halves duty-free steel imports, gives UK better terms
-  publish_date: '2026-06-30'
-  relation: related
-  strength: 0.5912
-- slug: 2026-06-21-germany-debates-slowing-coal-phase-out-as-gas-prices-surge
-  headline: Germany debates slowing coal phase-out as gas prices surge
-  publish_date: '2026-06-21'
-  relation: related
-  strength: 0.5921
-- slug: 2026-03-06-us-imposes-visa-restrictions-on-rwandan-officials-over-m23-rebel-support
-  headline: US imposes visa restrictions on Rwandan officials over M23 rebel support
-  publish_date: '2026-03-06'
-  relation: related
-  strength: 0.6094
-- slug: 2026-05-22-indonesia-overhauls-exports-under-prabowo-plan-shifting-coal-palm-oil-control
-  headline: Indonesia overhauls exports under Prabowo plan, shifting coal, palm oil control
-  publish_date: '2026-05-22'
-  relation: related
-  strength: 0.5953
-- slug: 2026-05-21-indonesia-tightens-control-over-key-commodities-in-major-trade-takeover
-  headline: Indonesia tightens control over key commodities in major trade takeover
-  publish_date: '2026-05-21'
-  relation: related
-  strength: 0.5951
-- slug: 2026-03-05-mine-collapse-in-eastern-congo-leaves-at-least-200-dead-authorities-say
-  headline: Mine collapse in eastern Congo leaves at least 200 dead, authorities say
-  publish_date: '2026-03-05'
-  relation: related
-  strength: 0.6035
 ---
-
 ## Congo suspends cobalt exports from all mining operations
 
 **Subtype:** fact

@@ -1,9 +1,23 @@
 ---
 headline: AI data centers could strand communities with cleanup bills, experts say
-secondary_headline: Two Pennsylvania localities require financial security for data center decommissioning
+secondary_headline: Two Pennsylvania localities require financial security for data
+  center decommissioning
 publish_date: '2026-11-30'
-lede: Hartford, Connecticut, began demolishing a vacant 255,000-square-foot computing facility in October, ending 18 years of vacancy at a building the city took over in 2015. As companies pour money into AI data centers, experts and local communities are asking who pays if the technology moves on and the facilities are no longer viable.
-nut_graf: While data centers have generated tax revenue and jobs for the communities that host them, their rapid construction has also raised questions about who is left holding the bill. Experts and local officials say that if the technology moves on and a facility is no longer viable, a community can inherit demolition and cleanup costs and lose tax revenue. Utility customers may also remain responsible for grid upgrades when a data center fails to come online, falls short of its planned size or leaves service. Two Pennsylvania localities have written decommissioning financial security requirements into local law. Linn County, Iowa, rejected a similar proposal before imposing a temporary moratorium on new construction, while the industry argues owners should carry the cost themselves.
+lede: Hartford, Connecticut, began demolishing a vacant 255,000-square-foot computing
+  facility in October, ending 18 years of vacancy at a building the city took over
+  in 2015. As companies pour money into AI data centers, experts and local communities
+  are asking who pays if the technology moves on and the facilities are no longer
+  viable.
+nut_graf: While data centers have generated tax revenue and jobs for the communities
+  that host them, their rapid construction has also raised questions about who is
+  left holding the bill. Experts and local officials say that if the technology moves
+  on and a facility is no longer viable, a community can inherit demolition and cleanup
+  costs and lose tax revenue. Utility customers may also remain responsible for grid
+  upgrades when a data center fails to come online, falls short of its planned size
+  or leaves service. Two Pennsylvania localities have written decommissioning financial
+  security requirements into local law. Linn County, Iowa, rejected a similar proposal
+  before imposing a temporary moratorium on new construction, while the industry argues
+  owners should carry the cost themselves.
 primary_entities:
 - Hartford, Connecticut
 - Arunan Arulampalam
@@ -55,7 +69,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -157,32 +172,35 @@ related_stories:
   headline: Democrats move to restrict data centers on federal land
   publish_date: '2026-11-17'
   relation: related
-  strength: 0.6542
+  strength: 0.6554
 - slug: 2026-11-06-ai-companies-reassess-data-center-plans-after-midterm-wins-for-freeze-candidates
-  headline: AI companies reassess data-center plans after midterm wins for freeze candidates
+  headline: AI companies reassess data-center plans after midterm wins for freeze
+    candidates
   publish_date: '2026-11-06'
   relation: related
-  strength: 0.6813
+  strength: 0.6809
 - slug: 2026-11-06-ai-shares-rebound-after-selloff-erased-more-than-2-trillion-as-data-center-votes
-  headline: AI shares rebound after selloff erased more than $2 trillion as data-center votes unsettle investors
+  headline: AI shares rebound after selloff erased more than $2 trillion as data-center
+    votes unsettle investors
   publish_date: '2026-11-06'
   relation: related
-  strength: 0.6783
+  strength: 0.6789
 - slug: 2026-11-05-ai-related-companies-now-make-up-roughly-half-of-the-s-p-500-npr-editor-says
-  headline: AI-related companies now make up roughly half of the S&P 500, NPR editor says
+  headline: AI-related companies now make up roughly half of the S&P 500, NPR editor
+    says
   publish_date: '2026-11-05'
   relation: related
-  strength: 0.6659
+  strength: 0.665
 - slug: 2026-11-05-data-center-slowdown-could-favor-large-ai-firms-with-power-secured
   headline: Data center slowdown could favor large AI firms with power secured
   publish_date: '2026-11-05'
   relation: related
-  strength: 0.6625
+  strength: 0.6632
 - slug: 2026-10-26-connecticut-towns-adopt-data-center-limits-before-most-project-applications
   headline: Connecticut towns adopt data center limits before most project applications
   publish_date: '2026-10-26'
   relation: related
-  strength: 0.6736
+  strength: 0.6722
 - slug: 2026-10-14-data-center-backlash-forces-bipartisan-repositioning-ahead-of-us-midterms
   headline: Data center backlash forces bipartisan repositioning ahead of US midterms
   publish_date: '2026-10-14'
@@ -192,69 +210,8 @@ related_stories:
   headline: More than 10 states pause or cancel data center tax exemptions
   publish_date: '2026-09-09'
   relation: related
-  strength: 0.6752
-- slug: 2026-09-04-data-center-operators-redesign-sites-as-15-states-weigh-moratoriums
-  headline: Data center operators redesign sites as 15 states weigh moratoriums
-  publish_date: '2026-09-04'
-  relation: related
-  strength: 0.6673
-- slug: 2026-08-31-more-than-70-oppose-nearby-data-centers-as-abbott-shapiro-curb-approvals
-  headline: More than 70% oppose nearby data centers as Abbott, Shapiro curb approvals
-  publish_date: '2026-08-31'
-  relation: related
-  strength: 0.6665
-- slug: 2026-08-28-building-unions-threaten-to-withhold-political-support-over-data-center-fights
-  headline: Building unions threaten to withhold political support over data center fights
-  publish_date: '2026-08-28'
-  relation: related
-  strength: 0.6665
-- slug: 2026-08-19-tech-giants-step-up-community-investments-to-counter-ai-data-center-opposition
-  headline: Tech giants step up community investments to counter AI data-center opposition
-  publish_date: '2026-08-19'
-  relation: related
-  strength: 0.6581
-- slug: 2026-07-11-ai-data-center-construction-threatens-farmland-farmers-and-ranchers-warn
-  headline: AI data center construction threatens farmland, farmers and ranchers warn
-  publish_date: '2026-07-11'
-  relation: related
-  strength: 0.69
-- slug: 2026-08-08-candidates-in-three-states-respond-to-voter-concerns-over-data-centers
-  headline: Candidates in three states respond to voter concerns over data centers
-  publish_date: '2026-08-08'
-  relation: related
-  strength: 0.6563
-- slug: 2026-07-16-power-companies-use-eminent-domain-to-seize-land-for-data-center-transmission-li
-  headline: Power companies use eminent domain to seize land for data center transmission lines
-  publish_date: '2026-07-16'
-  relation: related
-  strength: 0.6738
-- slug: 2026-07-14-ai-data-center-construction-booms-as-factory-building-slows
-  headline: AI data center construction booms as factory building slows
-  publish_date: '2026-07-14'
-  relation: related
-  strength: 0.6624
-- slug: 2026-07-14-new-york-governor-signs-one-year-halt-on-large-data-centers
-  headline: New York governor signs one-year halt on large data centers
-  publish_date: '2026-07-14'
-  relation: related
-  strength: 0.6598
-- slug: 2026-06-10-seattle-enacts-year-long-ban-on-new-ai-datacenters
-  headline: Seattle enacts year-long ban on new AI datacenters
-  publish_date: '2026-06-10'
-  relation: related
-  strength: 0.6759
-- slug: 2026-05-28-ohio-suspends-data-center-tax-break-as-ai-boom-strains-state-budgets
-  headline: Ohio suspends data center tax break as AI boom strains state budgets
-  publish_date: '2026-05-28'
-  relation: related
-  strength: 0.68
-- slug: 2026-01-13-microsoft-s-brad-smith-tells-congress-big-tech-must-pay-ai-data-center-costs
-  headline: Microsoft's Brad Smith tells Congress Big Tech must pay AI data center costs
-  publish_date: '2026-01-13'
-  relation: related
-  strength: 0.6934
+  strength: 0.6753
 ---
-
 ## AI data centers could strand communities with cleanup bills, experts say
 
 **Subtype:** fact
