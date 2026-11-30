@@ -48,7 +48,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -69,7 +70,28 @@ cross_article_links:
   strength: 1.0
   confidence: high
 draft: false
+image:
+  url: /cartoons/the-roberts-court-handed-the-american-franchise-to.png
+  alt: 'Editorial cartoon by Hector Rentier: The Roberts Court Handed the American
+    Franchise to Statehouse Winners'
+  caption: The office held the ballot. The rule did the rejecting.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-11-29T22:26:00-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:google/gemini-3.1-flash-image
+  ai_prompt: '1:1 single panel; heavy Nast-style cross-hatch, black masses against
+    carved-out whites, one restrained sepia accent. PRIMARY FRAME: a county election-office
+    counter, ''CUSTODY'' engraved across its fron'
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-11-29-hector-paired-with-2026-11-29-malcolm-little-king-nx-s1-6047662-state-voting-changes-democrats
 ---
+
+![Editorial cartoon by Hector Rentier: The Roberts Court Handed the American Franchise to Statehouse Winners](/cartoons/the-roberts-court-handed-the-american-franchise-to.png)
+*The office held the ballot. The rule did the rejecting.*
 
 The Roberts Court handed the American franchise to statehouse winners.
 

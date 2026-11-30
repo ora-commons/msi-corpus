@@ -1,7 +1,8 @@
 ---
 headline: They Built a Counterfeit Lodge to Capture a Country
 publish_date: '2026-11-29'
-lede: They have counterfeited the lodge—the humblest institution the American small town ever built—and they mean to spend the counterfeit capturing a government.
+lede: They have counterfeited the lodge—the humblest institution the American small
+  town ever built—and they mean to spend the counterfeit capturing a government.
 pen_name: wendell-burke
 primary_entities:
 - American Ascent
@@ -37,7 +38,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -53,16 +55,33 @@ figures_aggregate:
   series_ids: []
   sources: []
 image:
-  url: /articles/2026-11-29-american-ascent-launches-a-right-wing-network-to-recruit-future-political-talent.png
-  alt: 'Illustration accompanying article: American Ascent launches a right-wing network to recruit future political talent'
+  url: /cartoons/they-built-a-counterfeit-lodge-to-capture-a-country.png
+  alt: 'Editorial cartoon by Hector Rentier: They Built a Counterfeit Lodge to Capture
+    a Country'
+  caption: A network of names is not the same as a dispersal of power.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
   source: ai_generated
+  attached_at: '2026-11-29T22:27:30-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:google/gemini-3.1-flash-image
+  ai_prompt: 'Square 1:1 single-panel Nast-style wood engraving, dense cross-hatch,
+    pure black masses, carved white highlights, and exactly one sepia accent. Center
+    foreground: Thomas Klingenstein, recognizable as '
+  license: https://creativecommons.org/publicdomain/zero/1.0/
 cross_article_links:
 - slug: 2026-11-29-american-ascent-launches-a-right-wing-network-to-recruit-future-political-talent
   relation: extends
   strength: 0.4957
   confidence: high
 draft: false
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-11-29-hector-paired-with-2026-11-29-wendell-burke-us-news-2026-nov-29-american-ascent-maga
 ---
+
+![Editorial cartoon by Hector Rentier: They Built a Counterfeit Lodge to Capture a Country](/cartoons/they-built-a-counterfeit-lodge-to-capture-a-country.png)
+*A network of names is not the same as a dispersal of power.*
 
 They have counterfeited the lodge—the humblest institution the American small town ever built—and they mean to spend the counterfeit capturing a government. The Guardian’s [November 29 investigation](https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation) reports that American Ascent, a 501(c)(4) announced on November 9, days after the midterms, is chaired and initially funded by investor Thomas Klingenstein with $12 million; six of its eight staff and board members have held fellowships or roles at the Claremont Institute, which Klingenstein chairs and has long financed; and its purpose is to recruit “future statesmen” for what Klingenstein calls America’s “cold civil war.” He said in 2021 that this was a war in which “you must play to win,” and he told Politico that “reaching across the aisle is a sucker’s game.” The report does not pretend that one command order runs through every entity. Its charge is more exact and more troubling: the same donors, fellows, partner organizations, and political personnel are assembling a recruiting pipeline for the movement’s most confrontational wing. That is enough to ask what kind of association is being built—and what, exactly, it means to call it conservative.
 
