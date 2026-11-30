@@ -212,6 +212,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-11-30-kim-s-announced-china-visit-centers-economic-backing-amid-stalled-u-s--north-kor'
 ---
 ## China and North Korea announce Kim Jong Un state visit
 
@@ -259,3 +261,8 @@ MSI previously reported [Xi Jinping's June 8 summit with Kim Jong Un in Pyongyan
 **Publication date:** 2026-11-30
 **Title:** China's Xi Jinping to host North Korea's Kim Jong Un in state visit
 **URL:** https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit
+
+---
+
+<!-- analysis-link:2026-11-30-kim-s-announced-china-visit-centers-economic-backing-amid-stalled-u-s--north-kor -->
+**Going deeper:** [Read MSI's analysis of the Kim-Xi state visit →](/analyses/2026-11-30-kim-s-announced-china-visit-centers-economic-backing-amid-stalled-u-s--north-kor)
