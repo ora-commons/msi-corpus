@@ -1,9 +1,19 @@
 ---
 headline: U.S. warns firms of compliance, asset and travel risks in China
-secondary_headline: Six Chinese decrees were central to the administration's legal review
+secondary_headline: Six Chinese decrees were central to the administration's legal
+  review
 publish_date: '2026-11-30'
-lede: The United States warned American companies on Monday that Beijing's recent regulatory moves make it increasingly risky to comply with U.S. law while operating in China. A joint notice from the State Department, Department of Homeland Security and U.S. Trade Representative said companies face possible confiscation of proprietary information and products, punishment for following U.S. export laws, and travel disruptions for executives and workers.
-nut_graf: The warning identifies company risks that range from asset seizure and supply-chain restrictions to entry and exit bans, while warning that Chinese rules could conflict with U.S. obligations. It comes amid congressional scrutiny of Nvidia, tighter controls on remote access to advanced U.S. computing technology and preparations for a mid-December Trump-Xi summit.
+lede: The United States warned American companies on Monday that Beijing's recent
+  regulatory moves make it increasingly risky to comply with U.S. law while operating
+  in China. A joint notice from the State Department, Department of Homeland Security
+  and U.S. Trade Representative said companies face possible confiscation of proprietary
+  information and products, punishment for following U.S. export laws, and travel
+  disruptions for executives and workers.
+nut_graf: The warning identifies company risks that range from asset seizure and supply-chain
+  restrictions to entry and exit bans, while warning that Chinese rules could conflict
+  with U.S. obligations. It comes amid congressional scrutiny of Nvidia, tighter controls
+  on remote access to advanced U.S. computing technology and preparations for a mid-December
+  Trump-Xi summit.
 primary_entities:
 - United States
 - China
@@ -50,7 +60,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -149,30 +160,32 @@ cross_article_links:
 draft: false
 related_stories:
 - slug: 2026-11-26-u-s-tightens-controls-on-chinese-access-to-overseas-nvidia-computing-power
-  headline: U.S. tightens controls on Chinese access to overseas Nvidia computing power
+  headline: U.S. tightens controls on Chinese access to overseas Nvidia computing
+    power
   publish_date: '2026-11-26'
   relation: related
-  strength: 0.7747
+  strength: 0.7752
 - slug: 2026-11-26-china-warns-u-s-tariff-plan-could-disrupt-trade-talks
   headline: China warns U.S. tariff plan could disrupt trade talks
   publish_date: '2026-11-26'
   relation: related
-  strength: 0.7017
+  strength: 0.7022
 - slug: 2026-11-20-american-tech-companies-face-trump-s-penalty-threat-over-foreign-datacenter-buil
-  headline: American tech companies face Trump's penalty threat over foreign datacenter builds
+  headline: American tech companies face Trump's penalty threat over foreign datacenter
+    builds
   publish_date: '2026-11-20'
   relation: related
-  strength: 0.7375
+  strength: 0.7384
 - slug: 2026-11-16-commerce-restricts-remote-access-to-advanced-u-s-computing-chips
   headline: Commerce restricts remote access to advanced U.S. computing chips
   publish_date: '2026-11-16'
   relation: related
-  strength: 0.7585
+  strength: 0.76
 - slug: 2026-11-17-us-tightens-advanced-chip-access-rules-in-south-east-asia-and-brazil
   headline: US tightens advanced-chip access rules in South East Asia and Brazil
   publish_date: '2026-11-17'
   relation: related
-  strength: 0.7499
+  strength: 0.7508
 - slug: 2026-11-17-trump-weighs-china-engagement-against-security-concerns-before-xi-meeting
   headline: Trump weighs China engagement against security concerns before Xi meeting
   publish_date: '2026-11-17'
@@ -182,74 +195,14 @@ related_stories:
   headline: Additional U.S. chip controls likely follow Trump-Xi summit, Hass says
   publish_date: '2026-11-17'
   relation: related
-  strength: 0.7282
+  strength: 0.7289
 - slug: 2026-11-16-treasury-and-national-security-council-direct-new-chip-rule-announced-by-commerc
-  headline: Treasury and National Security Council direct new chip rule announced by Commerce
+  headline: Treasury and National Security Council direct new chip rule announced
+    by Commerce
   publish_date: '2026-11-16'
   relation: related
-  strength: 0.7274
-- slug: 2026-11-16-commerce-proposes-license-rule-for-chip-exports-to-five-countries
-  headline: Commerce proposes license rule for chip exports to five countries
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.7235
-- slug: 2026-11-19-new-u-s-chip-rules-cloud-alibaba-and-tencent-ai-plans
-  headline: New U.S. chip rules cloud Alibaba and Tencent AI plans
-  publish_date: '2026-11-19'
-  relation: related
-  strength: 0.7058
-- slug: 2026-11-19-jensen-huang-s-ouster-accelerates-push-for-tighter-u-s-chip-controls-on-china
-  headline: Jensen Huang’s ouster accelerates push for tighter U.S. chip controls on China
-  publish_date: '2026-11-19'
-  relation: related
-  strength: 0.7023
-- slug: 2026-11-18-trump-administration-faces-scrutiny-over-nvidia-chip-exports-to-china
-  headline: Trump administration faces scrutiny over Nvidia chip exports to China
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.6997
-- slug: 2026-11-14-congress-seizes-on-nvidia-scandal-to-press-for-tighter-china-chip-export-curbs
-  headline: Congress seizes on Nvidia scandal to press for tighter China chip export curbs
-  publish_date: '2026-11-14'
-  relation: related
-  strength: 0.7214
-- slug: 2026-11-16-treasury-secretary-scott-bessent-calls-for-nvidia-compliance-review
-  headline: Treasury Secretary Scott Bessent calls for Nvidia compliance review
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.7036
-- slug: 2026-11-16-jensen-huang-s-resignation-complicates-xi-s-summit-diplomacy
-  headline: Jensen Huang’s resignation complicates Xi’s summit diplomacy
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.7027
-- slug: 2026-10-20-dhs-warns-deepseek-use-by-federal-staff-or-vendors-may-transfer-data-to-china
-  headline: DHS warns DeepSeek use by federal staff or vendors may transfer data to China
-  publish_date: '2026-10-20'
-  relation: related
-  strength: 0.7042
-- slug: 2026-10-20-state-department-invokes-2022-ip-law-to-blacklist-five-china-based-entities
-  headline: State Department invokes 2022 IP law to blacklist five China-based entities
-  publish_date: '2026-10-20'
-  relation: related
-  strength: 0.698
-- slug: 2026-09-15-china-enacts-new-exit-restrictions-tied-to-export-control-violations
-  headline: China enacts new exit restrictions tied to export-control violations
-  publish_date: '2026-09-15'
-  relation: related
-  strength: 0.75
-- slug: 2026-08-06-china-bars-dealings-with-7-u-s-entities-after-american-sanctions
-  headline: China bars dealings with 7 U.S. entities after American sanctions
-  publish_date: '2026-08-06'
-  relation: related
-  strength: 0.7182
-- slug: 2026-08-05-china-bans-trade-with-six-us-companies-tightens-drone-export-controls
-  headline: China bans trade with six US companies, tightens drone export controls
-  publish_date: '2026-08-05'
-  relation: related
-  strength: 0.7087
+  strength: 0.7285
 ---
-
 ## U.S. warns firms of compliance, asset and travel risks in China
 
 **Subtype:** fact

@@ -1,9 +1,19 @@
 ---
 headline: College Board says problems surfaced after Thursday password resets
-secondary_headline: Nov. 7 was the last SAT sitting; no further unauthorized activity found
+secondary_headline: Nov. 7 was the last SAT sitting; no further unauthorized activity
+  found
 publish_date: '2026-11-30'
-lede: Problems at the College Board surfaced last week after users reported on Thursday that their passwords were being reset without their knowledge, Massie Ritsch said. The nonprofit said roughly 7 million students worldwide take its tests annually. The last SAT sitting was Nov. 7; Ritsch said he was not aware of issues with the administration of the SAT, and the College Board said it had found no evidence of further unauthorized activity since taking steps to address the hack.
-nut_graf: The timing placed the disruption amid college admissions, when students and families were seeking answers about accounts, financial-aid applications and upcoming entrance exams. Existing accounts remained accessible, but new-account creation and online financial-aid applications were disabled while the College Board investigated the breach.
+lede: Problems at the College Board surfaced last week after users reported on Thursday
+  that their passwords were being reset without their knowledge, Massie Ritsch said.
+  The nonprofit said roughly 7 million students worldwide take its tests annually.
+  The last SAT sitting was Nov. 7; Ritsch said he was not aware of issues with the
+  administration of the SAT, and the College Board said it had found no evidence of
+  further unauthorized activity since taking steps to address the hack.
+nut_graf: The timing placed the disruption amid college admissions, when students
+  and families were seeking answers about accounts, financial-aid applications and
+  upcoming entrance exams. Existing accounts remained accessible, but new-account
+  creation and online financial-aid applications were disabled while the College Board
+  investigated the breach.
 primary_entities:
 - College Board
 - SAT
@@ -50,7 +60,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -152,104 +163,45 @@ related_stories:
   headline: College Board says no known SAT issues after account hack
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.8737
+  strength: 0.8731
 - slug: 2026-11-29-college-board-says-hackers-accessed-student-accounts-and-financial-aid-systems
-  headline: College Board says hackers accessed student accounts and financial aid systems
+  headline: College Board says hackers accessed student accounts and financial aid
+    systems
   publish_date: '2026-11-29'
   relation: related
-  strength: 0.8007
-- slug: 2026-11-30-dwp-warns-benefits-claimants-to-watch-for-fraud-after-cyberattack
-  headline: DWP warns benefits claimants to watch for fraud after cyberattack
-  publish_date: '2026-11-30'
-  relation: related
-  strength: 0.6369
-- slug: 2026-11-24-hack-disrupts-cia-and-national-intelligence-networks
-  headline: Hack disrupts CIA and national intelligence networks
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.6358
-- slug: 2026-11-22-ai-spots-software-flaws-faster-but-no-evidence-it-caused-outages
-  headline: AI spots software flaws faster, but no evidence it caused outages
-  publish_date: '2026-11-22'
-  relation: related
-  strength: 0.6381
-- slug: 2026-11-21-fbi-investigates-apparent-hack-of-national-criminal-justice-database
-  headline: FBI investigates apparent hack of national criminal justice database
-  publish_date: '2026-11-21'
-  relation: related
-  strength: 0.6335
-- slug: 2026-11-19-a-week-of-tech-outages-disrupts-flights-banking-and-email
-  headline: A week of tech outages disrupts flights, banking and email
-  publish_date: '2026-11-19'
-  relation: related
-  strength: 0.6421
-- slug: 2026-11-18-cantwell-and-rounds-seek-cybersecurity-tools-and-protection-for-ai-systems
-  headline: Cantwell and Rounds seek cybersecurity tools and protection for AI systems
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.637
-- slug: 2026-11-18-ai-speeds-up-software-flaw-discovery-as-update-failures-disrupt-services
-  headline: AI speeds up software flaw discovery as update failures disrupt services
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.6244
-- slug: 2026-11-16-chase-says-software-bug-may-have-disrupted-transactions-at-major-us-banks
-  headline: Chase says software bug may have disrupted transactions at major US banks
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.6337
-- slug: 2026-11-16-chase-attributes-online-banking-disruption-to-technical-bug
-  headline: Chase attributes online banking disruption to technical bug
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.6238
-- slug: 2026-10-22-quest-diagnostics-reports-unauthorized-access-to-quanum-platform
-  headline: Quest Diagnostics reports unauthorized access to Quanum platform
-  publish_date: '2026-10-22'
-  relation: related
-  strength: 0.6328
-- slug: 2026-09-18-hacktron-ai-says-it-ethically-hacked-openai-using-anthropic-s-claude
-  headline: Hacktron AI says it 'ethically hacked' OpenAI using Anthropic's Claude
-  publish_date: '2026-09-18'
-  relation: related
-  strength: 0.6353
-- slug: 2026-09-08-researchers-urge-federal-body-to-investigate-ai-incidents
-  headline: Researchers urge federal body to investigate AI incidents
-  publish_date: '2026-09-08'
-  relation: related
-  strength: 0.6344
+  strength: 0.8004
 - slug: 2026-05-10-canvas-outage-hits-college-finals-after-cyberattack-disruption-ripples
   headline: Canvas outage hits college finals after cyberattack, disruption ripples
   publish_date: '2026-05-10'
   relation: related
-  strength: 0.6973
+  strength: 0.6964
 - slug: 2026-05-10-canvas-outage-tied-to-cyberattack-disrupts-college-finals-across-u-s
   headline: Canvas outage tied to cyberattack disrupts college finals across U.S.
   publish_date: '2026-05-10'
   relation: related
-  strength: 0.6915
+  strength: 0.6906
 - slug: 2026-05-10-canvas-system-used-by-thousands-of-schools-is-online-after-cyberattack
   headline: Canvas system used by thousands of schools is online after cyberattack
   publish_date: '2026-05-10'
   relation: related
-  strength: 0.6723
+  strength: 0.6716
 - slug: 2026-05-09-cyberattack-shuts-canvas-disrupting-finals-for-students-at-thousands-of-schools
-  headline: Cyberattack shuts Canvas, disrupting finals for students at thousands of schools
+  headline: Cyberattack shuts Canvas, disrupting finals for students at thousands
+    of schools
   publish_date: '2026-05-09'
   relation: related
-  strength: 0.6655
+  strength: 0.6647
 - slug: 2026-05-09-cyberattack-knocks-canvas-offline-at-thousands-of-schools-as-finals-loom
   headline: Cyberattack knocks Canvas offline at thousands of schools as finals loom
   publish_date: '2026-05-09'
   relation: related
-  strength: 0.6587
+  strength: 0.6578
 - slug: 2026-05-10-canvas-learning-platform-restored-after-cyberattack-disrupts-schools-worldwide
   headline: Canvas learning platform restored after cyberattack disrupts schools worldwide
   publish_date: '2026-05-10'
   relation: related
-  strength: 0.6584
+  strength: 0.6575
 ---
-
 ## College Board says problems surfaced after Thursday password resets
 
 **Subtype:** fact
