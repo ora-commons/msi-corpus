@@ -164,6 +164,8 @@ related_stories:
   publish_date: '2026-05-31'
   relation: related
   strength: 0.6568
+analyses:
+- '2026-11-29-victorian-labor-s-review-request-faces-three-competing-causal-accounts'
 ---
 
 ## Victorian Labor faces calls for a review after historic state election defeat
@@ -211,3 +213,8 @@ Victorian Labor also faced questions about why its core support group had abando
 **Publication date:** 2026-11-29
 **Title:** Labor insiders say Victorian election result shows party ‘consumed by its own hubris’
 **URL:** https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris
+
+---
+
+<!-- analysis-link:2026-11-29-victorian-labor-s-review-request-faces-three-competing-causal-accounts -->
+**Going deeper:** [Read MSI's analysis of Victorian Labor’s post-election review request →](/analyses/2026-11-29-victorian-labor-s-review-request-faces-three-competing-causal-accounts)

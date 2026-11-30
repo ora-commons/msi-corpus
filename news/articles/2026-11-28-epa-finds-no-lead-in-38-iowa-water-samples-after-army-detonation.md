@@ -198,6 +198,8 @@ related_stories:
   publish_date: '2026-11-27'
   relation: related
   strength: 0.7989
+analyses:
+- '2026-11-28-army-detonation-removes-stockpile-exposure-as-epa-evidence-remains-pending'
 ---
 ## EPA finds no lead in 38 Iowa water samples after Army detonation
 
@@ -236,3 +238,8 @@ Days later, the US Army carried out the detonation, which it hailed as a "huge s
 **Publication date:** 2026-11-28
 **Title:** No elevated lead levels in drinking water following Iowa explosion, EPA finds
 **URL:** https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o
+
+---
+
+<!-- analysis-link:2026-11-28-army-detonation-removes-stockpile-exposure-as-epa-evidence-remains-pending -->
+**Going deeper:** [Read MSI's analysis of Iowa lead azide detonation →](/analyses/2026-11-28-army-detonation-removes-stockpile-exposure-as-epa-evidence-remains-pending)

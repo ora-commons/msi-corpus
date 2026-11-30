@@ -197,6 +197,8 @@ related_stories:
   publish_date: '2026-08-20'
   relation: related
   strength: 0.6815
+analyses:
+- '2026-11-28-employers-tailor-smartglasses-rules-as-control-gaps-reshape-workplace-choices'
 ---
 ## Smartglasses create privacy and security risks for employers
 
@@ -248,3 +250,8 @@ For now, companies are only starting to understand the new devices and the probl
 **Publication date:** 2026-11-28
 **Title:** Smartglasses Are Coming to Work. Is Your Office Ready?
 **URL:** https://www.wsj.com/lifestyle/careers/smartglasses-workplace-privacy-legal-risks-b016c402
+
+---
+
+<!-- analysis-link:2026-11-28-employers-tailor-smartglasses-rules-as-control-gaps-reshape-workplace-choices -->
+**Going deeper:** [Read MSI's analysis of employer smartglasses policy choices →](/analyses/2026-11-28-employers-tailor-smartglasses-rules-as-control-gaps-reshape-workplace-choices)

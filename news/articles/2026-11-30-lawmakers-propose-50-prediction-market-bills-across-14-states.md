@@ -195,6 +195,8 @@ related_stories:
   publish_date: '2026-08-06'
   relation: related
   strength: 0.768
+analyses:
+- '2026-11-30-supreme-court-ruling-could-shift-prediction-market-taxes-access-and-enforcement'
 ---
 ## Lawmakers propose 50 prediction-market bills across 14 states
 
@@ -251,3 +253,8 @@ In courts and statehouse lobbying, prediction-market platforms argue that online
 **Publication date:** 2026-11-30
 **Title:** Prediction market regulation: How states are pushing back on betting sites
 **URL:** https://www.newsfromthestates.com/article/prediction-market-regulation-how-states-are-pushing-back-betting-sites
+
+---
+
+<!-- analysis-link:2026-11-30-supreme-court-ruling-could-shift-prediction-market-taxes-access-and-enforcement -->
+**Going deeper:** [Read MSI's analysis of prediction-market regulation and revenue →](/analyses/2026-11-30-supreme-court-ruling-could-shift-prediction-market-taxes-access-and-enforcement)
