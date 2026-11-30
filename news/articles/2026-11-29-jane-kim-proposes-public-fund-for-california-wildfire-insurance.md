@@ -72,10 +72,12 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 2
+  count: 3
   outlets:
   - Associated Press
+  - The Guardian
   outlet_classes:
+  - national_daily
   - wire
   highest_reliability_tier: 1
   has_originating: true
@@ -280,6 +282,12 @@ Kim has said she will explore requiring insurers to contribute to starting capit
 **Publication date:** 2026-11-29
 **Title:** New California insurance commissioner has a bold plan for state-run wildfire insurance
 **URL:** https://www.pbs.org/newshour/nation/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance
+**Added after publication:** true
+
+### src_late_8d2187c5e8874762 — The Guardian, national_daily, Tier 2, originating
+**Publication date:** 2026-11-30
+**Title:** New California commissioner has bold plan for state-run wildfire insurance
+**URL:** https://www.theguardian.com/us-news/2026/nov/30/california-insurance-commissioner-wildfire-insurance
 **Added after publication:** true
 
 ---

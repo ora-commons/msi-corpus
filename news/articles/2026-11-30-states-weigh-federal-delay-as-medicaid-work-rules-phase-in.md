@@ -50,7 +50,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -234,3 +234,10 @@ The decline was most abrupt in Arizona, where about 50% fewer people used SNAP c
 **Publication date:** 2026-11-30
 **Title:** A chance of delay adds confusion to Medicaid work requirements
 **URL:** https://apnews.com/article/medicaid-enrollment-eligibility-checks-trump-nebraska-55d65d38017b9db7b87d500406fe68cd
+
+### src_late_e02c2d9ad0a2be28 — Associated Press, wire, Tier 1, originating
+**Author:** Geoff Mulvihill, Associated Press
+**Publication date:** 2026-11-30
+**Title:** Medicaid recipients face uncertainty over timing of new work requirements despite states' option to delay
+**URL:** https://www.pbs.org/newshour/nation/medicaid-recipients-face-uncertainty-over-timing-of-new-work-requirements-despite-states-option-to-delay
+**Added after publication:** true
