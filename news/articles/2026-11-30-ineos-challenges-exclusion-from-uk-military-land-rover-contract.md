@@ -2,8 +2,17 @@
 headline: Ineos challenges exclusion from UK military Land Rover contract
 secondary_headline: Jaguar Land Rover and General Motors remain in the competition
 publish_date: '2026-11-30'
-lede: Ineos Automotive has criticised its exclusion from a £2bn Ministry of Defence contract to replace the armed forces' ageing Land Rover fleet, saying the company was barred after missing a test-vehicle deadline. Jaguar Land Rover and General Motors remain among the bidders for as many as 9,000 vehicles; an MoD source said the contract had entered the “vehicle trials and evaluation” phase.
-nut_graf: The dispute concerns a programme that would replace Land Rovers used by the army, Royal Navy and Royal Air Force for reconnaissance, patrol missions and logistics. Ineos says a minor procedural delay should not jeopardise a 20-year programme, while an MoD source said bidders were expected to “comply with pre-defined and communicated criteria to progress.” A government spokesperson said it would be inappropriate to comment while the competition remained ongoing.
+lede: Ineos Automotive has criticised its exclusion from a £2bn Ministry of Defence
+  contract to replace the armed forces' ageing Land Rover fleet, saying the company
+  was barred after missing a test-vehicle deadline. Jaguar Land Rover and General
+  Motors remain among the bidders for as many as 9,000 vehicles; an MoD source said
+  the contract had entered the “vehicle trials and evaluation” phase.
+nut_graf: The dispute concerns a programme that would replace Land Rovers used by
+  the army, Royal Navy and Royal Air Force for reconnaissance, patrol missions and
+  logistics. Ineos says a minor procedural delay should not jeopardise a 20-year programme,
+  while an MoD source said bidders were expected to “comply with pre-defined and communicated
+  criteria to progress.” A government spokesperson said it would be inappropriate
+  to comment while the competition remained ongoing.
 primary_entities:
 - Ineos Automotive
 - Jim Ratcliffe
@@ -43,7 +52,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -141,108 +151,13 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories:
-- slug: 2026-11-24-irish-eu-presidency-proposes-uk-role-in-made-in-europe-law
-  headline: Irish EU presidency proposes UK role in Made in Europe law
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.6205
-- slug: 2026-11-24-pentagon-pursues-automakers-to-expand-military-drone-production
-  headline: Pentagon pursues automakers to expand military drone production
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.5644
-- slug: 2026-11-13-jlr-s-4-000-job-cuts-cost-530m-as-quarterly-loss-reaches-451m
-  headline: JLR's 4,000 job cuts cost £530m as quarterly loss reaches £451m
-  publish_date: '2026-11-13'
-  relation: related
-  strength: 0.6076
-- slug: 2026-11-18-pentagon-moves-to-expand-patriot-output-as-rayon-constraints-limit-production
-  headline: Pentagon moves to expand Patriot output as rayon constraints limit production
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.5605
-- slug: 2026-10-27-tata-motors-provisional-iveco-holding-exceeds-89-after-tender
-  headline: Tata Motors' provisional Iveco holding exceeds 89% after tender
-  publish_date: '2026-10-27'
-  relation: related
-  strength: 0.564
 - slug: 2026-09-15-jaguar-land-rover-opens-new-defence-unit-to-sell-military-defenders-to-nato
-  headline: Jaguar Land Rover opens new defence unit to sell military Defenders to NATO
+  headline: Jaguar Land Rover opens new defence unit to sell military Defenders to
+    NATO
   publish_date: '2026-09-15'
   relation: related
-  strength: 0.6857
-- slug: ineos-mothballs-three-hull-chemical-plants-blaming-uk-gas-prices
-  headline: Ineos mothballs three Hull chemical plants, blaming UK gas prices
-  publish_date: '2026-09-22'
-  relation: related
-  strength: 0.6296
-- slug: 2026-10-08-bailey-says-type-01-launch-is-make-or-break-for-jaguar-brand
-  headline: Bailey says Type 01 launch is 'make or break' for Jaguar brand
-  publish_date: '2026-10-08'
-  relation: related
-  strength: 0.5865
-- slug: 2026-10-04-uk-carmakers-caught-between-chinese-imports-and-eu-tariff-threat
-  headline: UK carmakers caught between Chinese imports and EU tariff threat
-  publish_date: '2026-10-04'
-  relation: related
-  strength: 0.5979
-- slug: 2026-10-16-airbus-chief-warns-uk-risks-losing-european-space-role-to-lockheed-martin
-  headline: Airbus chief warns UK risks losing European space role to Lockheed Martin
-  publish_date: '2026-10-16'
-  relation: related
-  strength: 0.5603
-- slug: 2026-09-08-jaguar-land-rover-cuts-4-000-uk-jobs-as-suppliers-warn-of-wider-decline
-  headline: Jaguar Land Rover cuts 4,000 UK jobs as suppliers warn of wider decline
-  publish_date: '2026-09-08'
-  relation: related
-  strength: 0.6295
-- slug: 2026-09-05-jaguar-land-rover-opens-voluntary-redundancy-programme-for-uk-staff
-  headline: Jaguar Land Rover opens voluntary redundancy programme for UK staff
-  publish_date: '2026-09-05'
-  relation: related
-  strength: 0.6047
-- slug: 2026-09-08-jaguar-land-rover-cuts-4-000-jobs-gas-hits-labor-day-record
-  headline: Jaguar Land Rover cuts 4,000 jobs; gas hits Labor Day record
-  publish_date: '2026-09-08'
-  relation: related
-  strength: 0.5767
-- slug: 2026-09-08-transportation-secretary-criticizes-ford-over-chinese-tech-reliance
-  headline: Transportation secretary criticizes Ford over Chinese tech reliance
-  publish_date: '2026-09-08'
-  relation: related
-  strength: 0.5701
-- slug: 2026-06-01-uk-government-pledges-delayed-defence-spending-plan-before-july-nato-summit
-  headline: UK government pledges delayed defence spending plan before July Nato summit
-  publish_date: '2026-06-01'
-  relation: related
-  strength: 0.5796
-- slug: 2026-06-29-uk-defence-plan-invests-5bn-in-drones-shifts-to-hybrid-warships
-  headline: UK defence plan invests £5bn in drones, shifts to hybrid warships
-  publish_date: '2026-06-29'
-  relation: related
-  strength: 0.5637
-- slug: 2026-06-12-uk-defence-spending-row-deepens-as-two-ministers-quit
-  headline: UK defence spending row deepens as two ministers quit
-  publish_date: '2026-06-12'
-  relation: related
-  strength: 0.5695
-- slug: 2026-06-04-ferrari-luce-ev-gets-poor-dealer-reception-nio-growth-outlook-intact
-  headline: Ferrari Luce EV gets poor dealer reception; NIO growth outlook intact
-  publish_date: '2026-06-04'
-  relation: related
-  strength: 0.5717
-- slug: 2026-06-18-air-force-awards-contracts-for-new-autonomous-combat-drones-to-anduril-and-gener
-  headline: Air Force awards contracts for new autonomous combat drones to Anduril and General Atomics
-  publish_date: '2026-06-18'
-  relation: related
-  strength: 0.5606
-- slug: 2026-06-15-general-motors-in-talks-to-manufacture-weapons-parts-for-lockheed-martin
-  headline: General Motors in Talks to Manufacture Weapons Parts for Lockheed Martin
-  publish_date: '2026-06-15'
-  relation: related
-  strength: 0.5618
+  strength: 0.6817
 ---
-
 ## Ineos challenges exclusion from UK military Land Rover contract
 
 **Subtype:** fact

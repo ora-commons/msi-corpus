@@ -1,9 +1,21 @@
 ---
 headline: Los Angeles builds 8-foot metal fence around MacArthur Park
-secondary_headline: Park will close nightly after enclosure completes, with three-year crime monitoring
+secondary_headline: Park will close nightly after enclosure completes, with three-year
+  crime monitoring
 publish_date: '2026-11-30'
-lede: City officials in Los Angeles are building an 8-foot metal fence around MacArthur Park, the 35-acre park in the Westlake neighborhood west of downtown, in an effort to curb substance use and violent crime at a site long associated with both. Installation is expected to be finished by fall 2027, after which the park will close every night, occupants will be removed and city officials will begin three years of crime monitoring and feedback gathering. Residents are divided, with some backing the barrier and others warning it will push crime and disorder into surrounding streets.
-nut_graf: The fence is the latest of several city efforts to restore MacArthur Park, following partial closures for maintenance, police sweeps of encampments and a May operation by federal law enforcement agents that arrested 18 people for alleged drug trafficking. Officials frame the enclosure as a measure for both public safety and beautification; opponents say it will scar a park the city recognized as a cultural monument in 1972 and merely relocate the problems residents complain about.
+lede: City officials in Los Angeles are building an 8-foot metal fence around MacArthur
+  Park, the 35-acre park in the Westlake neighborhood west of downtown, in an effort
+  to curb substance use and violent crime at a site long associated with both. Installation
+  is expected to be finished by fall 2027, after which the park will close every night,
+  occupants will be removed and city officials will begin three years of crime monitoring
+  and feedback gathering. Residents are divided, with some backing the barrier and
+  others warning it will push crime and disorder into surrounding streets.
+nut_graf: The fence is the latest of several city efforts to restore MacArthur Park,
+  following partial closures for maintenance, police sweeps of encampments and a May
+  operation by federal law enforcement agents that arrested 18 people for alleged
+  drug trafficking. Officials frame the enclosure as a measure for both public safety
+  and beautification; opponents say it will scar a park the city recognized as a cultural
+  monument in 1972 and merely relocate the problems residents complain about.
 primary_entities:
 - MacArthur Park
 - Los Angeles
@@ -46,7 +58,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -144,108 +157,28 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories:
-- slug: 2026-11-18-coyotes-use-los-angeles-freeway-crossing-ahead-of-official-opening
-  headline: Coyotes use Los Angeles freeway crossing ahead of official opening
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.593
-- slug: 2026-11-09-supreme-court-allows-barriers-patrol-roads-and-surveillance-systems-in-big-bend
-  headline: Supreme Court allows barriers, patrol roads and surveillance systems in Big Bend
-  publish_date: '2026-11-09'
-  relation: related
-  strength: 0.5997
-- slug: 2026-11-06-chutkan-s-opinion-says-trump-arch-traffic-disruptions-would-begin-immediately
-  headline: Chutkan's opinion says Trump arch traffic disruptions would begin immediately
-  publish_date: '2026-11-06'
-  relation: related
-  strength: 0.5869
-- slug: 2026-10-14-huntington-beach-closes-two-mile-stretch-after-great-white-shark-report
-  headline: Huntington Beach closes two-mile stretch after great white shark report
-  publish_date: '2026-10-14'
-  relation: related
-  strength: 0.5947
-- slug: 2026-10-10-contractors-topple-200-year-old-cottonwood-near-arizona-border-after-tree-sit
-  headline: Contractors topple 200-year-old cottonwood near Arizona border after tree-sit
-  publish_date: '2026-10-10'
-  relation: related
-  strength: 0.6017
 - slug: 2026-05-07-federal-authorities-arrest-18-for-allegedly-selling-drugs-at-la-s-macarthur-park
-  headline: Federal authorities arrest 18 for allegedly selling drugs at LA’s MacArthur Park
+  headline: Federal authorities arrest 18 for allegedly selling drugs at LA’s MacArthur
+    Park
   publish_date: '2026-05-07'
   relation: related
-  strength: 0.7079
+  strength: 0.7073
 - slug: 2026-05-06-federal-authorities-arrest-18-in-alleged-drug-sales-around-macarthur-park
   headline: Federal authorities arrest 18 in alleged drug sales around MacArthur Park
   publish_date: '2026-05-06'
   relation: related
-  strength: 0.6979
-- slug: 2026-09-11-los-angeles-will-install-p-22-memorial-sculpture-at-griffith-park
-  headline: Los Angeles will install P-22 memorial sculpture at Griffith Park
-  publish_date: '2026-09-11'
-  relation: related
-  strength: 0.5966
-- slug: 2026-09-03-federal-planning-panel-to-review-trump-s-lafayette-park-fence-proposal
-  headline: Federal planning panel to review Trump's Lafayette Park fence proposal
-  publish_date: '2026-09-03'
-  relation: related
-  strength: 0.6077
+  strength: 0.6973
 - slug: 2026-05-07-major-federal-drug-raid-in-los-angeles-spotlights-public-safety-concerns
   headline: Major federal drug raid in Los Angeles spotlights public safety concerns
   publish_date: '2026-05-07'
   relation: related
-  strength: 0.6918
+  strength: 0.6912
 - slug: 2026-05-08-major-federal-drug-raid-in-los-angeles-spotlights-public-safety-concerns
   headline: Major federal drug raid in Los Angeles spotlights public safety concerns
   publish_date: '2026-05-08'
   relation: related
-  strength: 0.6876
-- slug: 2026-08-12-landpaths-gives-santa-rosa-teens-conservation-work-to-deter-gang-involvement
-  headline: LandPaths gives Santa Rosa teens conservation work to deter gang involvement
-  publish_date: '2026-08-12'
-  relation: related
-  strength: 0.5989
-- slug: 2026-07-16-trump-administration-proposes-lafayette-park-fence-visitor-screening-center
-  headline: Trump administration proposes Lafayette Park fence, visitor screening center
-  publish_date: '2026-07-16'
-  relation: related
-  strength: 0.6203
-- slug: 2026-07-02-trump-administration-builds-30-foot-smart-wall-along-u-s--mexico-border
-  headline: Trump administration builds 30-foot smart wall along U.S.-Mexico border
-  publish_date: '2026-07-02'
-  relation: related
-  strength: 0.6203
-- slug: 2026-07-06-santa-monica-declares-fiscal-distress-amid-230m-in-settlements-falling-tourism
-  headline: Santa Monica declares fiscal distress amid $230M in settlements, falling tourism
-  publish_date: '2026-07-06'
-  relation: related
-  strength: 0.6166
-- slug: 2026-07-17-water-main-break-floods-west-hollywood-opens-sinkhole-on-sunset-boulevard
-  headline: Water main break floods West Hollywood, opens sinkhole on Sunset Boulevard
-  publish_date: '2026-07-17'
-  relation: related
-  strength: 0.6072
-- slug: 2026-06-20-trump-s-dc-renovation-blitz-closes-landmarks-frustrates-visitors
-  headline: Trump's DC renovation blitz closes landmarks, frustrates visitors
-  publish_date: '2026-06-20'
-  relation: related
-  strength: 0.5949
-- slug: 2026-06-10-fbi-searches-garden-grove-aerospace-facility-after-chemical-tank-crisis
-  headline: FBI searches Garden Grove aerospace facility after chemical tank crisis
-  publish_date: '2026-06-10'
-  relation: related
-  strength: 0.5975
-- slug: 2026-05-26-southern-calif-officials-lift-final-evacuation-orders-near-damaged-chemical-tank
-  headline: Southern Calif. officials lift final evacuation orders near damaged chemical tank
-  publish_date: '2026-05-26'
-  relation: related
-  strength: 0.6016
-- slug: 2026-05-24-evacuation-orders-lifted-for-many-near-damaged-southern-california-chemical-tank
-  headline: Evacuation orders lifted for many near damaged Southern California chemical tank
-  publish_date: '2026-05-24'
-  relation: related
-  strength: 0.5885
+  strength: 0.687
 ---
-
 ## Los Angeles builds 8-foot metal fence around MacArthur Park
 
 **Subtype:** fact
