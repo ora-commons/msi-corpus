@@ -95,6 +95,8 @@ related_stories:
   publish_date: '2026-10-05'
   relation: related
   strength: 0.6661
+analyses:
+- '2026-11-29-spain-s-investiture-rules-turn-the-completed-count-into-a-government-formation-t'
 ---
 ## Spain's 176-vote investiture arithmetic will decide the next government
 
@@ -131,3 +133,8 @@ The election itself was a snap general election called by Sánchez, and most pol
 **Publication date:** 2026-11-29
 **Title:** Spanish general election 2026: live results
 **URL:** https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results
+
+---
+
+<!-- analysis-link:2026-11-29-spain-s-investiture-rules-turn-the-completed-count-into-a-government-formation-t -->
+**Going deeper:** [Read MSI's analysis of Spain’s post-election government arithmetic →](/analyses/2026-11-29-spain-s-investiture-rules-turn-the-completed-count-into-a-government-formation-t)
