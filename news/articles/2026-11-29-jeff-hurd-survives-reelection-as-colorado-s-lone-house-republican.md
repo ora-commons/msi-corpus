@@ -60,7 +60,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -204,3 +204,10 @@ Dick Wadhams, a veteran Republican strategist in Colorado, said western Colorado
 **Publication date:** 2026-11-29
 **Title:** Colorado Republican hangs on in the House in a rare GOP bright spot
 **URL:** https://apnews.com/article/midterms-congress-republicans-colorado-jeff-hurd-trump-dad8e779f9b128942ea1c7a3beffad0a
+
+### src_late_ed10568914fbabba — Associated Press, wire, Tier 1, originating
+**Author:** Nicholas Riccardi, Associated Press
+**Publication date:** 2026-11-29
+**Title:** This Colorado Republican sees himself as 'low drama' and hard-working. It might have saved his job
+**URL:** https://www.pbs.org/newshour/politics/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved-his-job
+**Added after publication:** true
