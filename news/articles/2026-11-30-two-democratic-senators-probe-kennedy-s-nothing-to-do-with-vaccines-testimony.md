@@ -59,7 +59,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -234,3 +234,10 @@ The Associated Press said Tuilaepa’s comments added to evidence that Kennedy d
 **Publication date:** 2026-11-30
 **Title:** Former Samoan PM denies RFK Jr. visit fueled measles outbreak
 **URL:** https://apnews.com/article/samoa-rfk-jr-measles-vaccine-senate-investigation-c5242a88938f4b80e2712bea3e726bd7
+
+### src_late_92d66a91d8e6f67d — Associated Press, wire, Tier 1, originating
+**Author:** Ali Swenson, Associated Press
+**Publication date:** 2026-11-30
+**Title:** RFK Jr. raised vaccine concerns in Samoa, but that wasn't why he visited, former leader says
+**URL:** https://www.pbs.org/newshour/politics/rfk-jr-raised-vaccine-concerns-in-samoa-but-that-wasnt-why-he-visited-former-leader-says
+**Added after publication:** true
