@@ -191,6 +191,8 @@ related_stories:
   publish_date: '2026-09-23'
   relation: related
   strength: 0.6596
+analyses:
+- '2026-11-29-coalition-turns-victoria-s-unity-into-a-federal-2028-campaign-template'
 ---
 
 ## Victoria’s Coalition win gives Angus Taylor a federal campaign guide
@@ -233,3 +235,8 @@ Sydney University political scientist Luke Mansillo warned that Labor was under 
 **Publication date:** 2026-11-29
 **Title:** Angus Taylor urged to copy Victorian Liberals playbook to defeat federal Labor
 **URL:** https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor
+
+---
+
+<!-- analysis-link:2026-11-29-coalition-turns-victoria-s-unity-into-a-federal-2028-campaign-template -->
+**Going deeper:** [Read MSI's analysis of Victoria’s federal campaign playbook →](/analyses/2026-11-29-coalition-turns-victoria-s-unity-into-a-federal-2028-campaign-template)

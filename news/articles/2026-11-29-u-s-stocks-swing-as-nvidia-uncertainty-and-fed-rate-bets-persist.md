@@ -212,6 +212,8 @@ related_stories:
   publish_date: '2026-11-05'
   relation: related
   strength: 0.7631
+analyses:
+- '2026-11-29-nvidia-s-hearing-fed-pricing-and-2027-earnings-frame-four-market-questions-on-di'
 ---
 ## U.S. stocks swing as Nvidia uncertainty and Fed rate bets persist
 
@@ -254,3 +256,8 @@ MSI previously reported that [Nvidia's rebound fades as investors question the A
 **Publication date:** 2026-11-29
 **Title:** What's behind the recent stock market swings, and what's coming next?
 **URL:** https://www.npr.org/2026/11/29/nx-s1-6054115/whats-behind-the-recent-stock-market-swings-and-whats-coming-next
+
+---
+
+<!-- analysis-link:2026-11-29-nvidia-s-hearing-fed-pricing-and-2027-earnings-frame-four-market-questions-on-di -->
+**Going deeper:** [Read MSI's analysis of four unsettled market questions →](/analyses/2026-11-29-nvidia-s-hearing-fed-pricing-and-2027-earnings-frame-four-market-questions-on-di)
