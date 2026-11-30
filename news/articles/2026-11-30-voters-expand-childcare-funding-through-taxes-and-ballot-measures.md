@@ -62,7 +62,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -256,3 +256,10 @@ The election produced concrete local funding commitments alongside broader promi
 **Publication date:** 2026-11-30
 **Title:** Elections brought more childcare, preschool funding via tax increases
 **URL:** https://apnews.com/article/election-free-childcare-preschool-taxes-81176df30624c6c30a72dd7376c1ae10
+
+### src_late_663234b9411b9802 — Associated Press, wire, Tier 1, originating
+**Author:** Moriah Balingit, Associated Press
+**Publication date:** 2026-11-30
+**Title:** Bipartisan candidates campaigned on childcare funding. Now that they've won, can they deliver?
+**URL:** https://www.pbs.org/newshour/nation/bipartisan-candidates-campaigned-on-childcare-funding-now-that-theyve-won-can-they-deliver
+**Added after publication:** true
