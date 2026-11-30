@@ -37,7 +37,8 @@ topic_tags:
 - disaster, accident and emergency incident
 - transport
 - human interest
-storyline_nexus: []
+storyline_nexus:
+- los-angeles-area-earthquake-and-aftershocks
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -176,8 +177,9 @@ related_stories:
   relation: related
   strength: 0.709
 analyses:
-- '2026-11-29-boccato-s-unprotected-shelves-turn-an-earthquake-and-an-aftershock-into-about-45'
+- 2026-11-29-boccato-s-unprotected-shelves-turn-an-earthquake-and-an-aftershock-into-about-45
 ---
+
 ## Earthquake and aftershock shatter bottles at Los Angeles grocer
 
 **Subtype:** fact
