@@ -62,7 +62,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - The Guardian
   outlet_classes:
@@ -240,3 +240,9 @@ After the allegations surrounding Alice Huang and Nvidia, Treasury Secretary Sco
 **Publication date:** 2026-11-29
 **Title:** Democrats to question Jensen Huang on what information he gave Alice Huang
 **URL:** https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang
+
+### src_late_f3e10519409f2259 — The Guardian, national_daily, Tier 2, originating
+**Publication date:** 2026-11-30
+**Title:** Democrats prepare to question Nvidia CEO over China chip affair | First Thing
+**URL:** https://www.theguardian.com/us-news/2026/nov/30/first-thing-democrats-prepare-to-question-nvidia-ceo-over-china-chip-affair
+**Added after publication:** true
