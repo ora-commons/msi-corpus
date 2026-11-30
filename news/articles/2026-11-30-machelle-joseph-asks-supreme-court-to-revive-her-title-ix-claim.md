@@ -54,7 +54,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -239,3 +239,10 @@ The hearing will examine a legal pathway that has produced decades of employee s
 **Publication date:** 2026-11-30
 **Title:** Supreme Court will hear fired Georgia Tech coach's Title IX case
 **URL:** https://apnews.com/article/supreme-court-title-ix-machelle-joseph-4ba511c608a591496ba42e54ecb22638
+
+### src_late_e9e691f0b3dfa432 — Associated Press, wire, Tier 1, originating
+**Author:** Lindsay Whitehurst, Associated Press
+**Publication date:** 2026-11-30
+**Title:** LISTEN LIVE: Supreme Court hears case on Title IX for school employees
+**URL:** https://www.pbs.org/newshour/politics/listen-live-supreme-court-hears-case-on-title-ix-for-school-employees
+**Added after publication:** true
