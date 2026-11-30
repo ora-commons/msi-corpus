@@ -61,7 +61,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -261,3 +261,10 @@ Congressional questions encompass alleged physical diversion, remote access to o
 **Publication date:** 2026-11-30
 **Title:** Nvidia scandal brings scrutiny of China's access to American-made chips
 **URL:** https://apnews.com/article/nvidia-jensen-huang-china-ai-chips-c4e33f1998a29b8f1497c6d8fe6aa5f5
+
+### src_late_3a2b729177a8091a — Associated Press, wire, Tier 1, originating
+**Author:** Kelvin Chan, Associated Press
+**Publication date:** 2026-11-30
+**Title:** How the Nvidia scandal heightens scrutiny of Chinese access to American chip technology
+**URL:** https://www.pbs.org/newshour/world/how-the-nvidia-scandal-heightens-scrutiny-of-chinese-access-to-american-chip-technology
+**Added after publication:** true
