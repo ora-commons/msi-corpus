@@ -37,7 +37,8 @@ primary_themes:
 topic_tags:
 - politics
 - government
-storyline_nexus: []
+storyline_nexus:
+- jess-wilson-s-victorian-coalition-government
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -158,8 +159,9 @@ cross_article_links:
 draft: false
 related_stories: []
 analyses:
-- '2026-11-29-wilson-s-coalition-confronts-treaty-upper-house-and-delivery-bottlenecks-in-vict'
+- 2026-11-29-wilson-s-coalition-confronts-treaty-upper-house-and-delivery-bottlenecks-in-vict
 ---
+
 ## Wilson-led Coalition outlines Victorian priorities after election win
 
 **Subtype:** fact

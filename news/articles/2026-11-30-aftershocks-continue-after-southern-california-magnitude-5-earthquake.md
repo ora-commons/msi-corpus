@@ -192,6 +192,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-11-30-aftershocks-reveal-concentrated-losses-at-manhattan-beach-buildings-and-boccato-'
 ---
 ## Aftershocks continue after Southern California magnitude 5 earthquake
 
@@ -234,3 +236,8 @@ Earlier MSI reporting [documented the preliminary magnitude 5 earthquake in the 
 **Publication date:** 2026-11-30
 **Title:** Aftershocks anticipated following California's magnitude 5 earthquake
 **URL:** https://apnews.com/article/earthquake-california-manhattan-beach-75fff8c44da8aa851c23e531baecce80
+
+---
+
+<!-- analysis-link:2026-11-30-aftershocks-reveal-concentrated-losses-at-manhattan-beach-buildings-and-boccato- -->
+**Going deeper:** [Read MSI's analysis of aftershock damage and local exposure →](/analyses/2026-11-30-aftershocks-reveal-concentrated-losses-at-manhattan-beach-buildings-and-boccato-)

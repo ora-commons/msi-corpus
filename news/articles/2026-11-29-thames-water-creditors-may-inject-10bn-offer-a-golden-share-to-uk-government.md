@@ -173,6 +173,8 @@ related_stories:
   publish_date: '2026-08-24'
   relation: related
   strength: 0.7939
+analyses:
+- '2026-11-29-creditors-thames-water-rescue-buys-time-without-resolving-the-debt-stack'
 ---
 ## Thames Water creditors may inject £10bn, offer a golden share to UK government
 
@@ -217,3 +219,8 @@ A spokesperson for the Department for Environment, Food and Rural Affairs said: 
 **Publication date:** 2026-11-29
 **Title:** Thames Water creditors to offer UK government ‘golden share‘ in rescue proposal
 **URL:** https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal
+
+---
+
+<!-- analysis-link:2026-11-29-creditors-thames-water-rescue-buys-time-without-resolving-the-debt-stack -->
+**Going deeper:** [Read MSI's analysis of Thames Water's rescue bargain →](/analyses/2026-11-29-creditors-thames-water-rescue-buys-time-without-resolving-the-debt-stack)

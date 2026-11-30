@@ -38,7 +38,8 @@ primary_themes:
 - voter support shifts
 topic_tags:
 - politics
-storyline_nexus: []
+storyline_nexus:
+- jess-wilson-s-victorian-coalition-government
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -164,6 +165,7 @@ related_stories:
   relation: related
   strength: 0.6568
 ---
+
 ## Victorian Labor faces calls for a review after historic state election defeat
 
 **Subtype:** fact

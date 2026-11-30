@@ -44,7 +44,8 @@ topic_tags:
 - political process
 - macroeconomics
 - unemployment
-storyline_nexus: []
+storyline_nexus:
+- jess-wilson-s-victorian-coalition-government
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -191,6 +192,7 @@ related_stories:
   relation: related
   strength: 0.6596
 ---
+
 ## Victoria’s Coalition win gives Angus Taylor a federal campaign guide
 
 **Subtype:** fact
