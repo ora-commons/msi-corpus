@@ -197,6 +197,8 @@ related_stories:
   publish_date: '2026-11-25'
   relation: related
   strength: 0.7894
+analyses:
+- '2026-11-29-hassett-turns-nvidia-chip-security-questions-into-a-measure-of-competitive-tempo'
 ---
 ## Hassett minimizes possible Nvidia chip security risk before hearings
 
@@ -236,3 +238,8 @@ Republican Sen. Pete Ricketts of Nebraska, who sits on the Senate Banking Commit
 **Publication date:** 2026-11-29
 **Title:** White House downplays Nvidia security risk ahead of hearing
 **URL:** https://apnews.com/article/nvidia-trump-affair-congress-jensen-huang-770bcfe4050976939bccb297a14ebb4b
+
+---
+
+<!-- analysis-link:2026-11-29-hassett-turns-nvidia-chip-security-questions-into-a-measure-of-competitive-tempo -->
+**Going deeper:** [Read MSI's analysis of Hassett's pre-hearing Nvidia messaging →](/analyses/2026-11-29-hassett-turns-nvidia-chip-security-questions-into-a-measure-of-competitive-tempo)

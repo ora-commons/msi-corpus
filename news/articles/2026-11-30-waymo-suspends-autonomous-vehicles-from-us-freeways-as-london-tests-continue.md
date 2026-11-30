@@ -211,6 +211,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-11-30-waymo-s-freeway-suspension-sharpens-the-evidence-gap-in-london-s-robotaxi-debate'
 ---
 ## Waymo suspends autonomous vehicles from US freeways as London tests continue
 
@@ -258,3 +260,8 @@ Wolmar concluded that London could prove the ultimate test for driverless cars a
 **Publication date:** 2026-11-30
 **Title:** Tech companies reckon London’s the perfect testing ground for ‘driverless’ cars. Tell that to my mate Pete | Christian Wolmar
 **URL:** https://www.theguardian.com/commentisfree/2026/nov/30/tech-companies-london-driverless-cars-automated-taxis
+
+---
+
+<!-- analysis-link:2026-11-30-waymo-s-freeway-suspension-sharpens-the-evidence-gap-in-london-s-robotaxi-debate -->
+**Going deeper:** [Read MSI's analysis of Waymo suspension and London robotaxi rules →](/analyses/2026-11-30-waymo-s-freeway-suspension-sharpens-the-evidence-gap-in-london-s-robotaxi-debate)
