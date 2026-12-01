@@ -40,7 +40,8 @@ primary_themes:
 topic_tags:
 - politics
 - government
-storyline_nexus: []
+storyline_nexus:
+- cornyn-s-standoff-over-gaiser-s-texas-judgeship
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -215,6 +216,7 @@ related_stories:
   relation: related
   strength: 0.6645
 ---
+
 ## Cornyn clashes with Cruz; Gaiser does not appear at Senate hearing
 
 **Subtype:** fact

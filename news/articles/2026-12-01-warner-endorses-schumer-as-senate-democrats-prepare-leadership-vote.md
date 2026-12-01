@@ -78,7 +78,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -274,3 +274,10 @@ Before Tuesday’s ballot, [MSI previously reported](/articles/2026-11-30-schume
 **Publication date:** 2026-12-01
 **Title:** Schumer and Van Hollen face off to become Senate Democratic leader
 **URL:** https://apnews.com/article/schumer-van-hollen-senate-democrats-cd7901af20eab71fd9a282c3a7d665c4
+
+### src_late_ea41c61cf60bb7bf — Associated Press, wire, Tier 1, originating
+**Author:** Mary Clare Jalonick, Associated Press, Joey Cappelletti, Associated Press
+**Publication date:** 2026-12-01
+**Title:** Schumer and Van Hollen face off in secret vote to become Senate Democratic leader
+**URL:** https://www.pbs.org/newshour/politics/schumer-and-van-hollen-face-off-in-secret-vote-to-become-senate-democratic-leader
+**Added after publication:** true

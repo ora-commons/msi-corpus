@@ -32,7 +32,8 @@ primary_themes:
 topic_tags:
 - politics
 - judiciary
-storyline_nexus: []
+storyline_nexus:
+- cornyn-s-standoff-over-gaiser-s-texas-judgeship
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -196,6 +197,7 @@ related_stories:
   relation: related
   strength: 0.6774
 ---
+
 ## Cornyn blocks Justice Department nominee for Texas federal judgeship
 
 **Subtype:** fact
