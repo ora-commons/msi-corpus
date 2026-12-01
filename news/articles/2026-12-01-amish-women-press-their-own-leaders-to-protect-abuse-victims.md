@@ -1,9 +1,21 @@
 ---
 headline: Amish women press their own leaders to protect abuse victims
-secondary_headline: Wayne County sheriff's letter urges Amish bishops to cooperate with police
+secondary_headline: Wayne County sheriff's letter urges Amish bishops to cooperate
+  with police
 publish_date: '2026-12-01'
-lede: More than 100 Amish people gathered recently at a community center in Millersburg, Ohio, where Katie Troyer called on leaders of her religious group to protect victims of sexual abuse and domestic violence. Troyer said many victims remain silent and that women who come forward can face further victimization by church leadership. Separately, Wayne County Sheriff's Office Detective Kirk Shelly has urged Amish bishops to report suspected abuse and allow law enforcement to act.
-nut_graf: The Millersburg meeting reflects an increasingly public response to sexual abuse and domestic violence in the nation's second-largest Amish community, as women speak out from within it and law enforcement presses for closer cooperation. Mark Hochstetler, a member of the community's Restoration Team, said requiring the team to call police in every case could deter victims from seeking help from church leaders; Holmes County Detective Lt. Jim Henry said forgiveness does not remove the need for accountability.
+lede: More than 100 Amish people gathered recently at a community center in Millersburg,
+  Ohio, where Katie Troyer called on leaders of her religious group to protect victims
+  of sexual abuse and domestic violence. Troyer said many victims remain silent and
+  that women who come forward can face further victimization by church leadership.
+  Separately, Wayne County Sheriff's Office Detective Kirk Shelly has urged Amish
+  bishops to report suspected abuse and allow law enforcement to act.
+nut_graf: The Millersburg meeting reflects an increasingly public response to sexual
+  abuse and domestic violence in the nation's second-largest Amish community, as women
+  speak out from within it and law enforcement presses for closer cooperation. Mark
+  Hochstetler, a member of the community's Restoration Team, said requiring the team
+  to call police in every case could deter victims from seeking help from church leaders;
+  Holmes County Detective Lt. Jim Henry said forgiveness does not remove the need
+  for accountability.
 primary_entities:
 - Katie Troyer
 - Amish
@@ -48,7 +60,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -145,109 +158,8 @@ cross_article_links:
   strength: 0.5893
   confidence: medium
 draft: false
-related_stories:
-- slug: 2026-12-01-nhs-draft-guidance-urges-staff-to-identify-domestic-abuse-in-overlooked-groups
-  headline: NHS draft guidance urges staff to identify domestic abuse in overlooked groups
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.6219
-- slug: 2026-11-22-trusted-messengers-seen-as-key-to-ending-measles-outbreak-in-amish-communities
-  headline: Trusted messengers seen as key to ending measles outbreak in Amish communities
-  publish_date: '2026-11-22'
-  relation: related
-  strength: 0.6083
-- slug: 2026-11-18-giuffre-s-sister-in-law-sees-accountability-ahead-on-epstein-files-law-anniversa
-  headline: Giuffre's sister-in-law sees accountability ahead on Epstein files law anniversary
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.6072
-- slug: 2026-11-17-charismatic-worship-spreads-as-deliverance-ministries-grow-in-american-churches
-  headline: Charismatic worship spreads as deliverance ministries grow in American churches
-  publish_date: '2026-11-17'
-  relation: related
-  strength: 0.6004
-- slug: 2026-11-10-pennsylvania-uses-home-visits-to-boost-measles-vaccination-among-amish-families
-  headline: Pennsylvania uses home visits to boost measles vaccination among Amish families
-  publish_date: '2026-11-10'
-  relation: related
-  strength: 0.6112
-- slug: 2026-10-29-amanda-stoker-faces-criticism-as-queensland-domestic-violence-minister
-  headline: Amanda Stoker faces criticism as Queensland domestic violence minister
-  publish_date: '2026-10-29'
-  relation: related
-  strength: 0.6011
-- slug: 2026-10-29-two-cornell-defendants-seek-removal-of-ag-james-as-special-prosecutor
-  headline: Two Cornell defendants seek removal of AG James as special prosecutor
-  publish_date: '2026-10-29'
-  relation: related
-  strength: 0.5983
-- slug: 2026-10-29-james-s-office-seeks-outside-counsel-for-cornell-sex-crime-probe
-  headline: James's office seeks outside counsel for Cornell sex-crime probe
-  publish_date: '2026-10-29'
-  relation: related
-  strength: 0.5922
-- slug: 2026-10-24-new-york-archdiocese-reaches-800m-clergy-abuse-claims-deal-pending-sign-offs
-  headline: New York archdiocese reaches $800M clergy-abuse claims deal, pending sign-offs
-  publish_date: '2026-10-24'
-  relation: related
-  strength: 0.5987
-- slug: 2026-09-30-massachusetts-ag-finds-270-catholic-clerics-abused-nearly-1-000-children
-  headline: Massachusetts AG finds 270+ Catholic clerics abused nearly 1,000 children
-  publish_date: '2026-09-30'
-  relation: related
-  strength: 0.614
-- slug: 2026-09-28-cornell-task-force-finds-35-of-undergrad-women-reported-nonconsensual-sexual-con
-  headline: Cornell task force finds 35% of undergrad women reported nonconsensual sexual contact
-  publish_date: '2026-09-28'
-  relation: related
-  strength: 0.5928
-- slug: 2026-09-24-pennsylvania-measles-outbreak-kills-four-as-health-workers-door-knock-amish-comm
-  headline: Pennsylvania measles outbreak kills four as health workers door-knock Amish communities
-  publish_date: '2026-09-24'
-  relation: related
-  strength: 0.5945
-- slug: 2026-06-21-memphis-observers-track-trump-anti-crime-taskforce-allege-intimidation
-  headline: Memphis observers track Trump anti-crime taskforce, allege intimidation
-  publish_date: '2026-06-21'
-  relation: related
-  strength: 0.6198
-- slug: 2026-03-05-rhode-island-clergy-abuse-report-brings-vindication-and-renewed-calls-for-accoun
-  headline: Rhode Island clergy abuse report brings vindication and renewed calls for accountability
-  publish_date: '2026-03-05'
-  relation: related
-  strength: 0.6208
-- slug: 2026-03-25-law-enforcement-to-monitor-threats-to-jewish-and-muslim-communities
-  headline: Law enforcement to monitor threats to Jewish and Muslim communities
-  publish_date: '2026-03-25'
-  relation: related
-  strength: 0.6176
-- slug: 2026-03-24-law-enforcement-boosts-security-for-jewish-and-muslim-communities-nationwide
-  headline: Law enforcement boosts security for Jewish and Muslim communities nationwide
-  publish_date: '2026-03-24'
-  relation: related
-  strength: 0.6065
-- slug: 2026-05-06-events-mark-missing-and-murdered-indigenous-peoples-awareness-day
-  headline: Events mark Missing and Murdered Indigenous Peoples awareness day
-  publish_date: '2026-05-06'
-  relation: related
-  strength: 0.5972
-- slug: 2026-04-18-ohio-nursing-homes-send-patients-to-homeless-shelters-inspectors-say
-  headline: Ohio nursing homes send patients to homeless shelters, inspectors say
-  publish_date: '2026-04-18'
-  relation: related
-  strength: 0.5991
-- slug: 2026-03-26-michigan-launches-safe-prisons-initiative-amid-growing-assaults-concerns
-  headline: Michigan launches “safe prisons” initiative amid growing assaults, concerns
-  publish_date: '2026-03-26'
-  relation: related
-  strength: 0.6006
-- slug: 2026-04-19-ohio-nursing-homes-discharge-homeless-patients-to-shelters-federal-says
-  headline: Ohio nursing homes discharge homeless patients to shelters, federal says
-  publish_date: '2026-04-19'
-  relation: related
-  strength: 0.5969
+related_stories: []
 ---
-
 ## Amish women press their own leaders to protect abuse victims
 
 **Subtype:** fact
