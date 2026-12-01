@@ -64,7 +64,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -237,3 +237,10 @@ Earlier, [Main Street Independent reported that Christa Pike had returned to the
 **Publication date:** 2026-12-01
 **Title:** Christa Pike being kept in isolation, attorneys say
 **URL:** https://apnews.com/article/christa-pike-tennessee-failed-execution-prison-isolation-23c24d4309ebe08f6dd3d9287d9893b4
+
+### src_late_9bb25abe64cf0353 — Associated Press, wire, Tier 1, originating
+**Author:** Kristin M. Hall, Associated Press
+**Publication date:** 2026-12-01
+**Title:** Christa Pike's attorneys say she is being kept in isolation after failed execution
+**URL:** https://www.pbs.org/newshour/nation/christa-pikes-attorneys-say-she-is-being-kept-in-isolation-after-failed-execution
+**Added after publication:** true

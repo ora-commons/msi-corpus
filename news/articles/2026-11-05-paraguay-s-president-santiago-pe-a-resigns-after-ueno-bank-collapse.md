@@ -28,7 +28,8 @@ primary_themes:
 topic_tags:
 - politics
 - banking
-storyline_nexus: []
+storyline_nexus:
+- paraguay-s-ueno-bank-crisis
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -149,6 +150,7 @@ cross_article_links:
 draft: false
 related_stories: []
 ---
+
 ## Paraguay's president Santiago Peña resigns after Ueno Bank collapse
 
 **Subtype:** fact

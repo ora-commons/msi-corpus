@@ -31,7 +31,8 @@ topic_tags:
 - politics
 - corruption
 - banking
-storyline_nexus: []
+storyline_nexus:
+- paraguay-s-ueno-bank-crisis
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -178,6 +179,7 @@ related_stories:
   relation: related
   strength: 0.8069
 ---
+
 ## Paraguay's Peña convicted by Senate, held under house arrest over bank collapse
 
 **Subtype:** fact

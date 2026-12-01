@@ -29,7 +29,8 @@ primary_themes:
 topic_tags:
 - politics
 - banking
-storyline_nexus: []
+storyline_nexus:
+- paraguay-s-ueno-bank-crisis
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -155,6 +156,7 @@ related_stories:
   relation: related
   strength: 0.8955
 ---
+
 ## Paraguay lawmakers impeach Peña after Ueno Bank collapse
 
 **Subtype:** fact

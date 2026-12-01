@@ -44,7 +44,8 @@ primary_themes:
 - Public trust and political accountability
 topic_tags:
 - banking
-storyline_nexus: []
+storyline_nexus:
+- paraguay-s-ueno-bank-crisis
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -197,6 +198,7 @@ related_stories:
   relation: related
   strength: 0.8305
 ---
+
 ## Paraguay charges ousted President Santiago Peña over Ueno Bank collapse
 
 **Subtype:** fact

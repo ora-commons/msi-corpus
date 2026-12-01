@@ -44,7 +44,8 @@ primary_themes:
 topic_tags:
 - banking
 - economy
-storyline_nexus: []
+storyline_nexus:
+- paraguay-s-ueno-bank-crisis
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -185,6 +186,7 @@ related_stories:
   relation: related
   strength: 0.7251
 ---
+
 ## Paraguay starts first payouts to frozen Ueno Bank depositors as millions wait
 
 **Subtype:** fact

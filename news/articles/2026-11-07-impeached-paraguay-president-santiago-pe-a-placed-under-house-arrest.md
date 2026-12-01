@@ -37,7 +37,8 @@ primary_themes:
 topic_tags:
 - banking
 - corruption
-storyline_nexus: []
+storyline_nexus:
+- paraguay-s-ueno-bank-crisis
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -173,6 +174,7 @@ related_stories:
   relation: related
   strength: 0.8084
 ---
+
 ## Impeached Paraguay president Santiago Peña placed under house arrest
 
 **Subtype:** fact

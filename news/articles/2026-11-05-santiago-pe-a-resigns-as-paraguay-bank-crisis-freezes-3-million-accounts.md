@@ -35,7 +35,8 @@ primary_themes:
 topic_tags:
 - banking
 - government
-storyline_nexus: []
+storyline_nexus:
+- paraguay-s-ueno-bank-crisis
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -166,6 +167,7 @@ related_stories:
   relation: related
   strength: 0.881
 ---
+
 ## Santiago Peña resigns as Paraguay bank crisis freezes 3 million accounts
 
 **Subtype:** fact
