@@ -204,6 +204,8 @@ related_stories:
   publish_date: '2026-10-19'
   relation: related
   strength: 0.7002
+analyses:
+- '2026-11-30-kim-jong-un-s-planned-china-visit-could-convert-nuclear-leverage-into-standing'
 ---
 ## Kim Jong Un is expected to leave for China Monday, could be back by Thursday
 
@@ -248,3 +250,8 @@ Kim's trip completes the sequence MSI has tracked: [Xi Jinping's June meeting wi
 **Publication date:** 2026-11-30
 **Title:** Kim Jong Un’s First State Visit to China Signals His Growing Clout
 **URL:** https://www.wsj.com/world/asia/kim-jong-uns-first-state-visit-to-china-signals-his-growing-clout-8bce96c8
+
+---
+
+<!-- analysis-link:2026-11-30-kim-jong-un-s-planned-china-visit-could-convert-nuclear-leverage-into-standing -->
+**Going deeper:** [Read MSI's analysis of Kim Jong Un's planned China visit →](/analyses/2026-11-30-kim-jong-un-s-planned-china-visit-could-convert-nuclear-leverage-into-standing)
