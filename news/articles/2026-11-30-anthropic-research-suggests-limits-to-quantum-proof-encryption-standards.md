@@ -26,7 +26,7 @@ topic_tags:
 - scientific research
 - science and technology
 storyline_nexus:
-- ai-industry-regulation
+- anthropic-research-into-quantum-proof-encryption
 storyline_continuity:
   decision: topical
   selected_prior_ids: []
@@ -189,6 +189,7 @@ related_stories:
   relation: related
   strength: 0.6917
 ---
+
 ## Anthropic research suggests limits to quantum-proof encryption standards
 
 **Subtype:** fact

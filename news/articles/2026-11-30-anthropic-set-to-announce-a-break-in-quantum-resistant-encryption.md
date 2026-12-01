@@ -37,7 +37,7 @@ primary_themes:
 topic_tags:
 - artificial intelligence
 storyline_nexus:
-- ai-industry-regulation
+- anthropic-research-into-quantum-proof-encryption
 storyline_continuity:
   decision: topical
   selected_prior_ids: []
@@ -207,6 +207,7 @@ related_stories:
   relation: related
   strength: 0.7194
 ---
+
 ## Anthropic set to announce a break in quantum-resistant encryption
 
 **Subtype:** fact
