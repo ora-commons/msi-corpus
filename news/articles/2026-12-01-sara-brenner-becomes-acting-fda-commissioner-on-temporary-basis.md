@@ -61,10 +61,12 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
+  - The Guardian
   outlet_classes:
+  - national_daily
   - wire
   highest_reliability_tier: 1
   has_originating: true
@@ -253,3 +255,9 @@ Dr. Marty Makary, Trump's first pick for the role, resigned last May after a str
 **Publication date:** 2026-12-01
 **Title:** RFK Jr. names MAHA ally to lead FDA on temporary basis
 **URL:** https://apnews.com/article/fda-brenner-rfk-commissioner-314e69c5c8fe47165f79263f6b4b7b24
+
+### src_late_4fcfea8e849993c1 — The Guardian, national_daily, Tier 2, originating
+**Publication date:** 2026-12-01
+**Title:** Former RFK Jr adviser Sara Brenner named acting FDA commissioner
+**URL:** https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair
+**Added after publication:** true
