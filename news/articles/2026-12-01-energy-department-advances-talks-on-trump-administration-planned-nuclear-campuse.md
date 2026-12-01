@@ -1,9 +1,20 @@
 ---
-headline: Energy Department advances talks on Trump administration planned nuclear campuses
+headline: Energy Department advances talks on Trump administration planned nuclear
+  campuses
 secondary_headline: Congress must approve new permanent nuclear waste storage locations
 publish_date: '2026-12-01'
-lede: Federal officials announced Tuesday that Oklahoma is one of three states chosen to host the Trump administration’s planned Nuclear Lifecycle Innovation Campuses. The U.S. Department of Energy’s Office of Nuclear Energy said it is moving forward with drafting host agreements with Oklahoma, Utah and Tennessee. Each planned campus must serve as a nuclear waste disposal site, and Congress must approve new permanent storage locations before the projects can proceed. The announcement advances federal-state negotiations but does not remove the approval requirement.
-nut_graf: The Trump administration’s selection advances federal-state negotiations, but Congress must still approve any new permanent storage location for waste remaining from the spent uranium used to produce nuclear energy. In Oklahoma, six communities want to host the planned campus, and state leaders say it could expand nuclear research and development into uses including biotechnology and aerospace.
+lede: Federal officials announced Tuesday that Oklahoma is one of three states chosen
+  to host the Trump administration’s planned Nuclear Lifecycle Innovation Campuses.
+  The U.S. Department of Energy’s Office of Nuclear Energy said it is moving forward
+  with drafting host agreements with Oklahoma, Utah and Tennessee. Each planned campus
+  must serve as a nuclear waste disposal site, and Congress must approve new permanent
+  storage locations before the projects can proceed. The announcement advances federal-state
+  negotiations but does not remove the approval requirement.
+nut_graf: The Trump administration’s selection advances federal-state negotiations,
+  but Congress must still approve any new permanent storage location for waste remaining
+  from the spent uranium used to produce nuclear energy. In Oklahoma, six communities
+  want to host the planned campus, and state leaders say it could expand nuclear research
+  and development into uses including biotechnology and aerospace.
 primary_entities:
 - U.S. Department of Energy
 - Office of Nuclear Energy
@@ -47,7 +58,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -145,13 +157,14 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories:
-- slug: 2026-11-30-gas-projects-gain-ground-in-the-us-power-connection-queue
-  headline: Gas projects gain ground in the US power connection queue
-  publish_date: '2026-11-30'
+- slug: 2026-12-01-utah-pursues-remote-nuclear-campus-as-state-drafts-waste-zone-exemptions
+  headline: Utah pursues remote nuclear campus as state drafts waste-zone exemptions
+  publish_date: '2026-12-01'
   relation: related
-  strength: 0.6442
+  strength: 0.7536
 - slug: 2026-11-07-reports-trump-administration-weighs-four-underwater-datacenters-off-maine-alaska
-  headline: 'Reports: Trump administration weighs four underwater datacenters off Maine, Alaska'
+  headline: 'Reports: Trump administration weighs four underwater datacenters off
+    Maine, Alaska'
   publish_date: '2026-11-07'
   relation: related
   strength: 0.6822
@@ -159,103 +172,48 @@ related_stories:
   headline: Tribal leaders say Trump's changes could endanger tribal sites nationwide
   publish_date: '2026-11-07'
   relation: related
-  strength: 0.654
-- slug: 2026-11-08-federal-records-identify-almost-200-proposed-or-in-the-works-pipeline-projects
-  headline: Federal records identify almost 200 proposed or in-the-works pipeline projects
-  publish_date: '2026-11-08'
-  relation: related
-  strength: 0.638
-- slug: 2026-10-31-trump-administration-backs-90-of-184-operating-us-coal-plants-analysis-finds
-  headline: Trump administration backs 90 of 184 operating US coal plants, analysis finds
-  publish_date: '2026-10-31'
-  relation: related
-  strength: 0.6394
-- slug: 2026-10-22-federal-agencies-advance-plans-for-floating-reactors-and-nuclear-cargo-ships
-  headline: Federal agencies advance plans for floating reactors and nuclear cargo ships
-  publish_date: '2026-10-22'
-  relation: related
-  strength: 0.6472
+  strength: 0.6538
 - slug: 2026-07-28-five-states-agree-to-host-nuclear-waste-storage-campuses
   headline: Five states agree to host nuclear waste storage campuses
   publish_date: '2026-07-28'
   relation: related
-  strength: 0.8055
+  strength: 0.8046
 - slug: 2026-08-26-army-picks-five-companies-for-nuclear-microreactor-work-at-bases
   headline: Army picks five companies for nuclear microreactor work at bases
   publish_date: '2026-08-26'
   relation: related
-  strength: 0.664
-- slug: 2026-09-04-data-center-operators-redesign-sites-as-15-states-weigh-moratoriums
-  headline: Data center operators redesign sites as 15 states weigh moratoriums
-  publish_date: '2026-09-04'
-  relation: related
-  strength: 0.6438
-- slug: 2026-09-03-trump-administration-opens-federal-review-of-california-coastal-program
-  headline: Trump administration opens federal review of California coastal program
-  publish_date: '2026-09-03'
-  relation: related
-  strength: 0.6435
+  strength: 0.6644
 - slug: 2026-08-26-trump-administration-approves-wave-energy-test-site-off-oregon-coast
   headline: Trump administration approves wave energy test site off Oregon coast
   publish_date: '2026-08-26'
   relation: related
-  strength: 0.6551
+  strength: 0.655
 - slug: 2026-08-12-energy-fuels-to-more-than-double-white-mesa-mill-output-as-tribe-demands-shutdow
-  headline: Energy Fuels to more than double White Mesa Mill output as tribe demands shutdown
+  headline: Energy Fuels to more than double White Mesa Mill output as tribe demands
+    shutdown
   publish_date: '2026-08-12'
   relation: related
-  strength: 0.666
+  strength: 0.6653
 - slug: 2026-04-17-wyoming-communities-ask-for-time-as-federal-nuclear-push-meets-waste-storage-deb
-  headline: Wyoming communities ask for time as federal nuclear push meets waste storage debate
+  headline: Wyoming communities ask for time as federal nuclear push meets waste storage
+    debate
   publish_date: '2026-04-17'
   relation: related
-  strength: 0.7059
-- slug: 2026-07-24-trump-administration-admits-canceling-clean-energy-grants-based-on-political-cri
-  headline: Trump administration admits canceling clean energy grants based on political criteria
-  publish_date: '2026-07-24'
-  relation: related
-  strength: 0.6467
-- slug: 2026-06-09-nuclear-power-sees-revival-as-ai-demand-public-support-rise
-  headline: Nuclear power sees revival as AI demand, public support rise
-  publish_date: '2026-06-09'
-  relation: related
-  strength: 0.6689
-- slug: 2026-06-15-trump-uses-wartime-powers-to-push-75m-oakland-coal-terminal
-  headline: Trump uses wartime powers to push $75M Oakland coal terminal
-  publish_date: '2026-06-15'
-  relation: related
-  strength: 0.6657
-- slug: 2026-07-23-port-of-long-beach-signs-agreement-to-explore-on-site-nuclear-power
-  headline: Port of Long Beach signs agreement to explore on-site nuclear power
-  publish_date: '2026-07-23'
-  relation: related
-  strength: 0.6388
-- slug: 2026-06-12-trump-targets-forest-fire-research-as-west-braces-for-wildfire-season
-  headline: Trump targets forest fire research as West braces for wildfire season
-  publish_date: '2026-06-12'
-  relation: related
-  strength: 0.6449
-- slug: 2026-05-21-trump-order-spurs-u-s-push-for-deep-sea-mining-but-questions-remain
-  headline: Trump order spurs U.S. push for deep-sea mining, but questions remain
-  publish_date: '2026-05-21'
-  relation: related
-  strength: 0.6491
-- slug: 2026-05-22-trump-order-sparks-deep-sea-mining-push-as-regulators-race-to-fast-track-permits
-  headline: Trump order sparks deep-sea mining push as regulators race to fast-track permits
-  publish_date: '2026-05-22'
-  relation: related
-  strength: 0.6449
+  strength: 0.7051
 image:
   url: /articles/2026-12-01-energy-department-advances-talks-on-trump-administration-planned-nuclear-campuse.png
-  alt: "Illustration accompanying article: Energy Department advances talks on Trump administration planned nuclear campuses"
+  alt: 'Illustration accompanying article: Energy Department advances talks on Trump
+    administration planned nuclear campuses'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:google/gemini-3.1-flash-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:google/gemini-3.1-flash-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Energy Department advances talks on Trump administration planned nuclear campuses
 
 **Subtype:** fact

@@ -2,8 +2,17 @@
 headline: Rhode Island advocates press Supreme Court to preserve assault weapons ban
 secondary_headline: Rhode Island law bans sale and manufacture, not possession
 publish_date: '2026-12-01'
-lede: Gun safety advocates and elected officials gathered Tuesday in the Rhode Island State House Library, where more than two dozen people urged the U.S. Supreme Court to uphold state bans on assault-style weapons. The rally came ahead of oral arguments scheduled for Wednesday in two cases challenging assault-weapons bans in Illinois and Connecticut, as advocates fear Rhode Island's 2025 law could be repealed next spring.
-nut_graf: The cases ask the justices to decide whether the Second Amendment protects the right to possess AR-15s and similar semiautomatic rifles. Advocates said the outcome could determine whether Rhode Island keeps its 2025 ban on manufacturing and selling military-style firearms, while the justices could also weigh separate restrictions on high-capacity magazines.
+lede: Gun safety advocates and elected officials gathered Tuesday in the Rhode Island
+  State House Library, where more than two dozen people urged the U.S. Supreme Court
+  to uphold state bans on assault-style weapons. The rally came ahead of oral arguments
+  scheduled for Wednesday in two cases challenging assault-weapons bans in Illinois
+  and Connecticut, as advocates fear Rhode Island's 2025 law could be repealed next
+  spring.
+nut_graf: The cases ask the justices to decide whether the Second Amendment protects
+  the right to possess AR-15s and similar semiautomatic rifles. Advocates said the
+  outcome could determine whether Rhode Island keeps its 2025 ban on manufacturing
+  and selling military-style firearms, while the justices could also weigh separate
+  restrictions on high-capacity magazines.
 primary_entities:
 - Rhode Island
 - U.S. Supreme Court
@@ -45,7 +54,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -147,113 +157,58 @@ related_stories:
   headline: Supreme Court to hear case on whether the Second Amendment protects AR-15s
   publish_date: '2026-11-27'
   relation: related
-  strength: 0.7748
+  strength: 0.774
 - slug: 2026-11-28-trump-administration-calls-assault-weapons-bans-unconstitutional
   headline: Trump administration calls assault weapons bans unconstitutional
   publish_date: '2026-11-28'
   relation: related
-  strength: 0.7164
+  strength: 0.7149
 - slug: 2026-11-30-at-least-16-million-weapons-covered-by-expired-federal-ban-remain-in-circulation
   headline: At least 16 million weapons covered by expired federal ban remain in circulation
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.7002
+  strength: 0.6991
 - slug: 2026-10-29-relatives-of-sandy-hook-victims-ask-supreme-court-to-preserve-rifle-bans
   headline: Relatives of Sandy Hook victims ask Supreme Court to preserve rifle bans
   publish_date: '2026-10-29'
   relation: related
-  strength: 0.7666
+  strength: 0.7662
 - slug: 2026-11-16-justices-reject-maryland-gun-carry-challenge-as-thomas-backs-narrower-case
-  headline: Justices reject Maryland gun-carry challenge as Thomas backs narrower case
+  headline: Justices reject Maryland gun-carry challenge as Thomas backs narrower
+    case
   publish_date: '2026-11-16'
   relation: related
-  strength: 0.6717
-- slug: 2026-11-12-some-gun-rights-advocates-seek-democratic-allies-after-midterm-election-wins
-  headline: Some gun rights advocates seek Democratic allies after midterm election wins
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.6282
+  strength: 0.6718
 - slug: 2026-10-25-massachusetts-voters-weigh-gun-registry-law-as-idaho-voters-consider-state-firea
-  headline: Massachusetts voters weigh gun registry law as Idaho voters consider state firearm
+  headline: Massachusetts voters weigh gun registry law as Idaho voters consider state
+    firearm
   publish_date: '2026-10-25'
   relation: related
-  strength: 0.6769
-- slug: 2026-10-15-young-voters-split-on-gun-control-despite-shared-fear-of-mass-shootings
-  headline: Young voters split on gun control despite shared fear of mass shootings
-  publish_date: '2026-10-15'
-  relation: related
-  strength: 0.6411
+  strength: 0.6759
 - slug: 2026-06-30-supreme-court-to-review-state-bans-on-ar-15-style-rifles
   headline: Supreme Court to review state bans on AR-15-style rifles
   publish_date: '2026-06-30'
   relation: related
-  strength: 0.7671
+  strength: 0.767
 - slug: 2026-07-17-3rd-circuit-voids-new-jersey-s-assault-weapons-ban
   headline: 3rd Circuit voids New Jersey's assault-weapons ban
   publish_date: '2026-07-17'
   relation: related
-  strength: 0.7049
-- slug: 2026-05-18-supreme-court-likely-to-strike-down-hawaii-gun-restrictions
-  headline: Supreme Court likely to strike down Hawaii gun restrictions
-  publish_date: '2026-05-18'
-  relation: related
-  strength: 0.71
-- slug: 2026-07-10-seventh-circuit-upholds-illinois-ban-on-semiautomatic-weapons
-  headline: Seventh Circuit upholds Illinois ban on semiautomatic weapons
-  publish_date: '2026-07-10'
-  relation: related
-  strength: 0.6787
-- slug: 2026-05-06-trump-administration-sues-denver-over-assault-weapons-ban
-  headline: Trump administration sues Denver over assault weapons ban
-  publish_date: '2026-05-06'
-  relation: related
-  strength: 0.6872
-- slug: 2026-06-25-supreme-court-strikes-down-hawaii-s-gun-restrictions-on-private-property
-  headline: Supreme Court strikes down Hawaii's gun restrictions on private property
-  publish_date: '2026-06-25'
-  relation: related
-  strength: 0.6623
-- slug: 2026-08-13-justice-department-does-not-seek-stay-of-texas-firearms-ruling
-  headline: Justice Department does not seek stay of Texas firearms ruling
-  publish_date: '2026-08-13'
-  relation: related
-  strength: 0.6193
-- slug: 2026-05-16-spanberger-signs-virginia-assault-firearms-ban-gun-rights-groups-sue
-  headline: Spanberger signs Virginia 'assault firearms' ban; gun-rights groups sue
-  publish_date: '2026-05-16'
-  relation: related
-  strength: 0.6639
-- slug: 2026-06-26-hawaii-gun-ruling-draws-praise-from-rights-groups-warnings-from-experts
-  headline: Hawaii gun ruling draws praise from rights groups, warnings from experts
-  publish_date: '2026-06-26'
-  relation: related
-  strength: 0.6482
-- slug: 2026-06-25-supreme-court-strikes-down-hawaii-s-vampire-rule-for-gun-owners
-  headline: Supreme Court strikes down Hawaii's 'vampire rule' for gun owners
-  publish_date: '2026-06-25'
-  relation: related
-  strength: 0.6393
-- slug: 2026-01-19-hawaii-gun-law-faces-supreme-court-scrutiny-over-private-property-default-rule
-  headline: Hawaii gun law faces Supreme Court scrutiny over private property default rule
-  publish_date: '2026-01-19'
-  relation: related
-  strength: 0.654
-- slug: 2026-04-29-connecticut-passes-convertible-pistols-ban-after-glock-switch-concerns
-  headline: Connecticut passes “convertible pistols” ban after Glock switch concerns
-  publish_date: '2026-04-29'
-  relation: related
-  strength: 0.6437
+  strength: 0.7045
 image:
   url: /articles/2026-12-01-rhode-island-advocates-press-supreme-court-to-preserve-assault-weapons-ban.png
-  alt: "Illustration accompanying article: Rhode Island advocates press Supreme Court to preserve assault weapons ban"
+  alt: 'Illustration accompanying article: Rhode Island advocates press Supreme Court
+    to preserve assault weapons ban'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:google/gemini-3.1-flash-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:google/gemini-3.1-flash-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Rhode Island advocates press Supreme Court to preserve assault weapons ban
 
 **Subtype:** fact

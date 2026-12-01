@@ -2,8 +2,18 @@
 headline: U.N. maritime panel cancels shipping emissions vote after U.S. opposition
 secondary_headline: About 80 of the IMO's 176 member states back the net-zero framework
 publish_date: '2026-12-01'
-lede: An International Maritime Organization panel canceled a Dec. 4 special meeting where member nations were expected to vote on rules requiring shipowners to cut greenhouse-gas emissions. The U.S. and other major oil-producing countries have pushed back on the yearslong effort, saying it amounts to an unfair global tax. Negotiations over the rules will continue at this week's Marine Environment Protection Committee meeting in London.
-nut_graf: The setback leaves the sector's emissions-charge timetable unsettled, and The Wall Street Journal reported that shipowners worldwide will likely have to wait until next year, at the earliest, for clarity. Shipping accounts for roughly 3% of global carbon-dioxide emissions, and the sector has a target to cut them to zero by 2050, but the framework meant to put a price on ships' carbon output has already been delayed once, with its formal adoption postponed in October of last year.
+lede: An International Maritime Organization panel canceled a Dec. 4 special meeting
+  where member nations were expected to vote on rules requiring shipowners to cut
+  greenhouse-gas emissions. The U.S. and other major oil-producing countries have
+  pushed back on the yearslong effort, saying it amounts to an unfair global tax.
+  Negotiations over the rules will continue at this week's Marine Environment Protection
+  Committee meeting in London.
+nut_graf: The setback leaves the sector's emissions-charge timetable unsettled, and
+  The Wall Street Journal reported that shipowners worldwide will likely have to wait
+  until next year, at the earliest, for clarity. Shipping accounts for roughly 3%
+  of global carbon-dioxide emissions, and the sector has a target to cut them to zero
+  by 2050, but the framework meant to put a price on ships' carbon output has already
+  been delayed once, with its formal adoption postponed in October of last year.
 primary_entities:
 - International Maritime Organization
 - Arsenio Dominguez
@@ -50,7 +60,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -148,108 +159,28 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories:
-- slug: 2026-11-24-failed-cop31-talks-leave-climate-finance-and-fossil-fuel-plans-unresolved
-  headline: Failed COP31 talks leave climate finance and fossil-fuel plans unresolved
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.6411
-- slug: 2026-11-22-un-climate-talks-end-without-deal-as-fossil-fuel-wording-divides-cop31
-  headline: UN climate talks end without deal as fossil fuel wording divides COP31
-  publish_date: '2026-11-22'
-  relation: related
-  strength: 0.641
-- slug: 2026-11-22-final-cop31-draft-omits-fossil-fuels-sets-carbon-capture-goal
-  headline: Final COP31 draft omits fossil fuels, sets carbon capture goal
-  publish_date: '2026-11-22'
-  relation: related
-  strength: 0.6345
-- slug: 2026-11-21-cop31-talks-run-into-overtime-as-fossil-fuels-stay-out-of-draft-deal
-  headline: COP31 talks run into overtime as fossil fuels stay out of draft deal
-  publish_date: '2026-11-21'
-  relation: related
-  strength: 0.6352
-- slug: 2026-11-22-un-climate-talks-collapse-in-turkey-without-agreement-on-fossil-fuels
-  headline: UN climate talks collapse in Turkey without agreement on fossil fuels
-  publish_date: '2026-11-22'
-  relation: related
-  strength: 0.6271
-- slug: 2026-11-15-fossil-fuel-coalition-presses-on-at-cop31-after-colombia-s-withdrawal
-  headline: Fossil fuel coalition presses on at COP31 after Colombia's withdrawal
-  publish_date: '2026-11-15'
-  relation: related
-  strength: 0.6359
-- slug: 2026-11-13-guterres-urges-drastic-emissions-cuts-at-final-climate-summit
-  headline: Guterres urges drastic emissions cuts at final climate summit
-  publish_date: '2026-11-13'
-  relation: related
-  strength: 0.6466
-- slug: 2026-11-16-appeals-court-keeps-california-s-direct-emissions-reporting-in-place
-  headline: Appeals court keeps California's direct emissions reporting in place
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.6295
-- slug: 2026-10-20-ipcc-suspends-meeting-without-setting-ar7-publication-timeline
-  headline: IPCC suspends meeting without setting AR7 publication timeline
-  publish_date: '2026-10-20'
-  relation: related
-  strength: 0.6461
-- slug: 2026-10-21-u-n-report-finds-u-s-emissions-rose-while-global-total-held-steady
-  headline: U.N. report finds U.S. emissions rose while global total held steady
-  publish_date: '2026-10-21'
-  relation: related
-  strength: 0.6406
 - slug: 2026-05-02-maritime-nations-keep-working-on-global-carbon-fee-for-shipping
   headline: Maritime nations keep working on global carbon fee for shipping
   publish_date: '2026-05-02'
   relation: related
-  strength: 0.8324
-- slug: 2026-08-24-eu-uk-and-canada-pare-back-climate-goals-amid-energy-costs
-  headline: EU, UK and Canada pare back climate goals amid energy costs
-  publish_date: '2026-08-24'
-  relation: related
-  strength: 0.6296
+  strength: 0.8327
 - slug: 2026-02-11-tensions-cloud-arctic-push-to-cut-black-carbon-from-shipping
   headline: Tensions cloud Arctic push to cut black carbon from shipping
   publish_date: '2026-02-11'
   relation: related
-  strength: 0.7067
+  strength: 0.7066
 - slug: 2026-05-23-un-general-assembly-backs-advisory-opinion-on-climate-duties-after-us-opposition
-  headline: UN General Assembly backs advisory opinion on climate duties after US opposition
+  headline: UN General Assembly backs advisory opinion on climate duties after US
+    opposition
   publish_date: '2026-05-23'
   relation: related
-  strength: 0.6669
+  strength: 0.6651
 - slug: 2026-05-21-un-general-assembly-backs-icj-climate-ruling-despite-u-s-opposition
   headline: UN General Assembly backs ICJ climate ruling despite U.S. opposition
   publish_date: '2026-05-21'
   relation: related
-  strength: 0.6644
-- slug: 2026-07-20-eu-proposes-suspending-methane-penalties-until-2030-after-us-pressure
-  headline: EU proposes suspending methane penalties until 2030 after US pressure
-  publish_date: '2026-07-20'
-  relation: related
-  strength: 0.6347
-- slug: 2026-07-22-house-panel-votes-to-delay-right-whale-protections-to-2035
-  headline: House panel votes to delay right whale protections to 2035
-  publish_date: '2026-07-22'
-  relation: related
-  strength: 0.6217
-- slug: 2026-05-20-un-general-assembly-backs-icj-climate-ruling-despite-us-opposition
-  headline: UN General Assembly backs ICJ climate ruling despite US opposition
-  publish_date: '2026-05-20'
-  relation: related
-  strength: 0.651
-- slug: 2026-05-22-un-general-assembly-backs-icj-climate-ruling-after-u-s-opposes-measure
-  headline: UN General Assembly backs ICJ climate ruling after U.S. opposes measure
-  publish_date: '2026-05-22'
-  relation: related
-  strength: 0.6488
-- slug: 2026-04-26-colombia-hosts-global-summit-to-tackle-fossil-fuel-reliance
-  headline: Colombia hosts global summit to tackle fossil fuel reliance
-  publish_date: '2026-04-26'
-  relation: related
-  strength: 0.6505
+  strength: 0.6627
 ---
-
 ## U.N. maritime panel cancels shipping emissions vote after U.S. opposition
 
 **Subtype:** fact
