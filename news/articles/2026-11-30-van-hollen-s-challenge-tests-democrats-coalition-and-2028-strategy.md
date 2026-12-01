@@ -201,6 +201,8 @@ related_stories:
   publish_date: '2026-11-13'
   relation: related
   strength: 0.7957
+analyses:
+- '2026-11-30-van-hollen-s-challenge-turns-party-leadership-into-a-coalition-test'
 ---
 ## Van Hollen's challenge tests Democrats' coalition and 2028 strategy
 
@@ -244,3 +246,8 @@ Together, Walter and Keith tied the leadership contest to two unresolved Democra
 **Publication date:** 2026-11-30
 **Title:** Tamara Keith and Amy Walter on Democrats' leadership battle and party's future
 **URL:** https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-democrats-leadership-battle-and-partys-future
+
+---
+
+<!-- analysis-link:2026-11-30-van-hollen-s-challenge-turns-party-leadership-into-a-coalition-test -->
+**Going deeper:** [Read MSI's analysis of Van Hollen’s Senate leadership challenge →](/analyses/2026-11-30-van-hollen-s-challenge-turns-party-leadership-into-a-coalition-test)

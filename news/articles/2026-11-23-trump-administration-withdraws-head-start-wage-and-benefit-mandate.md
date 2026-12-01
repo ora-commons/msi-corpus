@@ -34,7 +34,8 @@ topic_tags:
 - education
 - employment
 - government
-storyline_nexus: []
+storyline_nexus:
+- federal-standards-for-head-start-teacher-pay-and-benefits
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -210,8 +211,9 @@ related_stories:
   relation: related
   strength: 0.7314
 analyses:
-- '2026-11-23-acf-shifts-head-start-pay-decisions-as-staffing-gaps-persist'
+- 2026-11-23-acf-shifts-head-start-pay-decisions-as-staffing-gaps-persist
 ---
+
 ## Trump administration withdraws Head Start wage-and-benefit mandate
 
 **Subtype:** fact

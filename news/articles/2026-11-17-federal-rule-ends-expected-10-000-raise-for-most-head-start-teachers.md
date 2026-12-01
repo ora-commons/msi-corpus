@@ -29,7 +29,8 @@ topic_tags:
 - education
 - government
 - health
-storyline_nexus: []
+storyline_nexus:
+- federal-standards-for-head-start-teacher-pay-and-benefits
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -208,6 +209,7 @@ related_stories:
   relation: related
   strength: 0.6836
 ---
+
 ## Federal rule ends expected $10,000 raise for most Head Start teachers
 
 **Subtype:** fact

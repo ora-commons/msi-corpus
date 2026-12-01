@@ -1,7 +1,8 @@
 ---
 headline: America’s Great Donor-Class Wealth Drain
 publish_date: '2026-11-30'
-lede: High-tax states have seen an enormous drain of human capital and wealth to low-tax states in recent years, as new IRS taxpayer migration data underscore.
+lede: High-tax states have seen an enormous drain of human capital and wealth to low-tax
+  states in recent years, as new IRS taxpayer migration data underscore.
 pen_name: editorial-board
 primary_entities: []
 primary_themes: []
@@ -14,7 +15,8 @@ gdelt_event_ids: []
 consensus_floor_version: current
 publication_mindspec_version: editorial-board-2026-05
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -31,7 +33,27 @@ figures_aggregate:
   sources: []
 cross_article_links: []
 draft: false
+image:
+  url: /cartoons/americas-great-donor-class-wealth-drain.png
+  alt: 'Editorial cartoon by Hector Rentier: America’s Great Donor-Class Wealth Drain'
+  caption: The tax base leaves by truck. The schools stay and take the bill.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-11-30T22:12:32-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:google/gemini-3.1-flash-image
+  ai_prompt: Single panel, 1:1, heavy Nast-style wood-engraving cross-hatch, pure
+    black masses against carved-out whites. A long banquet table spans the frame along
+    a map line. At the right-hand head sits one ordi
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-11-30-hector-paired-with-2026-11-30-eb-america-s-great-donor-class-wealth-drain
 ---
+
+![Editorial cartoon by Hector Rentier: America’s Great Donor-Class Wealth Drain](/cartoons/americas-great-donor-class-wealth-drain.png)
+*The tax base leaves by truck. The schools stay and take the bill.*
 
 High-tax states have seen an enormous drain of human capital and wealth to low-tax states in recent years, as new IRS taxpayer migration data underscore. Will Democrats use their new gains in America’s heartland to stop the extraction?
 

@@ -31,7 +31,8 @@ topic_tags:
 - employment
 - government
 - health
-storyline_nexus: []
+storyline_nexus:
+- federal-standards-for-head-start-teacher-pay-and-benefits
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -195,6 +196,7 @@ related_stories:
   relation: related
   strength: 0.6708
 ---
+
 ## Trump administration cancels Head Start teacher pay rule
 
 **Subtype:** fact

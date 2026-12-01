@@ -211,6 +211,8 @@ related_stories:
   publish_date: '2026-09-09'
   relation: related
   strength: 0.6753
+analyses:
+- '2026-11-30-data-center-approvals-can-expose-cleanup-liabilities-to-early-closure'
 ---
 ## AI data centers could strand communities with cleanup bills, experts say
 
@@ -268,3 +270,8 @@ Gordon says communities should not count on salvage and should prepare before an
 **Publication date:** 2026-11-30
 **Title:** Could today's AI data centers become tomorrow's abandoned eyesores?
 **URL:** https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt
+
+---
+
+<!-- analysis-link:2026-11-30-data-center-approvals-can-expose-cleanup-liabilities-to-early-closure -->
+**Going deeper:** [Read MSI's analysis of data center closure liabilities →](/analyses/2026-11-30-data-center-approvals-can-expose-cleanup-liabilities-to-early-closure)

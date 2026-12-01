@@ -1,7 +1,8 @@
 ---
 headline: Forever Permits, Not Slow Permitting, Send You the Cleanup Bill
 publish_date: '2026-11-30'
-lede: The bill’s real problem is not slow permitting; it is permits designed to outlive the people who granted them.
+lede: The bill’s real problem is not slow permitting; it is permits designed to outlive
+  the people who granted them.
 pen_name: carla-marks
 primary_entities:
 - Bipartisan American Affordability and Jobs Act
@@ -48,7 +49,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -64,16 +66,33 @@ figures_aggregate:
   series_ids: []
   sources: []
 image:
-  url: /articles/2026-11-30-permitting-bill-heads-to-the-house-with-environmental-safeguards-contested.png
-  alt: 'Illustration accompanying article: Permitting bill heads to the House with environmental safeguards contested'
+  url: /cartoons/forever-permits-not-slow-permitting-send-you-the-cleanup.png
+  alt: 'Editorial cartoon by Hector Rentier: Forever Permits, Not Slow Permitting,
+    Send You the Cleanup Bill'
+  caption: The speed is a promise. The lock-in is the product.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
   source: ai_generated
+  attached_at: '2026-11-30T22:06:00-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:google/gemini-3.1-flash-image
+  ai_prompt: Square 1:1 single-panel Register 5 public-face-versus-real-mechanism
+    allegory, rendered in dense Nast-style cross-hatch with pure black masses and
+    carved white highlights. At center, an unnamed, middl
+  license: https://creativecommons.org/publicdomain/zero/1.0/
 cross_article_links:
 - slug: 2026-11-30-permitting-bill-heads-to-the-house-with-environmental-safeguards-contested
   relation: extends
   strength: 0.7967
   confidence: high
 draft: false
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-11-30-hector-paired-with-2026-11-30-carla-marks-nx-s1-6054091-baaja-permitting-reform-bill-controv
 ---
+
+![Editorial cartoon by Hector Rentier: Forever Permits, Not Slow Permitting, Send You the Cleanup Bill](/cartoons/forever-permits-not-slow-permitting-send-you-the-cleanup.png)
+*The speed is a promise. The lock-in is the product.*
 
 The bill’s real problem is not slow permitting; it is permits designed to outlive the people who granted them. Congress is trying to solve a permitting backlog by buying forever permits. Under one provision, approved projects would become extraordinarily difficult to undo. On Nov. 19, the Senate passed the roughly 500-page Bipartisan American Affordability and Jobs Act, or BAAJA, by 62-33; the House may take it up after Thanksgiving, with a Dec. 11 government-funding deadline crowding the calendar. [MSI’s report on the Senate vote](https://www.nationalreview.com/2026/11/20/senate-passes-permitting-overhaul-bill-moves-to-house/) and [NPR’s detailed account](https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy) lay out the bargain: faster federal approvals for energy and infrastructure, paired with what critics describe as less public comment, less room to challenge permits in court, and permits authorized after September 2026 that become extraordinarily difficult to revoke or modify. The speed is a promise. The lock-in is the product. Anyway.
 
