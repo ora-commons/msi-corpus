@@ -1,9 +1,22 @@
 ---
 headline: Jensen Huang apologizes for his affairs, denies Trump pressured Nvidia board
-secondary_headline: Meeks says exports have put America’s national security up for sale
+secondary_headline: Meeks says exports have put America’s national security up for
+  sale
 publish_date: '2026-12-01'
-lede: Jensen Huang apologized last week for his affairs, rejected narratives that he was “above the law” and said it was “completely untrue” that President Donald Trump pressured Nvidia’s board to reinstate him. Huang said the board changed course after it “evaluated the entire situation” and “gathered facts,” and that Trump had assured the board he was not a national security threat. Huang reportedly had two additional affairs with Nvidia employees, according to The Guardian. Huang is scheduled to meet House committee leaders in a closed-door session Tuesday in Washington DC.
-nut_graf: Huang’s account of his return and apology supplies context for the House sessions, while lawmakers’ questions center on Nvidia’s leadership, his relationship with Alice Huang and the company’s advanced-chip sales to China. Committee leaders said the public needed answers about what they call “dangerous PRC actors” accessing advanced chips and the role of “a potential Chinese intelligence asset” in the scandal. The planned interviews will be transcribed, but it is unclear whether the material will be released publicly.
+lede: Jensen Huang apologized last week for his affairs, rejected narratives that
+  he was “above the law” and said it was “completely untrue” that President Donald
+  Trump pressured Nvidia’s board to reinstate him. Huang said the board changed course
+  after it “evaluated the entire situation” and “gathered facts,” and that Trump had
+  assured the board he was not a national security threat. Huang reportedly had two
+  additional affairs with Nvidia employees, according to The Guardian. Huang is scheduled
+  to meet House committee leaders in a closed-door session Tuesday in Washington DC.
+nut_graf: Huang’s account of his return and apology supplies context for the House
+  sessions, while lawmakers’ questions center on Nvidia’s leadership, his relationship
+  with Alice Huang and the company’s advanced-chip sales to China. Committee leaders
+  said the public needed answers about what they call “dangerous PRC actors” accessing
+  advanced chips and the role of “a potential Chinese intelligence asset” in the scandal.
+  The planned interviews will be transcribed, but it is unclear whether the material
+  will be released publicly.
 primary_entities:
 - Jensen Huang
 - Nvidia
@@ -56,7 +69,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -158,104 +172,45 @@ related_stories:
   headline: Jack Reed calls for Nvidia records over Huang's reinstatement
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.8631
+  strength: 0.8633
 - slug: 2026-11-29-jensen-huang-set-to-face-house-and-senate-scrutiny-over-alice-huang
   headline: Jensen Huang set to face House and Senate scrutiny over Alice Huang
   publish_date: '2026-11-29'
   relation: related
-  strength: 0.8489
+  strength: 0.8499
 - slug: 2026-11-24-jensen-huang-apologizes-to-nvidia-staff-and-says-he-is-in-therapy
   headline: Jensen Huang apologizes to Nvidia staff and says he is in therapy
   publish_date: '2026-11-24'
   relation: related
-  strength: 0.8632
+  strength: 0.863
+- slug: 2026-11-23-huang-s-nvidia-comeback-bid-drew-a-petition-an-fbi-remark-and-trump-s-lobbying
+  headline: Huang's Nvidia comeback bid drew a petition, an FBI remark and Trump's
+    lobbying
+  publish_date: '2026-11-23'
+  relation: related
+  strength: 0.8666
 - slug: 2026-11-23-nvidia-board-reinstates-jensen-huang-amid-bipartisan-congressional-backlash
   headline: Nvidia board reinstates Jensen Huang amid bipartisan congressional backlash
   publish_date: '2026-11-23'
   relation: related
-  strength: 0.867
-- slug: 2026-11-23-huang-s-nvidia-comeback-bid-drew-a-petition-an-fbi-remark-and-trump-s-lobbying
-  headline: Huang's Nvidia comeback bid drew a petition, an FBI remark and Trump's lobbying
-  publish_date: '2026-11-23'
-  relation: related
-  strength: 0.8667
+  strength: 0.8666
 - slug: 2026-11-24-jensen-huang-returns-to-nvidia-amid-personal-conduct-and-export-control-scrutiny
-  headline: Jensen Huang returns to Nvidia amid personal conduct and export-control scrutiny
+  headline: Jensen Huang returns to Nvidia amid personal conduct and export-control
+    scrutiny
   publish_date: '2026-11-24'
   relation: related
-  strength: 0.8512
+  strength: 0.85
 - slug: 2026-11-23-nvidia-board-reinstates-jensen-huang-after-rejecting-his-return-offer
   headline: Nvidia board reinstates Jensen Huang after rejecting his return offer
   publish_date: '2026-11-23'
   relation: related
-  strength: 0.8552
+  strength: 0.8547
 - slug: 2026-11-23-nvidia-reinstates-jensen-huang-after-trump-says-he-persuaded-the-board
   headline: Nvidia reinstates Jensen Huang after Trump says he persuaded the board
   publish_date: '2026-11-23'
   relation: related
-  strength: 0.8536
-- slug: 2026-11-23-nvidia-s-board-cites-u-s-government-input-in-huang-s-return-amid-sec-probe
-  headline: Nvidia's board cites U.S. government input in Huang's return amid SEC probe
-  publish_date: '2026-11-23'
-  relation: related
-  strength: 0.8511
-- slug: 2026-11-23-nvidia-and-huang-face-sec-board-and-congressional-investigations
-  headline: Nvidia and Huang face SEC, board and congressional investigations
-  publish_date: '2026-11-23'
-  relation: related
-  strength: 0.8486
-- slug: 2026-11-25-nvidia-reinstates-jensen-huang-amid-renewed-misconduct-scrutiny
-  headline: Nvidia reinstates Jensen Huang amid renewed misconduct scrutiny
-  publish_date: '2026-11-25'
-  relation: related
-  strength: 0.834
-- slug: 2026-11-25-vance-says-nvidia-ceo-jensen-huang-needs-no-presidential-pardon
-  headline: Vance says Nvidia CEO Jensen Huang needs no presidential pardon
-  publish_date: '2026-11-25'
-  relation: related
-  strength: 0.8338
-- slug: 2026-11-23-vance-helps-persuade-nvidia-s-board-to-reinstate-jensen-huang
-  headline: Vance helps persuade Nvidia's board to reinstate Jensen Huang
-  publish_date: '2026-11-23'
-  relation: related
-  strength: 0.8428
-- slug: 2026-11-24-nvidia-gives-back-part-of-its-post-reinstatement-gain
-  headline: Nvidia gives back part of its post-reinstatement gain
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.8348
-- slug: 2026-11-24-democratic-lawmakers-challenge-nvidia-after-trump-helps-reinstate-jensen-huang
-  headline: Democratic lawmakers challenge Nvidia after Trump helps reinstate Jensen Huang
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.8335
-- slug: 2026-11-24-trump-and-senior-administration-officials-lobby-nvidia-for-huang-s-return
-  headline: Trump and senior administration officials lobby Nvidia for Huang's return
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.8334
-- slug: 2026-11-23-jensen-huang-returns-as-nvidia-ceo-after-trump-s-intervention
-  headline: Jensen Huang returns as Nvidia CEO after Trump's intervention
-  publish_date: '2026-11-23'
-  relation: related
-  strength: 0.839
-- slug: 2026-11-24-governance-experts-call-for-nvidia-s-board-to-resign-after-huang-s-return
-  headline: Governance experts call for Nvidia's board to resign after Huang's return
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.8324
-- slug: 2026-11-17-jensen-huang-offers-to-return-to-nvidia-and-agrees-to-testify-to-congress
-  headline: Jensen Huang offers to return to Nvidia and agrees to testify to Congress
-  publish_date: '2026-11-17'
-  relation: related
-  strength: 0.872
-- slug: 2026-11-23-congress-questions-nvidia-after-jensen-huang-s-reinstatement
-  headline: Congress questions Nvidia after Jensen Huang's reinstatement
-  publish_date: '2026-11-23'
-  relation: related
-  strength: 0.8341
+  strength: 0.8523
 ---
-
 ## Jensen Huang apologizes for his affairs, denies Trump pressured Nvidia board
 
 **Subtype:** fact

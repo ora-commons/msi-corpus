@@ -157,6 +157,8 @@ related_stories:
   publish_date: '2026-11-18'
   relation: related
   strength: 0.6527
+analyses:
+- '2026-12-01-seventh-circuit-ruling-widens-allulose-dispute-over-what-sugar-means'
 ---
 ## Seventh Circuit rules allulose is sugar, fueling food-labeling lawsuits
 
@@ -202,3 +204,8 @@ Lawyers for food and beverage companies have discussed whether products need ast
 **Publication date:** 2026-12-01
 **Title:** The Great Sugar Debate Spreading Through America’s Courts
 **URL:** https://www.wsj.com/us-news/law/allulose-zero-sugar-lawsuit-costco-chobani-f935a2ae
+
+---
+
+<!-- analysis-link:2026-12-01-seventh-circuit-ruling-widens-allulose-dispute-over-what-sugar-means -->
+**Going deeper:** [Read MSI's analysis of the allulose labeling dispute →](/analyses/2026-12-01-seventh-circuit-ruling-widens-allulose-dispute-over-what-sugar-means)

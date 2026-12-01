@@ -222,6 +222,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-11-30-lucy-jones-s-forecast-points-to-gradual-decay-while-refinery-causes-remain-unnam'
 ---
 ## Lucy Jones says Los Angeles aftershocks may persist for a week or two
 
@@ -265,3 +267,8 @@ Earlier MSI coverage documented [aftershock damage at a Los Angeles grocer](/art
 **Publication date:** 2026-11-30
 **Title:** More than 100 aftershocks so far recorded after Los Angeles earthquake
 **URL:** https://www.bbc.co.uk/news/articles/cwp835zjx5d8o
+
+---
+
+<!-- analysis-link:2026-11-30-lucy-jones-s-forecast-points-to-gradual-decay-while-refinery-causes-remain-unnam -->
+**Going deeper:** [Read MSI's analysis of Los Angeles aftershock evidence →](/analyses/2026-11-30-lucy-jones-s-forecast-points-to-gradual-decay-while-refinery-causes-remain-unnam)

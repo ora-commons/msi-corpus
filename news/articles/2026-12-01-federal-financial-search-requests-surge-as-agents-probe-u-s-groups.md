@@ -1,9 +1,19 @@
 ---
 headline: Federal financial-search requests surge as agents probe U.S. groups
-secondary_headline: FinCEN did not answer NPR's questions about 2026 predicates and agency participation
+secondary_headline: FinCEN did not answer NPR's questions about 2026 predicates and
+  agency participation
 publish_date: '2026-12-01'
-lede: Federal agents used Section 314(a) financial-information requests nearly 9,600 times through September 2026, and NPR found that 32% of the queries were issued in fiscal years 2024 through 2026. NPR's analysis said the post-9/11 tool is increasingly being used against domestic targets whose politics differ from the Trump administration's. FinCEN and the Treasury Department did not answer NPR's questions about the predicates behind the 2026 requests or the agencies that initiated them.
-nut_graf: A post-9/11 mechanism intended to trace terrorist financing is now at the center of a dispute over its use in domestic political investigations. FinCEN's data show a sharp increase in requests but do not show how many fiscal 2026 requests involved terrorism rather than money laundering, and the agencies did not provide the predicate offenses or agency-level details needed to answer the concern.
+lede: Federal agents used Section 314(a) financial-information requests nearly 9,600
+  times through September 2026, and NPR found that 32% of the queries were issued
+  in fiscal years 2024 through 2026. NPR's analysis said the post-9/11 tool is increasingly
+  being used against domestic targets whose politics differ from the Trump administration's.
+  FinCEN and the Treasury Department did not answer NPR's questions about the predicates
+  behind the 2026 requests or the agencies that initiated them.
+nut_graf: A post-9/11 mechanism intended to trace terrorist financing is now at the
+  center of a dispute over its use in domestic political investigations. FinCEN's
+  data show a sharp increase in requests but do not show how many fiscal 2026 requests
+  involved terrorism rather than money laundering, and the agencies did not provide
+  the predicate offenses or agency-level details needed to answer the concern.
 primary_entities:
 - Section 314(a)
 - Financial Crimes Enforcement Network
@@ -52,7 +62,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -150,117 +161,31 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories:
-- slug: 2026-11-21-fbi-investigates-apparent-breach-of-its-criminal-information-database
-  headline: FBI investigates apparent breach of its criminal information database
-  publish_date: '2026-11-21'
-  relation: related
-  strength: 0.6357
-- slug: 2026-11-11-white-house-counsel-warns-garcia-that-investigation-threats-may-be-criminal
-  headline: Scharf letter warns unlawful subpoenas may warrant investigation on their own
-  publish_date: '2026-11-11'
-  relation: related
-  strength: 0.6263
-- slug: 2026-11-06-white-house-weighs-order-suspending-nonprofits-tax-exemption-over-terror-ties
-  headline: White House weighs order suspending nonprofits' tax exemption over terror ties
-  publish_date: '2026-11-06'
-  relation: related
-  strength: 0.6367
-- slug: 2026-11-03-republicans-raised-more-at-party-level-while-democratic-candidates-raised-more
-  headline: Republicans raised more at party level while Democratic candidates raised more
-  publish_date: '2026-11-03'
-  relation: related
-  strength: 0.63
-- slug: 2026-10-28-justice-department-escalates-election-season-cases-as-critics-allege-political-t
-  headline: Justice Department escalates election-season cases as critics allege political timing
-  publish_date: '2026-10-28'
-  relation: related
-  strength: 0.6401
-- slug: 2026-10-28-justice-department-accelerates-cases-involving-trump-s-opponents-before-midterms
-  headline: Justice Department accelerates cases involving Trump's opponents before midterms
-  publish_date: '2026-10-28'
-  relation: related
-  strength: 0.6392
-- slug: 2026-10-29-justice-department-probes-alleged-effort-to-run-namesake-against-sen-sullivan
-  headline: Justice Department probes alleged effort to run namesake against Sen. Sullivan
-  publish_date: '2026-10-29'
-  relation: related
-  strength: 0.6194
-- slug: 2026-10-21-doj-fraud-chief-directs-prosecutors-to-weigh-tax-charges-in-every-case
-  headline: DOJ fraud chief directs prosecutors to weigh tax charges in every case
-  publish_date: '2026-10-21'
-  relation: related
-  strength: 0.6279
-- slug: 2026-10-14-occ-report-accuses-nine-largest-u-s-banks-of-debanking
-  headline: OCC report accuses nine largest U.S. banks of debanking
-  publish_date: '2026-10-14'
-  relation: related
-  strength: 0.6244
-- slug: 2026-10-14-democracy-defenders-fund-seeks-hatch-act-investigation-of-omar-home-raid
-  headline: Democracy Defenders Fund seeks Hatch Act investigation of Omar home raid
-  publish_date: '2026-10-14'
-  relation: related
-  strength: 0.6231
-- slug: 2026-10-06-fbi-counterintelligence-squads-face-deep-cuts-as-espionage-threats-grow
-  headline: FBI counterintelligence squads face deep cuts as espionage threats grow
-  publish_date: '2026-10-06'
-  relation: related
-  strength: 0.6464
-- slug: 2026-10-06-populism-from-left-and-right-targets-corporate-america
-  headline: Populism from left and right targets corporate America
-  publish_date: '2026-10-06'
-  relation: related
-  strength: 0.6202
-- slug: 2026-09-18-dhs-shared-non-english-voting-jurisdictions-alongside-doj-prosecution-checklist
-  headline: DHS shared non-English voting jurisdictions alongside DOJ prosecution checklist
-  publish_date: '2026-09-18'
-  relation: related
-  strength: 0.6266
-- slug: 2026-09-11-jaffer-argues-supreme-court-narrowed-first-amendment-in-terror-cases
-  headline: Jaffer argues Supreme Court narrowed First Amendment in terror cases
-  publish_date: '2026-09-11'
-  relation: related
-  strength: 0.6215
-- slug: 2026-09-03-us-domestic-violence-killings-rise-while-overall-homicides-fall
-  headline: US domestic violence killings rise while overall homicides fall
-  publish_date: '2026-09-03'
-  relation: related
-  strength: 0.6351
-- slug: 2026-09-03-democrats-demand-dhs-restore-39-6-million-in-election-security-funds
-  headline: Democrats demand DHS restore $39.6 million in election security funds
-  publish_date: '2026-09-03'
-  relation: related
-  strength: 0.6195
 - slug: 2026-04-14-trump-urges-extending-foreign-surveillance-program-as-congress-weighs-changes
-  headline: Trump urges extending foreign surveillance program as Congress weighs changes
+  headline: Trump urges extending foreign surveillance program as Congress weighs
+    changes
   publish_date: '2026-04-14'
   relation: related
-  strength: 0.6573
+  strength: 0.6574
 - slug: 2026-04-10-campaigns-spend-more-on-security-as-threats-of-political-violence-grow
   headline: Campaigns spend more on security as threats of political violence grow
   publish_date: '2026-04-10'
   relation: related
-  strength: 0.6568
-- slug: 2026-06-15-us-government-ai-use-cases-surge-70-since-biden-left-office
-  headline: US government AI use cases surge 70% since Biden left office
-  publish_date: '2026-06-15'
-  relation: related
-  strength: 0.6377
-- slug: 2026-06-10-u-s-attorney-jeanine-pirro-subpoenas-big-banks-over-alleged-debanking
-  headline: U.S. Attorney Jeanine Pirro Subpoenas Big Banks Over Alleged 'Debanking'
-  publish_date: '2026-06-10'
-  relation: related
-  strength: 0.6357
+  strength: 0.6555
 image:
   url: /articles/2026-12-01-federal-financial-search-requests-surge-as-agents-probe-u-s-groups.png
-  alt: "Illustration accompanying article: Federal financial-search requests surge as agents probe U.S. groups"
+  alt: 'Illustration accompanying article: Federal financial-search requests surge
+    as agents probe U.S. groups'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:google/gemini-3.1-flash-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:google/gemini-3.1-flash-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Federal financial-search requests surge as agents probe U.S. groups
 
 **Subtype:** fact
