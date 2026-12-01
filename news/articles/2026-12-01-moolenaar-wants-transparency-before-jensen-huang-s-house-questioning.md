@@ -234,6 +234,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-01-congressional-nvidia-inquiry-spans-two-evidence-tracks'
 ---
 ## Moolenaar wants transparency before Jensen Huang's House questioning
 
@@ -280,3 +282,8 @@ As [MSI previously reported](/articles/2026-11-30-nvidia-ceo-jensen-huang-faces-
 **Publication date:** 2026-12-01
 **Title:** Nvidia's Jensen Huang to appear for questioning on Capitol Hill
 **URL:** https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e
+
+---
+
+<!-- analysis-link:2026-12-01-congressional-nvidia-inquiry-spans-two-evidence-tracks -->
+**Going deeper:** [Read MSI's analysis of Nvidia’s split congressional inquiry →](/analyses/2026-12-01-congressional-nvidia-inquiry-spans-two-evidence-tracks)
