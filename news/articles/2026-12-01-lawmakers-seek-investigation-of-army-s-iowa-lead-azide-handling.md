@@ -68,7 +68,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -245,3 +245,10 @@ MSI previously reported that the Army had called the detonation a success while 
 **Publication date:** 2026-12-01
 **Title:** Lawmakers seek probe of Army's handling of Iowa detonation
 **URL:** https://apnews.com/article/lead-azide-detonation-army-iowa-d103028597ae6f0c92597bb997da99f0
+
+### src_late_321b990ad633146c — Associated Press, wire, Tier 1, originating
+**Author:** Hannah Fingerhut, Associated Press
+**Publication date:** 2026-12-01
+**Title:** Lawmakers call for Army to investigate how it handled Iowa lead azide detonation
+**URL:** https://www.pbs.org/newshour/nation/lawmakers-call-for-army-to-investigate-how-it-handled-iowa-lead-azide-detonation
+**Added after publication:** true
