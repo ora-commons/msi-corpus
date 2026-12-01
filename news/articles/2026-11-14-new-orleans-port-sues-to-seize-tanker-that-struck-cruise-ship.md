@@ -32,7 +32,8 @@ primary_themes:
 topic_tags:
 - disaster
 - transport
-storyline_nexus: []
+storyline_nexus:
+- new-orleans-tanker-and-river-cruise-ship-collision
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -191,6 +192,7 @@ image:
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
 ---
+
 ## New Orleans port sues to seize tanker that struck cruise ship
 
 **Subtype:** fact

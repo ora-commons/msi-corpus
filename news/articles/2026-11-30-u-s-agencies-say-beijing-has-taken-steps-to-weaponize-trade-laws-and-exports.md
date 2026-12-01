@@ -37,7 +37,7 @@ topic_tags:
 - economy
 - politics
 storyline_nexus:
-- us-china-competition
+- us-advisories-on-business-risks-in-china
 storyline_continuity:
   decision: direct
   selected_prior_ids:
@@ -215,6 +215,7 @@ related_stories:
   relation: related
   strength: 0.7105
 ---
+
 ## U.S. agencies say Beijing has taken steps to “weaponize” trade laws and exports
 
 **Subtype:** fact

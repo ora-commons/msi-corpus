@@ -25,7 +25,8 @@ primary_themes:
 - corporate ownership
 topic_tags:
 - government
-storyline_nexus: []
+storyline_nexus:
+- new-orleans-tanker-and-river-cruise-ship-collision
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -186,6 +187,7 @@ related_stories:
   relation: related
   strength: 0.653
 ---
+
 ## Tanker strikes docked cruise ship in New Orleans, all 180 survive
 
 **Subtype:** fact

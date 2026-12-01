@@ -31,7 +31,8 @@ topic_tags:
 - disaster
 - transport
 - transportation accident and incident
-storyline_nexus: []
+storyline_nexus:
+- new-orleans-tanker-and-river-cruise-ship-collision
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -192,6 +193,7 @@ related_stories:
   relation: related
   strength: 0.7555
 ---
+
 ## NTSB says stuck rudder sent tanker into New Orleans cruise ship
 
 **Subtype:** fact

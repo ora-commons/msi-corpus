@@ -64,10 +64,12 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
+  - PBS News
   outlet_classes:
+  - public_broadcaster
   - wire
   highest_reliability_tier: 1
   has_originating: true
@@ -245,3 +247,9 @@ The hack followed other recent high-profile cyberattacks this month, including o
 **Publication date:** 2026-11-30
 **Title:** Nonprofit that runs SAT says some student accounts were hacked
 **URL:** https://www.pbs.org/newshour/education/nonprofit-that-runs-sat-says-some-student-accounts-were-hacked
+
+### src_late_f075482285ddb367 — PBS News, public_broadcaster, Tier 1, originating
+**Publication date:** 2026-11-30
+**Title:** News Wrap: College Board investigating 'sophisticated AI' cyberattack
+**URL:** https://www.pbs.org/newshour/show/news-wrap-college-board-investigating-sophisticated-ai-cyberattack
+**Added after publication:** true

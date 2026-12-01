@@ -39,7 +39,8 @@ topic_tags:
 - economy, business and finance
 - government policy
 - computing and information technology
-storyline_nexus: []
+storyline_nexus:
+- us-advisories-on-business-risks-in-china
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -203,6 +204,7 @@ related_stories:
   relation: related
   strength: 0.7285
 ---
+
 ## U.S. warns firms of compliance, asset and travel risks in China
 
 **Subtype:** fact

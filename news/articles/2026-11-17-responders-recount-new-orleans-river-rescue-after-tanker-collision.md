@@ -26,7 +26,8 @@ primary_themes:
 - first responder accounts
 topic_tags:
 - human interest
-storyline_nexus: []
+storyline_nexus:
+- new-orleans-tanker-and-river-cruise-ship-collision
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -187,6 +188,7 @@ related_stories:
   relation: related
   strength: 0.7677
 ---
+
 ## Responders recount New Orleans river rescue after tanker collision
 
 **Subtype:** fact
