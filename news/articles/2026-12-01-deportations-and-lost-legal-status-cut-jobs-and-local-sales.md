@@ -1,9 +1,18 @@
 ---
 headline: Deportations and lost legal status cut jobs and local sales
-secondary_headline: Brookings finds up to half of lost positions held by U.S.-born workers
+secondary_headline: Brookings finds up to half of lost positions held by U.S.-born
+  workers
 publish_date: '2026-12-01'
-lede: Immigration enforcement has reduced business activity in Queens, the Bronx and other U.S. cities, with employers reporting missing workers and customers staying home. A Brookings Institution study of 86 cities found enforcement surges cost more than half a million jobs nationwide. A FWD.us study estimated that almost 1.2 million immigrants had lost legal status by August and projected $47 billion in lost annual economic activity and $13 billion in lost annual taxes by year-end.
-nut_graf: The findings connect immigration enforcement to reduced labor supply, lower customer traffic and lost revenue, with national studies estimating effects on employment, economic activity and taxes. They also show how detentions and the cancellation of legal status affect workplaces and commerce across the United States.
+lede: Immigration enforcement has reduced business activity in Queens, the Bronx and
+  other U.S. cities, with employers reporting missing workers and customers staying
+  home. A Brookings Institution study of 86 cities found enforcement surges cost more
+  than half a million jobs nationwide. A FWD.us study estimated that almost 1.2 million
+  immigrants had lost legal status by August and projected $47 billion in lost annual
+  economic activity and $13 billion in lost annual taxes by year-end.
+nut_graf: The findings connect immigration enforcement to reduced labor supply, lower
+  customer traffic and lost revenue, with national studies estimating effects on employment,
+  economic activity and taxes. They also show how detentions and the cancellation
+  of legal status affect workplaces and commerce across the United States.
 primary_entities:
 - Immigration and Customs Enforcement
 - FWD.us
@@ -54,7 +63,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -156,104 +166,43 @@ related_stories:
   headline: ICE reports 483,200 deportations and 474,850 arrests, both agency records
   publish_date: '2026-11-12'
   relation: related
-  strength: 0.6776
+  strength: 0.6777
 - slug: 2026-11-13-former-acting-ice-director-says-courts-limit-million-deportation-goal
   headline: Former acting ICE director says courts limit million-deportation goal
   publish_date: '2026-11-13'
   relation: related
-  strength: 0.6717
+  strength: 0.6716
 - slug: 2026-11-06-ice-deportations-accelerate-enrollment-declines-at-us-public-schools
   headline: ICE deportations accelerate enrollment declines at US public schools
   publish_date: '2026-11-06'
   relation: related
-  strength: 0.7012
+  strength: 0.701
 - slug: 2026-11-02-house-democrats-seek-dhs-data-on-detained-u-s-citizens
   headline: House Democrats seek DHS data on detained U.S. citizens
   publish_date: '2026-11-02'
   relation: related
-  strength: 0.6632
+  strength: 0.6631
 - slug: 2026-10-28-local-officers-working-with-ice-have-doubled-in-eight-months
   headline: Local officers working with ICE have doubled in eight months
   publish_date: '2026-10-28'
   relation: related
-  strength: 0.6765
+  strength: 0.6763
 - slug: 2026-10-29-trump-immigration-policies-lose-support-as-voter-disapproval-grows
   headline: Trump immigration policies lose support as voter disapproval grows
   publish_date: '2026-10-29'
   relation: related
-  strength: 0.6631
+  strength: 0.6614
 - slug: 2026-10-16-federal-immigration-arrests-reshape-home-building-labor-builders-say
   headline: Federal immigration arrests reshape home-building labor, builders say
   publish_date: '2026-10-16'
   relation: related
-  strength: 0.7087
+  strength: 0.7089
 - slug: 2026-10-22-trump-administration-deportations-rise-but-miss-1-million-annual-target
   headline: Trump administration deportations rise but miss 1 million annual target
   publish_date: '2026-10-22'
   relation: related
-  strength: 0.6649
-- slug: 2026-10-09-report-projects-2-152-yearly-social-security-reduction-from-trump-immigration-po
-  headline: Report projects $2,152 yearly Social Security reduction from Trump immigration policies
-  publish_date: '2026-10-09'
-  relation: related
-  strength: 0.6981
-- slug: 2026-10-12-immigration-enforcement-reshapes-midterm-races-as-voter-disapproval-grows
-  headline: Immigration enforcement reshapes midterm races as voter disapproval grows
-  publish_date: '2026-10-12'
-  relation: related
-  strength: 0.6585
-- slug: 2026-09-08-uic-study-finds-ice-enforcement-drained-1-26-billion-from-chicago-commerce
-  headline: UIC study finds ICE enforcement drained $1.26 billion from Chicago commerce
-  publish_date: '2026-09-08'
-  relation: related
-  strength: 0.7092
-- slug: 2026-08-26-ice-arrests-hit-49-571-in-july-highest-monthly-tally-since-october-2022
-  headline: ICE arrests hit 49,571 in July, highest monthly tally since October 2022
-  publish_date: '2026-08-26'
-  relation: related
-  strength: 0.6649
-- slug: 2026-08-25-ice-arrests-hit-49-571-in-july-highest-monthly-tally-since-trump-took-office
-  headline: ICE arrests hit 49,571 in July, highest monthly tally since Trump took office
-  publish_date: '2026-08-25'
-  relation: related
-  strength: 0.6574
-- slug: 2026-07-21-ice-arrested-43-138-in-june-highest-monthly-total-since-trump-took-office
-  headline: ICE arrested 43,138 in June, highest monthly total since Trump took office
-  publish_date: '2026-07-21'
-  relation: related
-  strength: 0.6717
-- slug: 2026-07-22-ucla-study-finds-ice-raids-caused-immediate-economic-shock-for-la-latino-busines
-  headline: UCLA study finds ICE raids caused immediate economic shock for LA Latino businesses
-  publish_date: '2026-07-22'
-  relation: related
-  strength: 0.6685
-- slug: 2026-06-20-93-of-ice-street-arrests-in-ny-nj-targeted-latinos-investigation-finds
-  headline: 93% of ICE street arrests in NY-NJ targeted Latinos, investigation finds
-  publish_date: '2026-06-20'
-  relation: related
-  strength: 0.678
-- slug: 2026-01-28-immigration-crackdown-slows-u-s-population-growth-to-0-5-percent
-  headline: Immigration crackdown slows U.S. population growth to 0.5 percent
-  publish_date: '2026-01-28'
-  relation: related
-  strength: 0.6924
-- slug: 2026-06-14-cuban-deportations-under-trump-more-than-double-first-term-tally
-  headline: Cuban deportations under Trump more than double first-term tally
-  publish_date: '2026-06-14'
-  relation: related
-  strength: 0.6649
-- slug: 2026-01-22-minneapolis-businesses-suffer-during-immigration-enforcement-surge
-  headline: Minneapolis businesses suffer during immigration enforcement surge
-  publish_date: '2026-01-22'
-  relation: related
-  strength: 0.6789
-- slug: 2026-01-27-u-s-population-growth-drops-to-lowest-level-since-1919-as-immigration-slows
-  headline: U.S. population growth drops to lowest level since 1919 as immigration slows
-  publish_date: '2026-01-27'
-  relation: related
-  strength: 0.6739
+  strength: 0.6648
 ---
-
 ## Deportations and lost legal status cut jobs and local sales
 
 **Subtype:** fact
