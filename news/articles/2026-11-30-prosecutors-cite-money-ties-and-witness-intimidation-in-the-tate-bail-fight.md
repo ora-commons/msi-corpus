@@ -218,6 +218,8 @@ related_stories:
   publish_date: '2026-07-20'
   relation: related
   strength: 0.7711
+analyses:
+- '2026-11-30-wealth-displays-and-a-follower-network-anchor-the-tate-brothers-detention-fight'
 ---
 ## Prosecutors cite money, ties and witness intimidation in the Tate bail fight
 
@@ -263,3 +265,8 @@ Andrew and Tristan Tate have been behind bars since they were taken into custody
 **Publication date:** 2026-11-30
 **Title:** Tate brothers ask for bail as they fight possible UK extradition
 **URL:** https://apnews.com/article/andrew-tristan-tate-brothers-extradition-bail-florida-f08f990a11b31a7a866d51ddecd12613
+
+---
+
+<!-- analysis-link:2026-11-30-wealth-displays-and-a-follower-network-anchor-the-tate-brothers-detention-fight -->
+**Going deeper:** [Read MSI's analysis of the Tate bail fight →](/analyses/2026-11-30-wealth-displays-and-a-follower-network-anchor-the-tate-brothers-detention-fight)

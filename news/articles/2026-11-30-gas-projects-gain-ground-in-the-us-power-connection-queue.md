@@ -209,6 +209,8 @@ related_stories:
   publish_date: '2026-11-20'
   relation: related
   strength: 0.7035
+analyses:
+- '2026-11-30-baaja-s-house-vote-meets-a-power-queue-tilting-toward-gas'
 ---
 ## Gas projects gain ground in the US power connection queue
 
@@ -253,3 +255,8 @@ King also said the bill could open bottlenecks for more expansive climate policy
 **Publication date:** 2026-11-30
 **Title:** US energy projects are getting dirtier as House considers fast-track approvals
 **URL:** https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters
+
+---
+
+<!-- analysis-link:2026-11-30-baaja-s-house-vote-meets-a-power-queue-tilting-toward-gas -->
+**Going deeper:** [Read MSI's analysis of Baaja and the gas-tilting interconnection queue →](/analyses/2026-11-30-baaja-s-house-vote-meets-a-power-queue-tilting-toward-gas)
