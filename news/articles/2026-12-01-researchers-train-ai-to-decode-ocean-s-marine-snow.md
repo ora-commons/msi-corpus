@@ -1,9 +1,18 @@
 ---
 headline: Researchers train AI to decode ocean’s “marine snow”
-secondary_headline: Researchers plan next-year camera sampling across diverse ocean environments
+secondary_headline: Researchers plan next-year camera sampling across diverse ocean
+  environments
 publish_date: '2026-12-01'
-lede: Researchers from the University of Rhode Island’s Graduate School of Oceanography and the University of Maine are using readily available camera parts and a $700,000 National Science Foundation award to collect data for an AI model designed to decode “marine snow.” The project is scheduled to begin in January, with collection planned next year on the New England shelf, in Monterey Bay, off Ghana and in the South Atlantic near Brazil.
-nut_graf: Omand said the data could help identify where nutrients are available, where fisheries are likely to be most abundant and productive, and when carbon dioxide enters or leaves the ocean. The project also aims to reduce sampling costs by using AI predictions from camera data.
+lede: Researchers from the University of Rhode Island’s Graduate School of Oceanography
+  and the University of Maine are using readily available camera parts and a $700,000
+  National Science Foundation award to collect data for an AI model designed to decode
+  “marine snow.” The project is scheduled to begin in January, with collection planned
+  next year on the New England shelf, in Monterey Bay, off Ghana and in the South
+  Atlantic near Brazil.
+nut_graf: Omand said the data could help identify where nutrients are available, where
+  fisheries are likely to be most abundant and productive, and when carbon dioxide
+  enters or leaves the ocean. The project also aims to reduce sampling costs by using
+  AI predictions from camera data.
 primary_entities:
 - Melissa Omand
 - University of Rhode Island
@@ -41,7 +50,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -139,108 +149,19 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories:
-- slug: 2026-11-12-ai-model-predicts-ptsd-risk-from-er-patients-own-words
-  headline: AI model predicts PTSD risk from ER patients' own words
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.6149
-- slug: 2026-10-15-french-ai-startup-entalpic-pivots-from-climate-to-chips-wins-nvidia-backing
-  headline: French AI startup Entalpic pivots from climate to chips, wins Nvidia backing
-  publish_date: '2026-10-15'
-  relation: related
-  strength: 0.6192
-- slug: 2026-10-07-mo-t-hennessy-analog-devices-and-uc-davis-build-ai-sensor-for-champagne-defect
-  headline: Moët Hennessy, Analog Devices and UC Davis build AI sensor for Champagne defect
-  publish_date: '2026-10-07'
-  relation: related
-  strength: 0.6143
-- slug: 2026-09-24-amazon-ia-launches-ai-powered-biodiversity-monitoring-across-amazon-basin
-  headline: Amazon.ia launches AI-powered biodiversity monitoring across Amazon basin
-  publish_date: '2026-09-24'
-  relation: related
-  strength: 0.6408
-- slug: 2026-09-23-uk-joins-eu-oceaneye-program-to-improve-extreme-weather-forecasts
-  headline: UK joins EU OceanEye program to improve extreme weather forecasts
-  publish_date: '2026-09-23'
-  relation: related
-  strength: 0.634
-- slug: 2026-09-14-noaa-documents-nine-new-deep-sea-sponge-species-off-alaska
-  headline: NOAA documents nine new deep-sea sponge species off Alaska
-  publish_date: '2026-09-14'
-  relation: related
-  strength: 0.6226
-- slug: 2026-08-21-nsf-awards-15-million-for-new-england-fishing-technology
-  headline: NSF awards $15 million for New England fishing technology
-  publish_date: '2026-08-21'
-  relation: related
-  strength: 0.6399
 - slug: 2026-06-02-trump-administration-plans-to-dismantle-368-million-ocean-monitoring-network
-  headline: Trump administration plans to dismantle $368 million ocean monitoring network
+  headline: Trump administration plans to dismantle $368 million ocean monitoring
+    network
   publish_date: '2026-06-02'
   relation: related
-  strength: 0.6752
+  strength: 0.6758
 - slug: 2026-05-23-california-launches-ai-whale-spotting-to-reduce-ship-strikes-amid-heat-wave
-  headline: California launches AI whale spotting to reduce ship strikes amid heat wave
+  headline: California launches AI whale spotting to reduce ship strikes amid heat
+    wave
   publish_date: '2026-05-23'
   relation: related
-  strength: 0.6503
-- slug: 2026-06-14-scientists-warn-amoc-collapse-risk-growing-as-monitoring-funding-falters
-  headline: Scientists warn AMOC collapse risk growing as monitoring funding falters
-  publish_date: '2026-06-14'
-  relation: related
-  strength: 0.64
-- slug: 2026-06-09-mit-researchers-use-wristband-to-capture-hand-motion-for-robot-training
-  headline: MIT researchers use wristband to capture hand motion for robot training
-  publish_date: '2026-06-09'
-  relation: related
-  strength: 0.6356
-- slug: 2026-05-21-ai-whale-detection-network-goes-live-in-san-francisco-bay-to-prevent-strikes
-  headline: AI whale-detection network goes live in San Francisco Bay to prevent strikes
-  publish_date: '2026-05-21'
-  relation: related
-  strength: 0.6404
-- slug: 2026-05-20-california-turns-to-ai-to-reduce-whale-ship-collisions-amid-deaths-spike
-  headline: California turns to AI to reduce whale-ship collisions amid deaths spike
-  publish_date: '2026-05-20'
-  relation: related
-  strength: 0.6398
-- slug: 2026-04-01-finnish-arctic-ice-diving-class-trains-next-generation-of-polar-researchers
-  headline: Finnish Arctic ice-diving class trains next generation of polar researchers
-  publish_date: '2026-04-01'
-  relation: related
-  strength: 0.6473
-- slug: 2026-05-22-california-turns-to-ai-to-reduce-whale-ship-collisions-as-deaths-rise
-  headline: California turns to AI to reduce whale-ship collisions as deaths rise
-  publish_date: '2026-05-22'
-  relation: related
-  strength: 0.634
-- slug: 2026-06-08-gray-whales-shift-into-san-francisco-bay-new-detection-system-warns-ships
-  headline: Gray whales shift into San Francisco Bay; new detection system warns ships
-  publish_date: '2026-06-08'
-  relation: related
-  strength: 0.6277
-- slug: 2026-06-17-ocean-marine-heatwaves-more-than-triple-since-early-1990s-report-finds
-  headline: Ocean marine heatwaves more than triple since early 1990s, report finds
-  publish_date: '2026-06-17'
-  relation: related
-  strength: 0.6172
-- slug: 2026-05-19-san-francisco-launches-ai-whale-detection-to-prevent-ship-strikes
-  headline: San Francisco launches AI whale detection to prevent ship strikes
-  publish_date: '2026-05-19'
-  relation: related
-  strength: 0.6258
-- slug: 2026-06-04-eu-invests-92-million-in-ocean-monitoring-as-us-plans-cuts
-  headline: EU invests €92 million in ocean monitoring as US plans cuts
-  publish_date: '2026-06-04'
-  relation: related
-  strength: 0.6203
-- slug: 2026-06-16-lawmakers-fight-trump-administration-cuts-to-386m-ocean-monitoring-program
-  headline: Lawmakers fight Trump administration cuts to $386m ocean monitoring program
-  publish_date: '2026-06-16'
-  relation: related
-  strength: 0.6133
+  strength: 0.6521
 ---
-
 ## Researchers train AI to decode ocean’s “marine snow”
 
 **Subtype:** fact
