@@ -35,7 +35,8 @@ topic_tags:
 - conflict, war and peace
 - government
 - politics
-storyline_nexus: []
+storyline_nexus:
+- shutdown-standoffs-over-iran-war-funding
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -213,6 +214,7 @@ related_stories:
   relation: related
   strength: 0.7313
 ---
+
 ## Kaine seeks stopgap provision to end Iran war funding; Tillis cites reconciliation
 
 **Subtype:** fact

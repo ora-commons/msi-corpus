@@ -36,7 +36,8 @@ primary_themes:
 - Military funding and procurement
 topic_tags:
 - politics
-storyline_nexus: []
+storyline_nexus:
+- shutdown-standoffs-over-iran-war-funding
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -212,6 +213,7 @@ image:
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
 ---
+
 ## Federal funding talks draw Johnson's opposition to an Iran-war condition
 
 **Subtype:** fact
