@@ -73,7 +73,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - The Guardian
   outlet_classes:
@@ -249,3 +249,9 @@ Tim Teter, Nvidia’s general counsel, is scheduled to appear before the House F
 **Publication date:** 2026-12-01
 **Title:** Jensen Huang faces questioning by House leaders over affair with alleged Chinese spy
 **URL:** https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair
+
+### src_late_d398e942cdc88f42 — The Guardian, national_daily, Tier 2, originating
+**Publication date:** 2026-12-01
+**Title:** Nvidia’s Jensen Huang to appear on Capitol Hill as hearings begin – US politics live
+**URL:** https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates
+**Added after publication:** true

@@ -2,8 +2,18 @@
 headline: Volunteer surgeon recounts Gaza hospital strike that killed his colleague
 secondary_headline: The attack tore through the floor beside foreign volunteers' dormitories
 publish_date: '2026-12-01'
-lede: Head and neck surgeon Christos Georgalas said an attack on Nasser hospital in Khan Younis killed his colleague, surgeon Rizk Abu Shaaira, after he received photographs and video from hospital colleagues at 12.30am Gaza/Athens time on 12 November. Georgalas said the message from colleagues read "Our hospital is being attacked," and the videos showed doctors running through smoke, blood on the tiles and collapsed concrete walls where surgical wards had stood moments before.
-nut_graf: Georgalas's account places the latest strike inside Nasser hospital, where he volunteered during a rotation in April and May 2025 before being denied entry for a later deployment. It describes the hospital's wards, earlier strikes and volunteer dormitories, and sets the Israeli military's claim that militants were hiding inside against the testimony of a clinician who says he never saw anyone carrying arms during his time in Gaza's hospitals.
+lede: Head and neck surgeon Christos Georgalas said an attack on Nasser hospital in
+  Khan Younis killed his colleague, surgeon Rizk Abu Shaaira, after he received photographs
+  and video from hospital colleagues at 12.30am Gaza/Athens time on 12 November. Georgalas
+  said the message from colleagues read "Our hospital is being attacked," and the
+  videos showed doctors running through smoke, blood on the tiles and collapsed concrete
+  walls where surgical wards had stood moments before.
+nut_graf: Georgalas's account places the latest strike inside Nasser hospital, where
+  he volunteered during a rotation in April and May 2025 before being denied entry
+  for a later deployment. It describes the hospital's wards, earlier strikes and volunteer
+  dormitories, and sets the Israeli military's claim that militants were hiding inside
+  against the testimony of a clinician who says he never saw anyone carrying arms
+  during his time in Gaza's hospitals.
 primary_entities:
 - Christos Georgalas
 - Nasser Hospital
@@ -40,7 +50,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -142,104 +153,28 @@ related_stories:
   headline: Israeli strike on Gaza's Nasser Hospital kills 6, including surgeon
   publish_date: '2026-11-12'
   relation: related
-  strength: 0.7559
+  strength: 0.7554
 - slug: 2026-11-12-israel-says-gaza-hospital-strike-targeted-hamas-brigade-commander
   headline: Israel says Gaza hospital strike targeted Hamas brigade commander
   publish_date: '2026-11-12'
   relation: related
-  strength: 0.7399
-- slug: 2026-11-18-israeli-ground-operation-crosses-gaza-s-yellow-line-in-first-move-since-truce
-  headline: Israeli ground operation crosses Gaza’s ‘yellow line’ in first move since truce
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.6118
+  strength: 0.74
 - slug: 2026-09-18-israeli-drone-strike-kills-gaza-teen-rushing-to-help-wounded-medical-worker
   headline: Israeli drone strike kills Gaza teen rushing to help wounded medical worker
   publish_date: '2026-09-18'
   relation: related
-  strength: 0.6505
-- slug: 2026-09-16-war-damaged-gaza-building-collapses-killing-at-least-21-people
-  headline: War-damaged Gaza building collapses, killing at least 21 people
-  publish_date: '2026-09-16'
-  relation: related
-  strength: 0.6008
+  strength: 0.652
 - slug: 2026-02-16-gaza-hospital-criticizes-doctors-without-borders-over-armed-men-presence
   headline: Gaza hospital criticizes Doctors Without Borders over armed men presence
   publish_date: '2026-02-16'
   relation: related
-  strength: 0.708
-- slug: 2026-06-18-over-1-000-killed-in-gaza-since-october-ceasefire-health-officials-say
-  headline: Over 1,000 killed in Gaza since October ceasefire, health officials say
-  publish_date: '2026-06-18'
-  relation: related
-  strength: 0.6469
+  strength: 0.7089
 - slug: 2026-02-13-doctors-without-borders-halts-some-work-at-gaza-s-nasser-hospital
   headline: Doctors Without Borders halts some work at Gaza’s Nasser Hospital
   publish_date: '2026-02-13'
   relation: related
-  strength: 0.6687
-- slug: 2026-04-26-gaza-mourns-pregnant-woman-and-children-killed-in-israeli-strikes
-  headline: Gaza mourns pregnant woman and children killed in Israeli strikes
-  publish_date: '2026-04-26'
-  relation: related
-  strength: 0.6497
-- slug: 2026-03-14-12-palestinians-killed-in-israeli-strikes-on-central-gaza
-  headline: 12 Palestinians killed in Israeli strikes on central Gaza
-  publish_date: '2026-03-14'
-  relation: related
-  strength: 0.647
-- slug: 2026-02-10-israeli-strikes-kill-3-west-of-gaza-city-shifa-says
-  headline: Israeli strikes kill 3 west of Gaza City, Shifa says
-  publish_date: '2026-02-10'
-  relation: related
-  strength: 0.6484
-- slug: 2026-04-07-for-many-israeli-attacks-in-lebanon-evoke-its-war-in-gaza
-  headline: For many, Israeli attacks in Lebanon evoke its war in Gaza
-  publish_date: '2026-04-07'
-  relation: related
-  strength: 0.6424
-- slug: 2026-04-28-surgeon-kept-al-nao-hospital-running-through-sudan-s-frontline-bombardment
-  headline: Surgeon kept Al Nao hospital running through Sudan’s frontline bombardment
-  publish_date: '2026-04-28'
-  relation: related
-  strength: 0.6332
-- slug: 2026-05-04-israeli-raid-in-nablus-kills-1-palestinian-wounds-four
-  headline: Israeli raid in Nablus kills 1 Palestinian, wounds four
-  publish_date: '2026-05-04'
-  relation: related
-  strength: 0.6249
-- slug: 2026-04-25-wounded-lebanese-journalist-recounts-hours-after-israeli-strike
-  headline: Wounded Lebanese journalist recounts hours after Israeli strike
-  publish_date: '2026-04-25'
-  relation: related
-  strength: 0.6266
-- slug: 2026-05-16-hamas-military-wing-leader-killed-in-israeli-strike-amid-fragile-ceasefire
-  headline: Hamas military wing leader killed in Israeli strike amid fragile ceasefire
-  publish_date: '2026-05-16'
-  relation: related
-  strength: 0.6188
-- slug: 2026-05-16-israeli-strike-kills-hamas-military-wing-leader-in-gaza-six-family-members-also-
-  headline: Israeli strike kills Hamas military wing leader in Gaza; six family members also dead
-  publish_date: '2026-05-16'
-  relation: related
-  strength: 0.617
-- slug: 2026-05-08-hamas-says-israeli-strike-on-gaza-killed-son-of-top-negotiator
-  headline: Hamas says Israeli strike on Gaza killed son of top negotiator
-  publish_date: '2026-05-08'
-  relation: related
-  strength: 0.6173
-- slug: 2026-01-30-israel-returns-15-palestinian-bodies-to-gaza-as-ceasefire-phase-ends
-  headline: Israel returns 15 Palestinian bodies to Gaza as ceasefire phase ends
-  publish_date: '2026-01-30'
-  relation: related
-  strength: 0.6157
-- slug: 2026-05-16-israeli-strike-targets-hamas-qassam-leader-in-gaza-officials-say
-  headline: Israeli strike targets Hamas Qassam leader in Gaza, officials say
-  publish_date: '2026-05-16'
-  relation: related
-  strength: 0.6013
+  strength: 0.6694
 ---
-
 ## Volunteer surgeon recounts Gaza hospital strike that killed his colleague
 
 **Subtype:** fact
