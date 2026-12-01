@@ -195,6 +195,8 @@ related_stories:
   publish_date: '2026-08-31'
   relation: related
   strength: 0.6588
+analyses:
+- '2026-11-30-congress-weighs-a-short-term-agreement-as-three-deadline-choices-remain-unsettle'
 ---
 ## Rep. Glenn Ivey favors short-term funding deal to avert shutdown
 
@@ -233,3 +235,8 @@ MSI previously reported that [the defense spending demand and the Dec. 11 deadli
 **Publication date:** 2026-11-30
 **Title:** Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey
 **URL:** https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations
+
+---
+
+<!-- analysis-link:2026-11-30-congress-weighs-a-short-term-agreement-as-three-deadline-choices-remain-unsettle -->
+**Going deeper:** [Read MSI's analysis of Congress's Dec. 11 funding choices →](/analyses/2026-11-30-congress-weighs-a-short-term-agreement-as-three-deadline-choices-remain-unsettle)
