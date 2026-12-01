@@ -2,8 +2,16 @@
 headline: FAA chief Bedford set to testify after L3Harris identifies router incompatibility
 secondary_headline: Duffy seeks $50 billion as Congress considers FAA overhaul
 publish_date: '2026-12-01'
-lede: Federal Aviation Administration chief Bryan Bedford was scheduled to testify before the House Transportation and Infrastructure Committee at a hearing starting at 10 a.m. EST. L3Harris had said an incompatibility between two router types caused the Nov. 13 national ground stop, which grounded thousands of commercial flights around the United States.
-nut_graf: L3Harris's account identifies the immediate technical trigger, but Congress has not resolved whether to approve the full modernization request. The House hearing was to examine the network's reliability as President Donald Trump called the system "ancient" and Transportation Secretary Sean Duffy sought $50 billion for a broader overhaul.
+lede: Federal Aviation Administration chief Bryan Bedford was scheduled to testify
+  before the House Transportation and Infrastructure Committee at a hearing starting
+  at 10 a.m. EST. L3Harris had said an incompatibility between two router types caused
+  the Nov. 13 national ground stop, which grounded thousands of commercial flights
+  around the United States.
+nut_graf: L3Harris's account identifies the immediate technical trigger, but Congress
+  has not resolved whether to approve the full modernization request. The House hearing
+  was to examine the network's reliability as President Donald Trump called the system
+  "ancient" and Transportation Secretary Sean Duffy sought $50 billion for a broader
+  overhaul.
 primary_entities:
 - Federal Aviation Administration
 - Bryan Bedford
@@ -50,7 +58,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -152,14 +161,15 @@ related_stories:
   headline: L3Harris says router incompatibility caused FAA ground stop
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.919
+  strength: 0.9192
 - slug: 2026-11-18-duffy-faults-l3harris-as-bedford-accepts-faa-responsibility
   headline: Duffy faults L3Harris as Bedford accepts FAA responsibility
   publish_date: '2026-11-18'
   relation: related
-  strength: 0.8527
+  strength: 0.8523
 - slug: 2026-11-18-after-nationwide-flight-ground-stop-faa-reviews-daytime-router-work-it-approved
-  headline: After nationwide flight ground stop, FAA reviews daytime router work it approved
+  headline: After nationwide flight ground stop, FAA reviews daytime router work it
+    approved
   publish_date: '2026-11-18'
   relation: related
   strength: 0.837
@@ -167,89 +177,29 @@ related_stories:
   headline: Nationwide grounding intensifies scrutiny of FAA's aging system
   publish_date: '2026-11-16'
   relation: related
-  strength: 0.8025
+  strength: 0.8027
 - slug: 2026-11-16-duffy-says-router-in-arkansas-flooded-network-root-cause-unresolved
   headline: Duffy says router in Arkansas flooded network; root cause unresolved
   publish_date: '2026-11-16'
   relation: related
-  strength: 0.794
+  strength: 0.7941
 - slug: 2026-11-14-l3harris-says-it-had-completed-over-70-of-upgrade-work-before-the-shutdown
   headline: L3Harris says it had completed over 70% of upgrade work before the shutdown
   publish_date: '2026-11-14'
   relation: related
-  strength: 0.8005
+  strength: 0.8001
 - slug: 2026-11-17-faa-pauses-new-juniper-router-installations-after-nationwide-ground-stop
   headline: FAA pauses new Juniper router installations after nationwide ground stop
   publish_date: '2026-11-17'
   relation: related
-  strength: 0.7811
+  strength: 0.7808
 - slug: 2026-11-14-officials-say-overloaded-air-traffic-equipment-triggered-nationwide-ground-stop
-  headline: Officials say overloaded air traffic equipment triggered nationwide ground stop
+  headline: Officials say overloaded air traffic equipment triggered nationwide ground
+    stop
   publish_date: '2026-11-14'
   relation: related
-  strength: 0.7846
-- slug: 2026-11-16-duffy-identifies-remote-arkansas-radio-site-as-source-of-nationwide-ground-stop
-  headline: Duffy identifies remote Arkansas radio site as source of nationwide ground stop
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.7641
-- slug: 2026-11-22-faulty-arkansas-router-and-ai-bug-hunting-drive-wave-of-tech-outages
-  headline: Faulty Arkansas router and AI bug hunting drive wave of tech outages
-  publish_date: '2026-11-22'
-  relation: related
-  strength: 0.7237
-- slug: 2026-11-18-duffy-and-mullin-draw-criticism-over-faa-ground-stop-explanation
-  headline: Duffy and Mullin draw criticism over FAA ground-stop explanation
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.747
-- slug: 2026-11-16-532-flights-affected-at-reagan-national-dulles-richmond-and-norfolk-in-eight-hou
-  headline: 532 flights affected at Reagan National, Dulles, Richmond and Norfolk in eight-hour ground stop
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.7534
-- slug: 2026-11-14-officials-tie-nationwide-ground-stop-to-work-on-old-copper-wiring
-  headline: Officials tie nationwide ground stop to work on old copper wiring
-  publish_date: '2026-11-14'
-  relation: related
-  strength: 0.7622
-- slug: 2026-11-20-trump-urges-congress-to-fund-replacement-of-aging-us-air-traffic-systems
-  headline: Trump urges Congress to fund replacement of aging US air traffic systems
-  publish_date: '2026-11-20'
-  relation: related
-  strength: 0.726
-- slug: 2026-11-17-jack-reed-questions-faa-contractor-oversight-as-duffy-seeks-50-billion
-  headline: Jack Reed questions FAA contractor oversight as Duffy seeks $50 billion
-  publish_date: '2026-11-17'
-  relation: related
-  strength: 0.7423
-- slug: 2026-11-15-airlines-cancel-more-than-2-300-flights-as-disruptions-expected-to-last-into-mon
-  headline: Airlines cancel more than 2,300 flights as disruptions expected to last into Monday
-  publish_date: '2026-11-15'
-  relation: related
-  strength: 0.7487
-- slug: 2026-11-16-router-installation-during-l3harris-upgrade-triggers-nationwide-ground-stop
-  headline: Router installation during L3Harris upgrade triggers nationwide ground stop
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.7426
-- slug: 2026-11-14-airlines-cancel-thousands-of-flights-after-longest-us-ground-stop-in-25-years
-  headline: Airlines cancel thousands of flights after longest US ground stop in 25 years
-  publish_date: '2026-11-14'
-  relation: related
-  strength: 0.7463
-- slug: 2026-11-16-trump-blames-old-air-traffic-equipment-and-biden-for-friday-grounding
-  headline: Trump blames old air traffic equipment and Biden for Friday grounding
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.7329
-- slug: 2026-11-13-arroyo-says-nationwide-air-traffic-outage-could-stem-from-obsolete-technology
-  headline: Arroyo says nationwide air traffic outage could stem from obsolete technology
-  publish_date: '2026-11-13'
-  relation: related
-  strength: 0.7468
+  strength: 0.7849
 ---
-
 ## FAA chief Bedford set to testify after L3Harris identifies router incompatibility
 
 **Subtype:** fact

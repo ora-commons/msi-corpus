@@ -1,9 +1,20 @@
 ---
 headline: Ford to offer severance to 2,300 workers under 2025 agreement
-secondary_headline: Ford's Renault and Geely ventures expected to bring five new models by 2029
+secondary_headline: Ford's Renault and Geely ventures expected to bring five new models
+  by 2029
 publish_date: '2026-12-01'
-lede: Ford Motor Co. will offer severance payments under a 2025 agreement with worker representatives to the 2,300 workers affected when it ends vehicle production at its historic Cologne factory in June 2028. The affected workers make the battery-powered Explorer SUV and the Capri crossover. Ford said Tuesday that high labor and energy costs and competition from Chinese automakers had made it unprofitable to build cars there.
-nut_graf: 'The severance offer is the specific employment measure Ford has attached to the 2,300 jobs its June 2028 Cologne exit will eliminate. It comes amid wider industry contraction: Bosch plans to cut 13,000 jobs by 2030, a Volkswagen restructuring could eliminate up to 100,000 jobs and close four German plants, and car sales in Europe remain below pre-pandemic levels. Ford is also shifting European car output toward Renault Group and Geely joint ventures in Valencia, Spain.'
+lede: Ford Motor Co. will offer severance payments under a 2025 agreement with worker
+  representatives to the 2,300 workers affected when it ends vehicle production at
+  its historic Cologne factory in June 2028. The affected workers make the battery-powered
+  Explorer SUV and the Capri crossover. Ford said Tuesday that high labor and energy
+  costs and competition from Chinese automakers had made it unprofitable to build
+  cars there.
+nut_graf: 'The severance offer is the specific employment measure Ford has attached
+  to the 2,300 jobs its June 2028 Cologne exit will eliminate. It comes amid wider
+  industry contraction: Bosch plans to cut 13,000 jobs by 2030, a Volkswagen restructuring
+  could eliminate up to 100,000 jobs and close four German plants, and car sales in
+  Europe remain below pre-pandemic levels. Ford is also shifting European car output
+  toward Renault Group and Geely joint ventures in Valencia, Spain.'
 primary_entities:
 - Ford Motor Co.
 - Jim Baumbick
@@ -48,7 +59,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -150,104 +162,43 @@ related_stories:
   headline: Ford to end Cologne car production in 2028, affecting about 2,300 jobs
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.8442
+  strength: 0.8457
 - slug: 2026-12-01-ford-s-european-sales-fall-to-eighth-place-behind-mercedes-benz
   headline: Ford's European sales fall to eighth place behind Mercedes-Benz
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.8227
+  strength: 0.8239
 - slug: 2026-12-01-ford-to-end-cologne-vehicle-production-with-about-2-300-job-losses
   headline: Ford to end Cologne vehicle production, with about 2,300 job losses
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.8158
+  strength: 0.8164
 - slug: 2026-10-23-volvo-car-plans-2-500-job-cuts-to-lower-its-break-even-point
   headline: Volvo Car plans 2,500 job cuts to lower its break-even point
   publish_date: '2026-10-23'
   relation: related
-  strength: 0.6852
+  strength: 0.683
 - slug: 2026-10-30-audi-lowers-2026-revenue-forecast-to-55-billion-to-59-billion-euros
   headline: Audi lowers 2026 revenue forecast to 55 billion to 59 billion euros
   publish_date: '2026-10-30'
   relation: related
-  strength: 0.6523
-- slug: 2026-10-29-volkswagen-posts-6-5-billion-third-quarter-loss-on-weak-china-demand-tariffs
-  headline: Volkswagen posts $6.5 billion third-quarter loss on weak China demand, tariffs
-  publish_date: '2026-10-29'
-  relation: related
-  strength: 0.6465
-- slug: 2026-10-25-audi-plans-q7-q8-and-q9-production-in-macon
-  headline: Audi plans Q7, Q8 and Q9 production in Macon
-  publish_date: '2026-10-25'
-  relation: related
-  strength: 0.6381
+  strength: 0.6509
 - slug: 2026-10-13-volkswagen-rises-as-analysts-praise-cost-cuts-stellantis-slips-on-2cv
   headline: Volkswagen rises as analysts praise cost-cuts; Stellantis slips on 2CV
   publish_date: '2026-10-13'
   relation: related
-  strength: 0.665
+  strength: 0.6611
 - slug: 2026-09-21-german-auto-workers-protest-job-cuts-demand-policy-changes
   headline: German auto workers protest job cuts, demand policy changes
   publish_date: '2026-09-21'
   relation: related
-  strength: 0.7008
+  strength: 0.699
 - slug: 2026-09-04-volkswagen-board-approves-100-000-job-cuts-by-2030
   headline: Volkswagen board approves 100,000 job cuts by 2030
   publish_date: '2026-09-04'
   relation: related
-  strength: 0.7161
-- slug: 2026-09-30-supplier-shortage-halts-ford-f-150-production-at-michigan-plant
-  headline: Supplier shortage halts Ford F-150 production at Michigan plant
-  publish_date: '2026-09-30'
-  relation: related
-  strength: 0.6349
-- slug: 2026-09-20-volvo-names-koda-chief-klaus-zellmer-as-next-ceo
-  headline: Volvo names Škoda chief Klaus Zellmer as next CEO
-  publish_date: '2026-09-20'
-  relation: related
-  strength: 0.6356
-- slug: 2026-09-02-volkswagen-ceo-considers-taking-cost-cutting-plan-directly-to-shareholders
-  headline: Volkswagen CEO considers taking cost-cutting plan directly to shareholders
-  publish_date: '2026-09-02'
-  relation: related
-  strength: 0.658
-- slug: 2026-09-02-ford-targets-100-000-first-year-sales-for-new-30-000-fathom-electric-truck
-  headline: Ford targets 100,000 first-year sales for new $30,000 Fathom electric truck
-  publish_date: '2026-09-02'
-  relation: related
-  strength: 0.6566
-- slug: 2026-06-26-volkswagen-reportedly-planning-up-to-100-000-job-cuts-four-german-plant-closures
-  headline: Volkswagen reportedly planning up to 100,000 job cuts, four German plant closures
-  publish_date: '2026-06-26'
-  relation: related
-  strength: 0.718
-- slug: 2026-07-10-volkswagen-plans-to-cut-car-lineup-by-up-to-half
-  headline: Volkswagen plans to cut car lineup by up to half
-  publish_date: '2026-07-10'
-  relation: related
-  strength: 0.7087
-- slug: 2026-08-01-ford-ends-production-of-sedans-and-crossovers-pivots-to-trucks-suvs-sports-cars
-  headline: Ford ends production of sedans and crossovers, pivots to trucks, SUVs, sports cars
-  publish_date: '2026-08-01'
-  relation: related
-  strength: 0.6913
-- slug: 2026-07-27-porsche-to-cut-5-000-jobs-via-early-retirement-in-agreement-with-workers
-  headline: Porsche to cut 5,000 jobs via early retirement in agreement with workers
-  publish_date: '2026-07-27'
-  relation: related
-  strength: 0.6852
-- slug: 2026-07-23-ford-and-geely-form-joint-venture-at-valencia-plant-for-low--and-zero-emission-v
-  headline: Ford and Geely form joint venture at Valencia plant for low- and zero-emission vehicles
-  publish_date: '2026-07-23'
-  relation: related
-  strength: 0.6648
-- slug: 2026-07-14-ford-executive-chair-says-us-must-prepare-for-chinese-cars-to-enter-market
-  headline: Ford executive chair says US must prepare for Chinese cars to enter market
-  publish_date: '2026-07-14'
-  relation: related
-  strength: 0.6633
+  strength: 0.7145
 ---
-
 ## Ford to offer severance to 2,300 workers under 2025 agreement
 
 **Subtype:** fact

@@ -61,7 +61,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -262,3 +262,10 @@ Before the rain arrived, [MSI reported that Los Angeles had ordered burn-scar ev
 **Publication date:** 2026-12-01
 **Title:** Powerful storm reaches Southern California
 **URL:** https://apnews.com/article/california-storm-flooding-mudslides-bass-newsom-2c208c75568c69a15bdf73b9cf826a78
+
+### src_late_033e0941103a8b7d — Associated Press, wire, Tier 1, originating
+**Author:** Jaimie Ding, Associated Press, John Seewer, Associated Press
+**Publication date:** 2026-12-01
+**Title:** Storm starts pounding Southern California with potential for deadly flash flooding
+**URL:** https://www.pbs.org/newshour/nation/storm-starts-pounding-southern-california-with-potential-for-deadly-flash-flooding
+**Added after publication:** true
