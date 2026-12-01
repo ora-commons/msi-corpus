@@ -227,6 +227,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-11-30-permitting-bill-pairs-faster-approvals-with-narrower-correction-channels'
 ---
 ## Permitting bill heads to the House with environmental safeguards contested
 
@@ -305,3 +307,8 @@ MSI [previously reported](/articles/2026-11-26-hundreds-of-groups-oppose-permitt
 **Publication date:** 2026-11-30
 **Title:** Congress' major permitting reform bill is bipartisan. Why is it so divisive?
 **URL:** https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy
+
+---
+
+<!-- analysis-link:2026-11-30-permitting-bill-pairs-faster-approvals-with-narrower-correction-channels -->
+**Going deeper:** [Read MSI's analysis of the permitting bill's correction trade-off →](/analyses/2026-11-30-permitting-bill-pairs-faster-approvals-with-narrower-correction-channels)

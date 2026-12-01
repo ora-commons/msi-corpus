@@ -198,6 +198,8 @@ related_stories:
   publish_date: '2026-10-15'
   relation: related
   strength: 0.7536
+analyses:
+- '2026-11-30-mattivi-s-stay-turns-hasan-s-case-into-a-federal-appellate-contest'
 ---
 ## Federal judge temporarily halts Hasan's planned military execution
 
@@ -234,3 +236,8 @@ The stay leaves the Thursday execution on hold and preserves a route for claims 
 **Publication date:** 2026-11-30
 **Title:** U.S. Judge Temporarily Halts Pentagon Execution of Fort Hood Shooter
 **URL:** https://www.wsj.com/us-news/law/u-s-judge-temporarily-halts-pentagon-execution-of-fort-hood-shooter-eb331f35
+
+---
+
+<!-- analysis-link:2026-11-30-mattivi-s-stay-turns-hasan-s-case-into-a-federal-appellate-contest -->
+**Going deeper:** [Read MSI's analysis of Hasan's federal review path →](/analyses/2026-11-30-mattivi-s-stay-turns-hasan-s-case-into-a-federal-appellate-contest)
