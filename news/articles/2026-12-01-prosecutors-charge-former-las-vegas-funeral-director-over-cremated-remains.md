@@ -55,10 +55,12 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
+  - The Guardian
   outlet_classes:
+  - national_daily
   - wire
   highest_reliability_tier: 1
   has_originating: true
@@ -189,3 +191,9 @@ The federal charge against Shade is a misdemeanor, and his case is scheduled for
 **Publication date:** 2026-12-01
 **Title:** Man charged in disposal of cremated human remains in a Nevada desert
 **URL:** https://apnews.com/article/cremated-remains-las-vegas-desert-f1a768b481eb97a95d6efb2f517d6b68
+
+### src_late_a2a85bb4d25015eb — The Guardian, national_daily, Tier 2, originating
+**Publication date:** 2026-12-01
+**Title:** Funeral director charged after remains of 315 people found in Nevada desert
+**URL:** https://www.theguardian.com/us-news/2026/dec/01/funeral-director-charged-remains-315-people-found-nevada-desert
+**Added after publication:** true
