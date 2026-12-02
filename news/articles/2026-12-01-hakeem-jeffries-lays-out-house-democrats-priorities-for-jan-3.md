@@ -219,6 +219,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-01-house-democrats-agenda-meets-senate-votes-and-presidential-vetoes'
 ---
 ## Hakeem Jeffries lays out House Democrats' priorities for Jan. 3
 
@@ -261,3 +263,8 @@ Before Tuesday's vote, MSI reported that [Schumer remained the favorite while Va
 **Publication date:** 2026-12-01
 **Title:** Schumer defeats Van Hollen in closed-door vote for US Senate majority leader
 **URL:** https://www.newsfromthestates.com/article/schumer-defeats-van-hollen-closed-door-vote-us-senate-majority-leader
+
+---
+
+<!-- analysis-link:2026-12-01-house-democrats-agenda-meets-senate-votes-and-presidential-vetoes -->
+**Going deeper:** [Read MSI's analysis of Senate votes gate Jeffries' affordability agenda →](/analyses/2026-12-01-house-democrats-agenda-meets-senate-votes-and-presidential-vetoes)

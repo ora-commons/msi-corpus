@@ -216,6 +216,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-02-kushner-reports-russian-peace-intent-as-the-senate-briefing-leaves-terms-undiscl'
 ---
 ## Kushner says Russia wants a permanent peace in Ukraine
 
@@ -259,3 +261,8 @@ Outgoing Senate Foreign Relations Committee Chairman Jim Risch, R-Idaho, said Wi
 **Publication date:** 2026-12-02
 **Title:** Kushner insists Russia wants to find a way to end war in Ukraine
 **URL:** https://apnews.com/article/kushner-witkoff-russia-ukraine-war-talks-aa7684a961364bdc64522beede7dcbb6
+
+---
+
+<!-- analysis-link:2026-12-02-kushner-reports-russian-peace-intent-as-the-senate-briefing-leaves-terms-undiscl -->
+**Going deeper:** [Read MSI's analysis of Kushner's Ukraine peace briefing →](/analyses/2026-12-02-kushner-reports-russian-peace-intent-as-the-senate-briefing-leaves-terms-undiscl)
