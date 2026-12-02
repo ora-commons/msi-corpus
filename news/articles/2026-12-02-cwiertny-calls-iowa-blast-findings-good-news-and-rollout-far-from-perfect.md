@@ -1,9 +1,22 @@
 ---
 headline: Cwiertny calls Iowa blast findings 'good news' and rollout far from perfect
-secondary_headline: Lawmakers ask three federal watchdogs to investigate Army stockpile handling
+secondary_headline: Lawmakers ask three federal watchdogs to investigate Army stockpile
+  handling
 publish_date: '2026-12-02'
-lede: David Cwiertny, who helped lead the research team and is the director of the University of Iowa’s Center for Health Effects of Environmental Contamination, said the first independent test results since the Nov. 25 Army detonation were good news for public health. Cwiertny said he had never been more excited to have a null result and called the rollout “far from perfect in how it was rolled out.” The U.S. Army had detonated 5 tons (4.54 metric tons) of lead azide at the Iowa Army Ammunition Plant in Middletown, Iowa, and the early tests found no increase in lead in air, water, soil or on surfaces at monitored sites while more results remained pending.
-nut_graf: 'Cwiertny’s assessment of the independent findings was qualified: the early results were good for public health, but the detonation process was “far from perfect in how it was rolled out.” The results supply a second set of measurements from outside the federal government after a blast that prompted evacuation warnings, advice to remain inside and canceled classes. The sampling program remains incomplete, and the Army’s stockpile decisions and public communication remain unresolved.'
+lede: David Cwiertny, who helped lead the research team and is the director of the
+  University of Iowa’s Center for Health Effects of Environmental Contamination, said
+  the first independent test results since the Nov. 25 Army detonation were good news
+  for public health. Cwiertny said he had never been more excited to have a null result
+  and called the rollout “far from perfect in how it was rolled out.” The U.S. Army
+  had detonated 5 tons (4.54 metric tons) of lead azide at the Iowa Army Ammunition
+  Plant in Middletown, Iowa, and the early tests found no increase in lead in air,
+  water, soil or on surfaces at monitored sites while more results remained pending.
+nut_graf: 'Cwiertny’s assessment of the independent findings was qualified: the early
+  results were good for public health, but the detonation process was “far from perfect
+  in how it was rolled out.” The results supply a second set of measurements from
+  outside the federal government after a blast that prompted evacuation warnings,
+  advice to remain inside and canceled classes. The sampling program remains incomplete,
+  and the Army’s stockpile decisions and public communication remain unresolved.'
 primary_entities:
 - David Cwiertny
 - University of Iowa
@@ -52,10 +65,11 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -154,113 +168,58 @@ related_stories:
   headline: University of Iowa team reports no lead increase after Iowa Army detonation
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8605
+  strength: 0.8622
 - slug: 2026-11-28-epa-says-initial-tests-show-no-lead-rise-in-iowa-drinking-water
   headline: EPA says initial tests show no lead rise in Iowa drinking water
   publish_date: '2026-11-28'
   relation: related
-  strength: 0.7955
+  strength: 0.7965
 - slug: 2026-11-26-epa-monitors-detect-no-lead-near-iowa-plant-after-detonation-testing-continues
-  headline: EPA monitors detect no lead near Iowa plant after detonation; testing continues
+  headline: EPA monitors detect no lead near Iowa plant after detonation; testing
+    continues
   publish_date: '2026-11-26'
   relation: related
-  strength: 0.8033
+  strength: 0.8057
 - slug: 2026-11-27-army-calls-iowa-lead-azide-detonation-a-success-as-notification-questions-persis
-  headline: Army calls Iowa lead azide detonation a success as notification questions persist
+  headline: Army calls Iowa lead azide detonation a success as notification questions
+    persist
   publish_date: '2026-11-27'
   relation: related
-  strength: 0.7941
+  strength: 0.7961
 - slug: 2026-12-01-lawmakers-seek-investigation-of-army-s-iowa-lead-azide-handling
   headline: Lawmakers seek investigation of Army’s Iowa lead azide handling
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7637
+  strength: 0.7658
 - slug: 2026-11-28-epa-finds-no-lead-in-38-iowa-water-samples-after-army-detonation
   headline: EPA finds no lead in 38 Iowa water samples after Army detonation
   publish_date: '2026-11-28'
   relation: related
-  strength: 0.7842
+  strength: 0.7857
 - slug: 2026-11-25-u-s-army-destroys-iowa-lead-azide-stockpile-as-residents-question-safety
   headline: U.S. Army destroys Iowa lead azide stockpile as residents question safety
   publish_date: '2026-11-25'
   relation: related
-  strength: 0.7979
+  strength: 0.7994
 - slug: 2026-11-26-epa-awaits-laboratory-results-after-iowa-lead-azide-stockpile-detonation
   headline: EPA awaits laboratory results after Iowa lead azide stockpile detonation
   publish_date: '2026-11-26'
   relation: related
-  strength: 0.7861
-- slug: 2026-11-26-lee-zeldin-says-epa-is-analyzing-more-than-1-000-samples-after-iowa-detonations
-  headline: Lee Zeldin says EPA is analyzing more than 1,000 samples after Iowa detonations
-  publish_date: '2026-11-26'
-  relation: related
-  strength: 0.7856
-- slug: 2026-11-25-u-s-army-reports-no-lead-readings-above-0-0-so-far-after-iowa-blast
-  headline: U.S. Army reports no lead readings above 0.0 so far after Iowa blast
-  publish_date: '2026-11-25'
-  relation: related
-  strength: 0.7729
-- slug: 2026-11-26-residents-question-epa-lead-readings-after-army-detonation-in-iowa
-  headline: Residents question EPA lead readings after Army detonation in Iowa
-  publish_date: '2026-11-26'
-  relation: related
-  strength: 0.7628
-- slug: 2026-11-26-public-health-professor-urges-caution-after-iowa-army-plant-detonation
-  headline: Public health professor urges caution after Iowa Army plant detonation
-  publish_date: '2026-11-26'
-  relation: related
-  strength: 0.7605
-- slug: 2026-11-25-u-s-army-schedules-9-500-pound-iowa-lead-azide-detonation-for-wednesday
-  headline: U.S. Army schedules 9,500-pound Iowa lead azide detonation for Wednesday
-  publish_date: '2026-11-25'
-  relation: related
-  strength: 0.7569
-- slug: 2026-11-25-u-s-army-detonates-entire-u-s-stockpile-of-lead-azide-in-iowa
-  headline: U.S. Army detonates entire U.S. stockpile of lead azide in Iowa
-  publish_date: '2026-11-25'
-  relation: related
-  strength: 0.7555
-- slug: 2026-11-27-army-detonates-iowa-lead-stockpile-as-lawyer-questions-safety-assurances
-  headline: Army detonates Iowa lead stockpile as lawyer questions safety assurances
-  publish_date: '2026-11-27'
-  relation: related
-  strength: 0.7395
-- slug: 2026-11-25-epa-collects-more-than-1-200-samples-before-army-s-iowa-lead-azide-blast
-  headline: EPA collects more than 1,200 samples before Army’s Iowa lead azide blast
-  publish_date: '2026-11-25'
-  relation: related
-  strength: 0.7458
-- slug: 2026-11-25-u-s-army-prepares-to-detonate-degraded-lead-azide-stockpile-in-iowa
-  headline: U.S. Army prepares to detonate degraded lead azide stockpile in Iowa
-  publish_date: '2026-11-25'
-  relation: related
-  strength: 0.7367
-- slug: 2026-11-25-u-s-army-set-to-detonate-68-barrels-of-lead-azide-in-middletown-iowa
-  headline: U.S. Army set to detonate 68 barrels of lead azide in Middletown, Iowa
-  publish_date: '2026-11-25'
-  relation: related
-  strength: 0.7284
-- slug: 2026-11-24-army-details-c-4-disposal-for-nation-s-entire-lead-azide-stockpile
-  headline: Army details C-4 disposal for nation's entire lead azide stockpile
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.7291
-- slug: 2026-11-24-army-maps-toxic-dust-plume-for-planned-iowa-lead-azide-detonation
-  headline: Army maps toxic dust plume for planned Iowa lead azide detonation
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.7246
+  strength: 0.7883
 image:
   url: /articles/2026-12-02-cwiertny-calls-iowa-blast-findings-good-news-and-rollout-far-from-perfect.png
-  alt: "Illustration accompanying article: Cwiertny calls Iowa blast findings 'good news' and rollout far from perfect"
+  alt: 'Illustration accompanying article: Cwiertny calls Iowa blast findings ''good
+    news'' and rollout far from perfect'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Cwiertny calls Iowa blast findings 'good news' and rollout far from perfect
 
 **Subtype:** fact
@@ -310,3 +269,10 @@ MSI previously reported that the [EPA found no lead in 38 Iowa public-water samp
 **Publication date:** 2026-12-02
 **Title:** Lead azide detonation in Iowa shows no toxic plume, says academic researchers
 **URL:** https://apnews.com/article/lead-iowa-epa-sampling-detonation-10f60856d088752c76ac4f83eae292c3
+
+### src_late_c93bfaf3816f71f7 — Associated Press, wire, Tier 1, originating
+**Author:** Michael Phillis, Associated Press, Scott McFetridge, Associated Press
+**Publication date:** 2026-12-02
+**Title:** Lead azide detonation in Iowa shows no toxic plume, says independent research team
+**URL:** https://www.pbs.org/newshour/nation/lead-azide-detonation-in-iowa-shows-no-toxic-plume-says-independent-research-team
+**Added after publication:** true
