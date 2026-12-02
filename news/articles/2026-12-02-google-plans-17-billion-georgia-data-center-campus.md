@@ -2,8 +2,14 @@
 headline: Google plans $17 billion Georgia data-center campus
 secondary_headline: Georgia governor-elect proposes a data-center construction moratorium
 publish_date: '2026-12-02'
-lede: Google will invest $17 billion to develop a new data-center campus in Columbia County, Georgia, the company said Wednesday. Google said the project is expected to create 450 long-term operation jobs and thousands of construction jobs. The Wall Street Journal reported that Democratic Georgia governor-elect Keisha Lance Bottoms has proposed a moratorium on data-center construction in the state.
-nut_graf: The announcement arrives in a Georgia policy environment that includes a proposed moratorium, a month after widespread Democratic victories sparked market concerns that regulations would slow data-center development in the U.S.
+lede: Google will invest $17 billion to develop a new data-center campus in Columbia
+  County, Georgia, the company said Wednesday. Google said the project is expected
+  to create 450 long-term operation jobs and thousands of construction jobs. The Wall
+  Street Journal reported that Democratic Georgia governor-elect Keisha Lance Bottoms
+  has proposed a moratorium on data-center construction in the state.
+nut_graf: The announcement arrives in a Georgia policy environment that includes a
+  proposed moratorium, a month after widespread Democratic victories sparked market
+  concerns that regulations would slow data-center development in the U.S.
 primary_entities:
 - Google
 - Columbia County
@@ -37,7 +43,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -175,68 +182,7 @@ related_stories:
   publish_date: '2026-11-04'
   relation: related
   strength: 0.696
-- slug: 2026-11-06-sanders-and-newly-elected-democrats-call-for-data-center-moratoriums
-  headline: Sanders and newly elected Democrats call for data center moratoriums
-  publish_date: '2026-11-06'
-  relation: related
-  strength: 0.6756
-- slug: 2026-11-06-ai-companies-reassess-data-center-plans-after-midterm-wins-for-freeze-candidates
-  headline: AI companies reassess data-center plans after midterm wins for freeze candidates
-  publish_date: '2026-11-06'
-  relation: related
-  strength: 0.6549
-- slug: 2026-10-26-candidates-in-four-states-seek-tighter-data-center-approval-rules
-  headline: Candidates in four states seek tighter data-center approval rules
-  publish_date: '2026-10-26'
-  relation: related
-  strength: 0.6692
-- slug: 2026-10-26-connecticut-towns-adopt-data-center-limits-before-most-project-applications
-  headline: Connecticut towns adopt data center limits before most project applications
-  publish_date: '2026-10-26'
-  relation: related
-  strength: 0.6511
-- slug: 2026-10-22-local-resistance-pressures-tech-giants-ahead-of-the-u-s-midterms
-  headline: Local resistance pressures tech giants ahead of the U.S. midterms
-  publish_date: '2026-10-22'
-  relation: related
-  strength: 0.654
-- slug: 2026-10-06-google-constellation-agree-to-20-year-nuclear-power-deal
-  headline: Google, Constellation agree to 20-year nuclear power deal
-  publish_date: '2026-10-06'
-  relation: related
-  strength: 0.6558
-- slug: 2026-09-09-google-announces-15-1-billion-ai-infrastructure-investment-in-finland
-  headline: Google announces $15.1 billion AI infrastructure investment in Finland
-  publish_date: '2026-09-09'
-  relation: related
-  strength: 0.6661
-- slug: 2026-09-04-data-center-operators-redesign-sites-as-15-states-weigh-moratoriums
-  headline: Data center operators redesign sites as 15 states weigh moratoriums
-  publish_date: '2026-09-04'
-  relation: related
-  strength: 0.6736
-- slug: 2026-04-04-outrage-over-ai-data-centers-could-aid-georgia-democrats-in-2026
-  headline: Outrage over AI data centers could aid Georgia Democrats in 2026
-  publish_date: '2026-04-04'
-  relation: related
-  strength: 0.7219
-- slug: 2026-07-30-google-guarantees-15-billion-loan-for-anthropic-s-texas-data-center
-  headline: Google guarantees $15 billion loan for Anthropic's Texas data center
-  publish_date: '2026-07-30'
-  relation: related
-  strength: 0.6718
-- slug: 2026-07-14-new-york-governor-signs-one-year-halt-on-large-data-centers
-  headline: New York governor signs one-year halt on large data centers
-  publish_date: '2026-07-14'
-  relation: related
-  strength: 0.672
-- slug: 2026-06-04-seattle-council-committees-pass-year-long-moratorium-on-new-data-centers
-  headline: Seattle council committees pass year-long moratorium on new data centers
-  publish_date: '2026-06-04'
-  relation: related
-  strength: 0.6884
 ---
-
 ## Google plans $17 billion Georgia data-center campus
 
 **Subtype:** fact
