@@ -1,9 +1,20 @@
 ---
 headline: Warren Buffett directs his remaining fortune to his children's philanthropy
-secondary_headline: Buffett gave the Gates Foundation nearly $50 billion over two decades
+secondary_headline: Buffett gave the Gates Foundation nearly $50 billion over two
+  decades
 publish_date: '2026-12-02'
-lede: Warren Buffett redirected his remaining wealth in 2026, directing it to charitable foundations managed by his three adult children after nearly $50 billion in gifts to the Bill and Melinda Gates Foundation over two decades. The Associated Press reported that the shift followed his June 2006 pledge to give away more than 99% of his fortune, then valued at $44 billion, without asking to attach his name to the gifts. The children must approve donations from the remaining wealth and have until the end of 2034 to give it away.
-nut_graf: Buffett's approach combined a pledge of nearly his entire fortune with delegation of the decisions that followed. His children now hold that responsibility through a trust requiring unanimous approval, while their established foundations had already given away at least $15 billion and operated across education, reproductive healthcare, agriculture, humanitarian relief and Native American causes.
+lede: Warren Buffett redirected his remaining wealth in 2026, directing it to charitable
+  foundations managed by his three adult children after nearly $50 billion in gifts
+  to the Bill and Melinda Gates Foundation over two decades. The Associated Press
+  reported that the shift followed his June 2006 pledge to give away more than 99%
+  of his fortune, then valued at $44 billion, without asking to attach his name to
+  the gifts. The children must approve donations from the remaining wealth and have
+  until the end of 2034 to give it away.
+nut_graf: Buffett's approach combined a pledge of nearly his entire fortune with delegation
+  of the decisions that followed. His children now hold that responsibility through
+  a trust requiring unanimous approval, while their established foundations had already
+  given away at least $15 billion and operated across education, reproductive healthcare,
+  agriculture, humanitarian relief and Native American causes.
 primary_entities:
 - Warren Buffett
 - Bill Gates
@@ -56,7 +67,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -158,104 +170,43 @@ related_stories:
   headline: Warren Buffett's legacy rests on patience and a pledge to give away wealth
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8203
+  strength: 0.8204
 - slug: 2026-12-01-warren-buffett-and-bill-gates-launched-the-giving-pledge-in-2010
   headline: Warren Buffett and Bill Gates launched the Giving Pledge in 2010
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7975
+  strength: 0.7985
 - slug: 2026-12-01-warren-buffett-berkshire-hathaway-s-longtime-leader-dies-at-96
   headline: Warren Buffett, Berkshire Hathaway's longtime leader, dies at 96
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7924
+  strength: 0.7918
 - slug: 2026-12-01-warren-buffett-s-children-have-eight-years-to-distribute-his-fortune
   headline: Warren Buffett's children have eight years to distribute his fortune
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7768
+  strength: 0.7764
 - slug: 2026-12-01-warren-buffett-dies-at-96-after-more-than-50-years-leading-berkshire-hathaway
   headline: Warren Buffett dies at 96 after more than 50 years leading Berkshire Hathaway
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.742
-- slug: 2026-11-18-french-gates-global-leaders-recipients-donate-nearly-all-of-the-240-million
-  headline: French Gates' Global Leaders recipients donate nearly all of the $240 million
-  publish_date: '2026-11-18'
+  strength: 0.7418
+- slug: 2026-12-02-warren-buffett-draws-tributes-from-family-business-leaders-and-friends
+  headline: Warren Buffett draws tributes from family, business leaders and friends
+  publish_date: '2026-12-02'
   relation: related
-  strength: 0.6197
+  strength: 0.7053
 - slug: 2026-09-18-warren-buffett-steps-down-as-berkshire-hathaway-chair
   headline: Warren Buffett steps down as Berkshire Hathaway chair
   publish_date: '2026-09-18'
   relation: related
-  strength: 0.7198
+  strength: 0.7193
 - slug: 2026-07-14-warren-buffett-ends-gates-foundation-donations-after-epstein-ties
   headline: Warren Buffett ends Gates Foundation donations after Epstein ties
   publish_date: '2026-07-14'
   relation: related
-  strength: 0.7894
-- slug: 2026-09-18-howard-buffett-named-berkshire-hathaway-chairman-as-warren-steps-down
-  headline: Howard Buffett named Berkshire Hathaway chairman as Warren steps down
-  publish_date: '2026-09-18'
-  relation: related
-  strength: 0.6893
-- slug: 2026-09-19-wsj-10-point-extraordinary-era-closes-as-howie-buffett-takes-berkshire-chair
-  headline: 'WSJ 10-Point: ''Extraordinary era'' closes as Howie Buffett takes Berkshire chair'
-  publish_date: '2026-09-19'
-  relation: related
-  strength: 0.6472
-- slug: 2026-08-08-greg-abel-directs-berkshire-hathaway-cash-into-google-and-buybacks
-  headline: Greg Abel directs Berkshire Hathaway cash into Google and buybacks
-  publish_date: '2026-08-08'
-  relation: related
-  strength: 0.6311
-- slug: 2026-01-03-warren-buffett-s-last-day-at-berkshire-brings-a-decade-spanning-set-of-quotes
-  headline: Warren Buffett’s last day at Berkshire brings a decade-spanning set of quotes
-  publish_date: '2026-01-03'
-  relation: related
-  strength: 0.6722
-- slug: 2026-04-22-gates-foundation-to-review-epstein-ties-as-bill-gates-faces-scrutiny
-  headline: Gates Foundation to review Epstein ties as Bill Gates faces scrutiny
-  publish_date: '2026-04-22'
-  relation: related
-  strength: 0.6534
-- slug: 2026-01-01-warren-buffett-s-last-day-at-berkshire-is-marked-by-quotable-investing-lessons
-  headline: Warren Buffett’s last day at Berkshire is marked by quotable investing lessons
-  publish_date: '2026-01-01'
-  relation: related
-  strength: 0.6486
-- slug: 2026-05-16-berkshire-hathaway-triples-alphabet-stake-buys-delta-and-starts-macy-s
-  headline: Berkshire Hathaway triples Alphabet stake, buys Delta and starts Macy’s
-  publish_date: '2026-05-16'
-  relation: related
-  strength: 0.6327
-- slug: 2026-03-11-michael-bloomberg-tops-2025-philanthropy-50-list-for-third-straight-year
-  headline: Michael Bloomberg tops 2025 Philanthropy 50 list for third straight year
-  publish_date: '2026-03-11'
-  relation: related
-  strength: 0.642
-- slug: 2026-05-16-berkshire-hathaway-triples-alphabet-stake-in-first-portfolio-moves-under-ceo-gre
-  headline: Berkshire Hathaway triples Alphabet stake in first portfolio moves under CEO Greg Abel
-  publish_date: '2026-05-16'
-  relation: related
-  strength: 0.6306
-- slug: 2026-02-02-gates-foundation-stays-course-on-global-health-despite-foreign-aid-cuts
-  headline: Gates Foundation stays course on global health despite foreign aid cuts
-  publish_date: '2026-02-02'
-  relation: related
-  strength: 0.6429
-- slug: 2026-04-23-gates-foundation-reviewing-epstein-ties-after-emails-raise-questions
-  headline: Gates Foundation reviewing Epstein ties after emails raise questions
-  publish_date: '2026-04-23'
-  relation: related
-  strength: 0.6339
-- slug: 2025-12-30-berkshire-hathaway-enters-new-era-as-greg-abel-takes-over-from-warren-buffett
-  headline: Berkshire Hathaway enters new era as Greg Abel takes over from Warren Buffett
-  publish_date: '2025-12-30'
-  relation: related
-  strength: 0.6375
+  strength: 0.7892
 ---
-
 ## Warren Buffett directs his remaining fortune to his children's philanthropy
 
 **Subtype:** fact

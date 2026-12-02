@@ -1,9 +1,19 @@
 ---
-headline: Immigration judge sues federal government after courtroom photo with Joan Baez
-secondary_headline: Levin cites Senate disclosures on administration and judicial independence
+headline: Immigration judge sues federal government after courtroom photo with Joan
+  Baez
+secondary_headline: Levin cites Senate disclosures on administration and judicial
+  independence
 publish_date: '2026-12-02'
-lede: A fired immigration judge filed a lawsuit against the federal government on Tuesday, alleging that she was terminated after posing for a courtroom photograph with folk singer Joan Baez. Victoria Levin, who presided over an Oct. 28 bond hearing in Florence, Arizona, said she learned of the singer's presence only after the hearing had ended.
-nut_graf: The lawsuit sets out Levin's account of the steps that preceded her termination, from an inquiry about courtroom guests to paid leave and a termination email. It also raises her claim that she should be legally protected as a whistleblower, which she grounds in recent disclosures to the U.S. Senate about administration activities and judicial independence.
+lede: A fired immigration judge filed a lawsuit against the federal government on
+  Tuesday, alleging that she was terminated after posing for a courtroom photograph
+  with folk singer Joan Baez. Victoria Levin, who presided over an Oct. 28 bond hearing
+  in Florence, Arizona, said she learned of the singer's presence only after the hearing
+  had ended.
+nut_graf: The lawsuit sets out Levin's account of the steps that preceded her termination,
+  from an inquiry about courtroom guests to paid leave and a termination email. It
+  also raises her claim that she should be legally protected as a whistleblower, which
+  she grounds in recent disclosures to the U.S. Senate about administration activities
+  and judicial independence.
 primary_entities:
 - Victoria Levin
 - Joan Baez
@@ -42,7 +52,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -139,109 +150,8 @@ cross_article_links:
   strength: 0.6021
   confidence: medium
 draft: false
-related_stories:
-- slug: 2026-11-10-federal-judge-rules-detained-uc-berkeley-student-must-be-released
-  headline: Federal judge rules detained UC Berkeley student must be released
-  publish_date: '2026-11-10'
-  relation: related
-  strength: 0.624
-- slug: 2026-11-12-more-than-500-u-s-citizens-detained-by-immigration-agents-despite-dhs-denials
-  headline: More than 500 U.S. citizens detained by immigration agents despite DHS denials
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.6028
-- slug: 2026-11-02-habeas-releases-do-not-prevent-renewed-ice-detention-for-some-immigrants
-  headline: Habeas releases do not prevent renewed ICE detention for some immigrants
-  publish_date: '2026-11-02'
-  relation: related
-  strength: 0.6061
-- slug: 2026-09-30-senator-jim-justice-urges-trump-to-step-back-from-immigration-enforcement
-  headline: Senator Jim Justice urges Trump to step back from immigration enforcement
-  publish_date: '2026-09-30'
-  relation: related
-  strength: 0.614
-- slug: 2026-09-30-doj-files-misconduct-complaint-against-minnesota-federal-judges
-  headline: DOJ files misconduct complaint against Minnesota federal judges
-  publish_date: '2026-09-30'
-  relation: related
-  strength: 0.6037
-- slug: 2026-09-21-doj-brings-rare-charge-against-ice-agent-for-lying-about-minnesota-shooting
-  headline: DOJ brings rare charge against ICE agent for lying about Minnesota shooting
-  publish_date: '2026-09-21'
-  relation: related
-  strength: 0.5969
-- slug: 2026-02-05-dhs-lawyer-removed-after-telling-judge-this-job-sucks-in-minnesota
-  headline: DHS lawyer removed after telling judge 'this job sucks' in Minnesota
-  publish_date: '2026-02-05'
-  relation: related
-  strength: 0.6236
-- slug: 2026-01-04-wisconsin-judge-hannah-dugan-resigns-after-conviction-in-immigration-obstruction
-  headline: Wisconsin judge Hannah Dugan resigns after conviction in immigration obstruction
-  publish_date: '2026-01-04'
-  relation: related
-  strength: 0.6226
-- slug: 2026-03-04-judge-and-minnesota-prosecutor-clash-during-contempt-hearing-over-immigrant-prop
-  headline: Judge and Minnesota prosecutor clash during contempt hearing over immigrant property
-  publish_date: '2026-03-04'
-  relation: related
-  strength: 0.6192
-- slug: 2026-04-02-california-daca-mother-reunites-with-daughter-after-judge-orders-return
-  headline: California DACA mother reunites with daughter after judge orders return
-  publish_date: '2026-04-02'
-  relation: related
-  strength: 0.6142
-- slug: 2026-01-16-doj-investigates-walz-and-frey-over-statements-on-minnesota-immigration-enforcem
-  headline: DOJ investigates Walz and Frey over statements on Minnesota immigration enforcement
-  publish_date: '2026-01-16'
-  relation: related
-  strength: 0.6127
-- slug: 2026-01-22-vance-blames-local-officials-for-minneapolis-immigration-unrest
-  headline: Vance blames local officials for Minneapolis immigration unrest
-  publish_date: '2026-01-22'
-  relation: related
-  strength: 0.6098
-- slug: 2026-05-23-ex-judges-warn-feds-are-micromanaging-massachusetts-immigration-courts
-  headline: Ex-judges warn feds are micromanaging Massachusetts immigration courts
-  publish_date: '2026-05-23'
-  relation: related
-  strength: 0.5945
-- slug: 2026-02-28-deadline-looms-for-babson-student-deported-to-honduras-as-court-order-nears
-  headline: Deadline looms for Babson student deported to Honduras as court order nears
-  publish_date: '2026-02-28'
-  relation: related
-  strength: 0.6073
-- slug: 2026-01-16-babson-college-freshman-awaits-return-after-mistaken-ice-deportation-to-honduras
-  headline: Babson College freshman awaits return after mistaken ICE deportation to Honduras
-  publish_date: '2026-01-16'
-  relation: related
-  strength: 0.6073
-- slug: 2026-03-24-video-of-ice-arrest-at-san-francisco-airport-draws-democrats-anger
-  headline: Video of ICE arrest at San Francisco airport draws Democrats' anger
-  publish_date: '2026-03-24'
-  relation: related
-  strength: 0.602
-- slug: 2026-04-16-venezuelan-doctor-detained-at-texas-airport-before-asylum-interview
-  headline: Venezuelan doctor detained at Texas airport before asylum interview
-  publish_date: '2026-04-16'
-  relation: related
-  strength: 0.5968
-- slug: 2026-01-31-journalist-don-lemon-charged-for-covering-protest-at-minnesota-church
-  headline: Journalist Don Lemon charged for covering protest at Minnesota church
-  publish_date: '2026-01-31'
-  relation: related
-  strength: 0.6017
-- slug: 2026-01-05-embattled-wisconsin-judge-hannah-dugan-resigns-after-obstruction-conviction
-  headline: Embattled Wisconsin judge Hannah Dugan resigns after obstruction conviction
-  publish_date: '2026-01-05'
-  relation: related
-  strength: 0.6021
-- slug: 2026-03-25-minnesota-officials-sue-trump-administration-over-federal-shooting-deaths
-  headline: Minnesota officials sue Trump administration over federal shooting deaths
-  publish_date: '2026-03-25'
-  relation: related
-  strength: 0.5945
+related_stories: []
 ---
-
 ## Immigration judge sues federal government after courtroom photo with Joan Baez
 
 **Subtype:** fact

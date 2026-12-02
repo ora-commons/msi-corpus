@@ -2,8 +2,14 @@
 headline: Senate confirms Kyle Reardon for Alaska's third federal judgeship
 secondary_headline: One of the nation's longest judicial vacancies comes to an end
 publish_date: '2026-12-01'
-lede: The U.S. Senate voted 59-36 on Monday to confirm Kyle Reardon to the third seat on Alaska's three-seat federal bench, ending a vacancy that had lasted since July 2024. Reardon, a federal magistrate judge nominated by President Donald Trump in August, is expected to be sworn in over the coming weeks.
-nut_graf: The confirmation fills the last open seat on Alaska's three-seat federal bench after a stretch in which the court relied on judges from other states and semi-retired judges on senior status. It also concludes one of the longest judicial vacancies in the nation.
+lede: The U.S. Senate voted 59-36 on Monday to confirm Kyle Reardon to the third seat
+  on Alaska's three-seat federal bench, ending a vacancy that had lasted since July
+  2024. Reardon, a federal magistrate judge nominated by President Donald Trump in
+  August, is expected to be sworn in over the coming weeks.
+nut_graf: The confirmation fills the last open seat on Alaska's three-seat federal
+  bench after a stretch in which the court relied on judges from other states and
+  semi-retired judges on senior status. It also concludes one of the longest judicial
+  vacancies in the nation.
 primary_entities:
 - Kyle Reardon
 - U.S. Senate
@@ -46,7 +52,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -144,117 +151,25 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories:
-- slug: 2026-11-24-alaska-certifies-peltola-s-senate-victory-as-house-recount-remains-pending
-  headline: Alaska certifies Peltola’s Senate victory as House recount remains pending
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.6155
-- slug: 2026-11-20-justice-department-asks-9th-circuit-to-declare-alaska-senate-case-moot
-  headline: Justice Department asks 9th Circuit to declare Alaska Senate case moot
-  publish_date: '2026-11-20'
-  relation: related
-  strength: 0.632
-- slug: 2026-11-20-senate-committee-hears-lambert-nomination-for-south-carolina-federal-judgeship
-  headline: Senate committee hears Lambert nomination for South Carolina federal judgeship
-  publish_date: '2026-11-20'
-  relation: related
-  strength: 0.6264
-- slug: 2026-11-18-alaska-elects-kreiss-tomkins-governor-democrats-flip-nine-senate-seats
-  headline: Alaska elects Kreiss-Tomkins governor; Democrats flip nine Senate seats
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.6345
-- slug: 2026-11-18-cornyn-blocks-justice-department-nominee-for-texas-federal-judgeship
-  headline: Cornyn blocks Justice Department nominee for Texas federal judgeship
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.6306
-- slug: 2026-11-18-republican-nick-begich-wins-alaska-s-u-s-house-seat
-  headline: Republican Nick Begich wins Alaska’s U.S. House seat
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.6263
-- slug: 2026-11-17-mary-peltola-wins-alaska-senate-race-against-republican-dan-sullivan
-  headline: Mary Peltola wins Alaska Senate race against Republican Dan Sullivan
-  publish_date: '2026-11-17'
-  relation: related
-  strength: 0.6314
-- slug: 2026-11-18-cody-hiland-declines-popular-vote-answer-at-senate-hearing
-  headline: Cody Hiland declines popular-vote answer at Senate hearing
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.623
-- slug: 2026-11-17-mary-peltola-wins-alaska-s-u-s-senate-race-on-first-choice-majority
-  headline: Mary Peltola wins Alaska's U.S. Senate race on first-choice majority
-  publish_date: '2026-11-17'
-  relation: related
-  strength: 0.619
-- slug: 2026-11-11-republican-senators-stall-trump-judicial-nominees-in-the-majority-s-final-weeks
-  headline: Republican senators stall Trump judicial nominees in the majority's final weeks
-  publish_date: '2026-11-11'
-  relation: related
-  strength: 0.636
-- slug: 2026-11-14-alaska-senate-race-with-two-dan-sullivans-likely-moves-to-ranked-choice
-  headline: Alaska Senate race with two Dan Sullivans likely moves to ranked choice
-  publish_date: '2026-11-14'
-  relation: related
-  strength: 0.617
-- slug: 2026-11-12-senate-confirms-greg-cook-to-federal-judgeship-in-northern-alabama
-  headline: Senate confirms Greg Cook to federal judgeship in northern Alabama
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.6197
-- slug: 2026-11-05-alaska-s-ballot-count-continues-with-senate-governor-races-too-early-to-call
-  headline: Alaska's ballot count continues with Senate, governor races too early to call
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.6351
 - slug: 2026-11-01-judge-sharon-gleason-dismisses-suit-over-alaska-senate-certification
   headline: Judge Sharon Gleason dismisses suit over Alaska Senate certification
   publish_date: '2026-11-01'
   relation: related
-  strength: 0.6511
-- slug: 2026-11-01-gleason-dismisses-justice-department-bid-to-delay-alaska-senate-certification
-  headline: Gleason dismisses Justice Department bid to delay Alaska Senate certification
-  publish_date: '2026-11-01'
-  relation: related
-  strength: 0.6419
-- slug: 2026-11-06-white-house-says-trump-will-never-let-democrats-pack-the-supreme-court
-  headline: White House says Trump will never let Democrats pack the Supreme Court
-  publish_date: '2026-11-06'
-  relation: related
-  strength: 0.6142
-- slug: 2026-11-04-scott-colom-leads-tight-mississippi-senate-race-alaska-uncalled
-  headline: Scott Colom leads tight Mississippi Senate race; Alaska uncalled
-  publish_date: '2026-11-04'
-  relation: related
-  strength: 0.6212
-- slug: 2026-10-30-alaska-voters-decide-senate-race-shadowed-by-doj-probe
-  headline: Alaska voters decide Senate race shadowed by DOJ probe
-  publish_date: '2026-10-30'
-  relation: related
-  strength: 0.6424
-- slug: 2026-10-31-alaska-urges-federal-judge-to-dismiss-suit-to-halt-senate-certification
-  headline: Alaska urges federal judge to dismiss suit to halt Senate certification
-  publish_date: '2026-10-31'
-  relation: related
-  strength: 0.631
-- slug: 2026-10-29-trump-directs-justice-department-to-challenge-possible-alaska-senate-result
-  headline: Trump directs Justice Department to challenge possible Alaska Senate result
-  publish_date: '2026-10-29'
-  relation: related
-  strength: 0.6308
+  strength: 0.651
 image:
   url: /articles/2026-12-01-senate-confirms-kyle-reardon-for-alaska-s-third-federal-judgeship.png
-  alt: "Illustration accompanying article: Senate confirms Kyle Reardon for Alaska's third federal judgeship"
+  alt: 'Illustration accompanying article: Senate confirms Kyle Reardon for Alaska''s
+    third federal judgeship'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:google/gemini-3.1-flash-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:google/gemini-3.1-flash-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Senate confirms Kyle Reardon for Alaska's third federal judgeship
 
 **Subtype:** fact

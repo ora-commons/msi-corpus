@@ -2,8 +2,17 @@
 headline: Kushner says Russia wants a permanent peace in Ukraine
 secondary_headline: Coons says private briefing did not clarify what is on the table
 publish_date: '2026-12-02'
-lede: Jared Kushner told reporters on Capitol Hill on Tuesday that Russia has expressed a desire to end the war in Ukraine in a way leading to permanent peace. Donald Trump's son-in-law made the comments after briefing senators privately with fellow envoy Steve Witkoff about negotiations that have made little progress in stopping the fighting. Secretary of State Marco Rubio had said earlier that the talks had not been easy and had not been fruitful.
-nut_graf: The differing assessments leave the immediate path to a ceasefire and a postwar security architecture unresolved. Kushner cited detailed private talks and progress on the architecture, while Rubio described limited results and Sen. Chris Coons said he was leaving without a more detailed grasp of exactly what is on the table.
+lede: Jared Kushner told reporters on Capitol Hill on Tuesday that Russia has expressed
+  a desire to end the war in Ukraine in a way leading to permanent peace. Donald Trump's
+  son-in-law made the comments after briefing senators privately with fellow envoy
+  Steve Witkoff about negotiations that have made little progress in stopping the
+  fighting. Secretary of State Marco Rubio had said earlier that the talks had not
+  been easy and had not been fruitful.
+nut_graf: The differing assessments leave the immediate path to a ceasefire and a
+  postwar security architecture unresolved. Kushner cited detailed private talks and
+  progress on the architecture, while Rubio described limited results and Sen. Chris
+  Coons said he was leaving without a more detailed grasp of exactly what is on the
+  table.
 primary_entities:
 - Jared Kushner
 - Steve Witkoff
@@ -51,7 +60,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -153,113 +163,60 @@ related_stories:
   headline: Kushner says ending Ukraine war requires concessions, not moral judgments
   publish_date: '2026-11-27'
   relation: related
-  strength: 0.8008
+  strength: 0.8003
 - slug: 2026-11-19-u-s-envoys-and-zelenskyy-open-berlin-talks-on-ukraine-security
   headline: U.S. envoys and Zelenskyy open Berlin talks on Ukraine security
   publish_date: '2026-11-19'
   relation: related
-  strength: 0.7612
+  strength: 0.7618
 - slug: 2026-11-20-u-s-envoys-discuss-nato-membership-tied-to-ukraine-ceding-land
   headline: U.S. envoys discuss NATO membership tied to Ukraine ceding land
   publish_date: '2026-11-20'
   relation: related
-  strength: 0.7511
+  strength: 0.7503
 - slug: 2026-11-20-trump-suggests-putin-and-zelenskyy-share-equal-responsibility-for-ukraine-war
-  headline: Trump suggests Putin and Zelenskyy share equal responsibility for Ukraine war
+  headline: Trump suggests Putin and Zelenskyy share equal responsibility for Ukraine
+    war
   publish_date: '2026-11-20'
   relation: related
-  strength: 0.7248
+  strength: 0.7233
 - slug: 2026-11-12-two-hour-kremlin-meeting-precedes-us-envoys-dublin-session-with-zelenskyy
   headline: Two-hour Kremlin meeting precedes US envoys' Dublin session with Zelenskyy
   publish_date: '2026-11-12'
   relation: related
-  strength: 0.7414
+  strength: 0.7428
 - slug: 2026-11-11-russia-and-ukraine-agree-to-large-prisoner-exchange-after-u-s--mediated-talks
-  headline: Russia and Ukraine agree to large prisoner exchange after U.S.-mediated talks
+  headline: Russia and Ukraine agree to large prisoner exchange after U.S.-mediated
+    talks
   publish_date: '2026-11-11'
   relation: related
-  strength: 0.7421
+  strength: 0.7424
 - slug: 2026-11-12-us-envoys-meet-putin-in-kremlin-after-abu-dhabi-talks-yield-prisoner-swap-deal
-  headline: US envoys meet Putin in Kremlin after Abu Dhabi talks yield prisoner swap deal
+  headline: US envoys meet Putin in Kremlin after Abu Dhabi talks yield prisoner swap
+    deal
   publish_date: '2026-11-12'
   relation: related
-  strength: 0.7286
+  strength: 0.7293
 - slug: 2026-11-13-kushner-says-russia-agrees-to-include-europe-in-talks-as-ukraine-fires-almost-1-
-  headline: Kushner says Russia agrees to include Europe in talks as Ukraine fires almost 1,200 drones
+  headline: Kushner says Russia agrees to include Europe in talks as Ukraine fires
+    almost 1,200 drones
   publish_date: '2026-11-13'
   relation: related
-  strength: 0.7223
-- slug: 2026-11-11-russia-and-ukraine-agree-to-largest-prisoner-exchange-of-war-at-abu-dhabi-talks
-  headline: Russia and Ukraine agree to largest prisoner exchange of war at Abu Dhabi talks
-  publish_date: '2026-11-11'
-  relation: related
-  strength: 0.7143
-- slug: 2026-11-10-u-s-links-european-security-overhaul-to-ukraine-ceasefire-talks
-  headline: U.S. links European security overhaul to Ukraine ceasefire talks
-  publish_date: '2026-11-10'
-  relation: related
-  strength: 0.7094
-- slug: 2026-11-10-us-opens-abu-dhabi-talks-on-ending-the-russia-ukraine-war
-  headline: US opens Abu Dhabi talks on ending the Russia-Ukraine war
-  publish_date: '2026-11-10'
-  relation: related
-  strength: 0.7024
-- slug: 2026-11-10-russia-and-ukraine-trade-overnight-drone-strikes-as-abu-dhabi-talks-open
-  headline: Russia and Ukraine trade overnight drone strikes as Abu Dhabi talks open
-  publish_date: '2026-11-10'
-  relation: related
-  strength: 0.7007
-- slug: 2026-10-29-ukraine-pauses-strikes-on-russian-refineries-amid-u-s-pressure
-  headline: Ukraine pauses strikes on Russian refineries amid U.S. pressure
-  publish_date: '2026-10-29'
-  relation: related
-  strength: 0.717
-- slug: 2026-10-21-russia-says-trilateral-ukraine-peace-talks-could-resume-after-nov-10
-  headline: Russia says trilateral Ukraine peace talks could resume after Nov. 10
-  publish_date: '2026-10-21'
-  relation: related
-  strength: 0.7138
-- slug: 2026-10-10-trump-calls-on-ukraine-to-replace-zelensky-halt-refinery-strikes
-  headline: Trump calls on Ukraine to replace Zelensky, halt refinery strikes
-  publish_date: '2026-10-10'
-  relation: related
-  strength: 0.7164
-- slug: 2026-10-11-trump-claims-russia-ukraine-energy-ceasefire-as-kyiv-awaits-details
-  headline: Trump claims Russia-Ukraine 'energy ceasefire' as Kyiv awaits details
-  publish_date: '2026-10-11'
-  relation: related
-  strength: 0.6989
-- slug: 2026-09-04-witkoff-and-kushner-to-visit-moscow-and-kyiv-for-peace-talks
-  headline: Witkoff and Kushner to visit Moscow and Kyiv for peace talks
-  publish_date: '2026-09-04'
-  relation: related
-  strength: 0.7373
-- slug: 2026-09-15-russia-and-ukraine-exchange-strikes-hours-after-trump-claims-energy-truce
-  headline: Russia and Ukraine exchange strikes hours after Trump claims energy truce
-  publish_date: '2026-09-15'
-  relation: related
-  strength: 0.7041
-- slug: 2026-07-24-rubio-says-no-quick-path-to-ukraine-deal-in-new-bid-to-restart-talks
-  headline: Rubio says no quick path to Ukraine deal in new bid to restart talks
-  publish_date: '2026-07-24'
-  relation: related
-  strength: 0.7516
-- slug: 2026-06-14-trump-tells-putin-he-is-prepared-to-help-end-ukraine-war-adviser-says
-  headline: Trump tells Putin he is prepared to help end Ukraine war, adviser says
-  publish_date: '2026-06-14'
-  relation: related
-  strength: 0.7235
+  strength: 0.7224
 image:
   url: /articles/2026-12-02-kushner-says-russia-wants-a-permanent-peace-in-ukraine.png
-  alt: "Illustration accompanying article: Kushner says Russia wants a permanent peace in Ukraine"
+  alt: 'Illustration accompanying article: Kushner says Russia wants a permanent peace
+    in Ukraine'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:google/gemini-3.1-flash-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:google/gemini-3.1-flash-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Kushner says Russia wants a permanent peace in Ukraine
 
 **Subtype:** fact
