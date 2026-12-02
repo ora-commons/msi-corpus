@@ -1,9 +1,19 @@
 ---
-headline: Israeli military officials say Netanyahu pushed to restart the war with Iran
+headline: Israeli military officials say Netanyahu pushed to restart the war with
+  Iran
 secondary_headline: Senior U.S. official says Netanyahu sought support to strike Iran
 publish_date: '2026-12-01'
-lede: Israeli military officials said Benjamin Netanyahu had been pushing to restart the war with Iran, with or without the United States, even as senior military officials resisted doing so during government coalition negotiations. A senior U.S. official separately told PBS News that Netanyahu had been pushing "a lot" for U.S. support to strike Iran. President Trump had declined U.S. support Israel would need against an Iranian counterstrike, according to the December 1 report.
-nut_graf: The military briefing came as Gadi Eisenkot's opposition bloc remained short of a Knesset majority and negotiated for Arab or Ultraorthodox support. Netanyahu's supporters rallied against Eisenkot's Arab outreach on December 1, while the same report said Israeli settlers in the West Bank had firebombed multiple churches in widely condemned attacks.
+lede: Israeli military officials said Benjamin Netanyahu had been pushing to restart
+  the war with Iran, with or without the United States, even as senior military officials
+  resisted doing so during government coalition negotiations. A senior U.S. official
+  separately told PBS News that Netanyahu had been pushing "a lot" for U.S. support
+  to strike Iran. President Trump had declined U.S. support Israel would need against
+  an Iranian counterstrike, according to the December 1 report.
+nut_graf: The military briefing came as Gadi Eisenkot's opposition bloc remained short
+  of a Knesset majority and negotiated for Arab or Ultraorthodox support. Netanyahu's
+  supporters rallied against Eisenkot's Arab outreach on December 1, while the same
+  report said Israeli settlers in the West Bank had firebombed multiple churches in
+  widely condemned attacks.
 primary_entities:
 - Benjamin Netanyahu
 - Gadi Eisenkot
@@ -48,7 +58,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -150,7 +161,7 @@ related_stories:
   headline: Trump administration reportedly discouraged an Israeli strike on Iran
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7995
+  strength: 0.7998
 - slug: 2026-12-01-eisenkot-says-coalition-agreement-brings-israel-closer-to-a-new-government
   headline: Eisenkot says coalition agreement brings Israel closer to a new government
   publish_date: '2026-12-01'
@@ -160,94 +171,34 @@ related_stories:
   headline: Trump says U.S. no longer seeks an Iran agreement
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7507
+  strength: 0.7511
 - slug: 2026-12-01-trump-says-eisenkot-shares-his-opposition-to-an-iranian-nuclear-weapon
   headline: Trump says Eisenkot shares his opposition to an Iranian nuclear weapon
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7435
+  strength: 0.7438
 - slug: 2026-11-19-mossad-chief-urges-renewed-multiday-airstrikes-on-iran-during-washington-visit
-  headline: Mossad chief urges renewed multiday airstrikes on Iran during Washington visit
+  headline: Mossad chief urges renewed multiday airstrikes on Iran during Washington
+    visit
   publish_date: '2026-11-19'
   relation: related
-  strength: 0.7304
+  strength: 0.7313
 - slug: 2026-11-07-israeli-president-herzog-gives-eisenkot-first-chance-to-form-a-coalition
   headline: Israeli president Herzog gives Eisenkot first chance to form a coalition
   publish_date: '2026-11-07'
   relation: related
-  strength: 0.746
+  strength: 0.7453
 - slug: 2026-11-06-midterm-election-results-and-trump-s-aid-cutoff-test-the-u-s--israel-alliance
   headline: Midterm election results and Trump's aid cutoff test the U.S.-Israel alliance
   publish_date: '2026-11-06'
   relation: related
-  strength: 0.7395
+  strength: 0.7396
 - slug: 2026-10-27-exit-polls-show-tight-netanyahu-eisenkot-race-after-israel-s-election
   headline: Exit polls show tight Netanyahu-Eisenkot race after Israel's election
   publish_date: '2026-10-27'
   relation: related
-  strength: 0.7784
-- slug: 2026-10-28-netanyahu-leads-eisenkot-in-partial-israeli-vote-tally
-  headline: Netanyahu leads Eisenkot in partial Israeli vote tally
-  publish_date: '2026-10-28'
-  relation: related
-  strength: 0.7694
-- slug: 2026-10-18-netanyahu-warns-eisenkot-win-would-let-iran-obtain-nuclear-weapons
-  headline: Netanyahu warns Eisenkot win would let Iran obtain nuclear weapons
-  publish_date: '2026-10-18'
-  relation: related
-  strength: 0.7859
-- slug: 2026-10-25-netanyahu-faces-eisenkot-in-israel-s-first-election-since-oct-7
-  headline: Netanyahu faces Eisenkot in Israel's first election since Oct. 7
-  publish_date: '2026-10-25'
-  relation: related
-  strength: 0.7532
-- slug: 2026-10-28-israel-vote-count-leaves-netanyahu-and-eisenkot-short-of-a-knesset-majority
-  headline: Israel vote count leaves Netanyahu and Eisenkot short of a Knesset majority
-  publish_date: '2026-10-28'
-  relation: related
-  strength: 0.7401
-- slug: 2026-10-18-trump-s-disputes-with-netanyahu-span-an-iranian-gas-field-hezbollah-and-gaza
-  headline: Trump's disputes with Netanyahu span an Iranian gas field, Hezbollah and Gaza
-  publish_date: '2026-10-18'
-  relation: related
-  strength: 0.7639
-- slug: 2026-10-28-netanyahu-s-likud-wins-most-seats-as-his-coalition-loses-majority
-  headline: Netanyahu's Likud wins most seats as his coalition loses majority
-  publish_date: '2026-10-28'
-  relation: related
-  strength: 0.7254
-- slug: 2026-10-18-trump-endorses-netanyahu-days-before-israel-s-closely-contested-election
-  headline: Trump endorses Netanyahu days before Israel's closely contested election
-  publish_date: '2026-10-18'
-  relation: related
-  strength: 0.7256
-- slug: 2026-08-17-trump-publicly-tells-israel-to-stop-gaza-strikes-as-kushner-presses-netanyahu
-  headline: Trump publicly tells Israel to stop Gaza strikes as Kushner presses Netanyahu
-  publish_date: '2026-08-17'
-  relation: related
-  strength: 0.7234
-- slug: 2026-08-10-hasan-argues-media-s-embrace-of-eisenkot-ignores-his-record
-  headline: Hasan argues media's embrace of Eisenkot ignores his record
-  publish_date: '2026-08-10'
-  relation: related
-  strength: 0.7276
-- slug: 2026-07-28-netanyahu-trump-hold-first-face-to-face-meeting-since-launching-iran-war
-  headline: Netanyahu, Trump hold first face-to-face meeting since launching Iran war
-  publish_date: '2026-07-28'
-  relation: related
-  strength: 0.7268
-- slug: 2026-08-09-netanyahu-rejects-u-s--backed-15-point-plan-to-disarm-gaza
-  headline: Netanyahu rejects U.S.-backed 15-point plan to disarm Gaza
-  publish_date: '2026-08-09'
-  relation: related
-  strength: 0.7137
-- slug: 2026-07-06-israeli-poll-shows-eisenkot-and-netanyahu-tied-at-23-seats-each
-  headline: Israeli Poll Shows Eisenkot and Netanyahu Tied at 23 Seats Each
-  publish_date: '2026-07-06'
-  relation: related
-  strength: 0.7411
+  strength: 0.7782
 ---
-
 ## Israeli military officials say Netanyahu pushed to restart the war with Iran
 
 **Subtype:** fact
