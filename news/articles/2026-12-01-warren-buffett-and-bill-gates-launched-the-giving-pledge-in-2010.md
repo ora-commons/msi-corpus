@@ -2,8 +2,17 @@
 headline: Warren Buffett and Bill Gates launched the Giving Pledge in 2010
 secondary_headline: Buffett valued business quality, low debt and long-term ownership
 publish_date: '2026-12-01'
-lede: Warren Buffett promised to give away over 99% of his wealth. In 2010, he and his friend Bill Gates launched the Giving Pledge, asking other billionaires to donate at least half of their fortune to charity. PBS NewsHour's Dec. 1, 2026 remembrance, introduced by Amna Nawaz and reported by Paul Solman, placed that philanthropy within an account of Buffett's business judgment, investment approach and attitudes toward spending.
-nut_graf: The PBS NewsHour remembrance placed the Giving Pledge within a broader account of Buffett's business judgment and attitudes toward wealth. His stated approach emphasized buying solid companies at bargain-basement prices, holding them for the long term, examining business quality and indebtedness, and living modestly while promising to give away over 99% of his wealth.
+lede: Warren Buffett promised to give away over 99% of his wealth. In 2010, he and
+  his friend Bill Gates launched the Giving Pledge, asking other billionaires to donate
+  at least half of their fortune to charity. PBS NewsHour's Dec. 1, 2026 remembrance,
+  introduced by Amna Nawaz and reported by Paul Solman, placed that philanthropy within
+  an account of Buffett's business judgment, investment approach and attitudes toward
+  spending.
+nut_graf: The PBS NewsHour remembrance placed the Giving Pledge within a broader account
+  of Buffett's business judgment and attitudes toward wealth. His stated approach
+  emphasized buying solid companies at bargain-basement prices, holding them for the
+  long term, examining business quality and indebtedness, and living modestly while
+  promising to give away over 99% of his wealth.
 primary_entities:
 - Warren Buffett
 - Bill Gates
@@ -46,7 +55,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -148,104 +158,44 @@ related_stories:
   headline: Warren Buffett's legacy rests on patience and a pledge to give away wealth
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8236
+  strength: 0.8253
 - slug: 2026-12-01-warren-buffett-berkshire-hathaway-s-longtime-leader-dies-at-96
   headline: Warren Buffett, Berkshire Hathaway's longtime leader, dies at 96
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7678
+  strength: 0.7693
 - slug: 2026-12-01-warren-buffett-dies-at-96-after-more-than-50-years-leading-berkshire-hathaway
   headline: Warren Buffett dies at 96 after more than 50 years leading Berkshire Hathaway
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7323
+  strength: 0.7334
 - slug: 2026-12-01-warren-buffett-s-children-have-eight-years-to-distribute-his-fortune
   headline: Warren Buffett's children have eight years to distribute his fortune
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7027
+  strength: 0.7026
 - slug: 2026-09-18-warren-buffett-steps-down-as-berkshire-hathaway-chair
   headline: Warren Buffett steps down as Berkshire Hathaway chair
   publish_date: '2026-09-18'
   relation: related
-  strength: 0.6912
+  strength: 0.6921
 - slug: 2026-09-18-howard-buffett-named-berkshire-hathaway-chairman-as-warren-steps-down
   headline: Howard Buffett named Berkshire Hathaway chairman as Warren steps down
   publish_date: '2026-09-18'
   relation: related
-  strength: 0.6738
+  strength: 0.6752
 - slug: 2026-09-19-wsj-10-point-extraordinary-era-closes-as-howie-buffett-takes-berkshire-chair
-  headline: 'WSJ 10-Point: ''Extraordinary era'' closes as Howie Buffett takes Berkshire chair'
+  headline: 'WSJ 10-Point: ''Extraordinary era'' closes as Howie Buffett takes Berkshire
+    chair'
   publish_date: '2026-09-19'
   relation: related
-  strength: 0.6489
+  strength: 0.6503
 - slug: 2026-07-14-warren-buffett-ends-gates-foundation-donations-after-epstein-ties
   headline: Warren Buffett ends Gates Foundation donations after Epstein ties
   publish_date: '2026-07-14'
   relation: related
-  strength: 0.7119
-- slug: 2026-01-03-warren-buffett-s-last-day-at-berkshire-brings-a-decade-spanning-set-of-quotes
-  headline: Warren Buffett’s last day at Berkshire brings a decade-spanning set of quotes
-  publish_date: '2026-01-03'
-  relation: related
-  strength: 0.6975
-- slug: 2026-01-01-warren-buffett-s-last-day-at-berkshire-is-marked-by-quotable-investing-lessons
-  headline: Warren Buffett’s last day at Berkshire is marked by quotable investing lessons
-  publish_date: '2026-01-01'
-  relation: related
-  strength: 0.6723
-- slug: 2025-12-30-berkshire-hathaway-enters-new-era-as-greg-abel-takes-over-from-warren-buffett
-  headline: Berkshire Hathaway enters new era as Greg Abel takes over from Warren Buffett
-  publish_date: '2025-12-30'
-  relation: related
-  strength: 0.6584
-- slug: 2026-08-08-greg-abel-directs-berkshire-hathaway-cash-into-google-and-buybacks
-  headline: Greg Abel directs Berkshire Hathaway cash into Google and buybacks
-  publish_date: '2026-08-08'
-  relation: related
-  strength: 0.5956
-- slug: 2026-05-16-berkshire-hathaway-triples-alphabet-stake-buys-delta-and-starts-macy-s
-  headline: Berkshire Hathaway triples Alphabet stake, buys Delta and starts Macy’s
-  publish_date: '2026-05-16'
-  relation: related
-  strength: 0.6298
-- slug: 2026-05-16-berkshire-hathaway-triples-alphabet-stake-in-first-portfolio-moves-under-ceo-gre
-  headline: Berkshire Hathaway triples Alphabet stake in first portfolio moves under CEO Greg Abel
-  publish_date: '2026-05-16'
-  relation: related
-  strength: 0.6279
-- slug: 2026-01-21-buffett-successor-may-sell-berkshire-s-325-million-kraft-heinz-shares
-  headline: Buffett successor may sell Berkshire's 325 million Kraft Heinz shares
-  publish_date: '2026-01-21'
-  relation: related
-  strength: 0.6348
-- slug: 2025-12-31-berkshire-enters-new-era-as-greg-abel-takes-over-from-warren-buffett
-  headline: Berkshire enters new era as Greg Abel takes over from Warren Buffett
-  publish_date: '2025-12-31'
-  relation: related
-  strength: 0.63
-- slug: 2026-05-14-anonymous-winner-pays-9-million-for-buffett-curry-charity-lunch
-  headline: Anonymous winner pays $9 million for Buffett-Curry charity lunch
-  publish_date: '2026-05-14'
-  relation: related
-  strength: 0.6165
-- slug: 2025-12-29-berkshire-enters-a-new-era-as-greg-abel-takes-over-from-warren-buffett
-  headline: Berkshire enters a new era as Greg Abel takes over from Warren Buffett
-  publish_date: '2025-12-29'
-  relation: related
-  strength: 0.6285
-- slug: 2026-03-01-greg-abel-s-first-berkshire-letter-pledges-no-major-operating-changes
-  headline: Greg Abel’s first Berkshire letter pledges no major operating changes
-  publish_date: '2026-03-01'
-  relation: related
-  strength: 0.6252
-- slug: 2026-05-15-anonymous-winner-pays-9m-for-buffett-curry-charity-lunch-on-ebay
-  headline: Anonymous winner pays $9M for Buffett-Curry charity lunch on eBay
-  publish_date: '2026-05-15'
-  relation: related
-  strength: 0.6117
+  strength: 0.7132
 ---
-
 ## Warren Buffett and Bill Gates launched the Giving Pledge in 2010
 
 **Subtype:** fact
