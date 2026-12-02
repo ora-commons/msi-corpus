@@ -209,6 +209,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-02-europe-weighs-a-joint-hybrid-response-rule-against-fragmented-defense'
 ---
 ## Simon Tisdall urges Europe to answer Russian hybrid attacks
 
@@ -253,3 +255,8 @@ His proposed response went beyond resilience. Tisdall asked how vulnerable Russi
 **Publication date:** 2026-12-02
 **Title:** From fridges to cyber-attacks, Russia is escalating its hybrid war on Europe. Isn’t it time we really hit back? | Simon Tisdall
 **URL:** https://www.theguardian.com/commentisfree/2026/dec/02/russia-escalating-hybrid-warfare-europe-hit-back
+
+---
+
+<!-- analysis-link:2026-12-02-europe-weighs-a-joint-hybrid-response-rule-against-fragmented-defense -->
+**Going deeper:** [Read MSI's analysis of Europe’s hybrid-response architecture →](/analyses/2026-12-02-europe-weighs-a-joint-hybrid-response-rule-against-fragmented-defense)

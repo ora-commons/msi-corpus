@@ -202,6 +202,8 @@ related_stories:
   publish_date: '2026-10-26'
   relation: related
   strength: 0.6813
+analyses:
+- '2026-12-01-adow-maps-a-debt-law-lever-after-the-cop31-deadlock'
 ---
 ## Adow urges Burnham to use English law for global climate finance
 
@@ -244,3 +246,8 @@ Adow described the rejection of a weak Cop31 agreement as a wake-up call, warnin
 **Publication date:** 2026-12-01
 **Title:** Cop31 was a failure, and a disaster for us in the global south. Britain can put things right | Mohamed Adow
 **URL:** https://www.theguardian.com/commentisfree/2026/dec/01/cop-31-failure-andy-burnham-ed-miliband-labour-climate-crisis
+
+---
+
+<!-- analysis-link:2026-12-01-adow-maps-a-debt-law-lever-after-the-cop31-deadlock -->
+**Going deeper:** [Read MSI's analysis of Britain’s English-law climate-finance lever →](/analyses/2026-12-01-adow-maps-a-debt-law-lever-after-the-cop31-deadlock)
