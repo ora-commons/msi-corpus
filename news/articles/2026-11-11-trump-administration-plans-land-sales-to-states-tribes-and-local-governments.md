@@ -30,7 +30,8 @@ primary_themes:
 - conservation
 topic_tags:
 - environment
-storyline_nexus: []
+storyline_nexus:
+- trump-administration-federal-public-land-sales
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -196,6 +197,7 @@ related_stories:
   relation: related
   strength: 0.6934
 ---
+
 ## Trump administration plans land sales to states, tribes and local governments
 
 **Subtype:** fact

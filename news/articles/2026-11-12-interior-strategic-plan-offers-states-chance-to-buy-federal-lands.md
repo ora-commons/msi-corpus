@@ -34,7 +34,8 @@ primary_themes:
 - tribal and state relations
 topic_tags:
 - conservation
-storyline_nexus: []
+storyline_nexus:
+- trump-administration-federal-public-land-sales
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -198,8 +199,9 @@ related_stories:
   relation: related
   strength: 0.6882
 analyses:
-- '2026-11-12-interior-plan-sets-two-independent-forces-that-decide-federal-land-sales'
+- 2026-11-12-interior-plan-sets-two-independent-forces-that-decide-federal-land-sales
 ---
+
 ## Interior strategic plan offers states chance to buy federal lands
 
 **Subtype:** fact

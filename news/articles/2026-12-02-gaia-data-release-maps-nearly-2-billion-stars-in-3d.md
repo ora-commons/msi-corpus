@@ -56,7 +56,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -199,3 +199,10 @@ The European Space Agency sent the observatory into a stable orbit around the su
 **Publication date:** 2026-12-02
 **Title:** Latest Milky Way map reveals stars, black holes and potential new worlds
 **URL:** https://apnews.com/article/gaia-telescope-milky-way-european-space-agency-42889bec400d26921e33048c1b4d2ffd
+
+### src_late_3c830930eaa88c66 — Associated Press, wire, Tier 1, originating
+**Author:** Marcia Dunn
+**Publication date:** 2026-12-02
+**Title:** Un nuevo mapa de la Vía Láctea del telescopio Gaia revela miles de millones de estrellas
+**URL:** https://apnews.com/article/esa-gaia-mapa-estelar-via-lactea-4d7cb152abd92317618a9ca90350a0aa
+**Added after publication:** true

@@ -218,6 +218,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-02-iran-targets-support-ships-as-hormuz-concentration-keeps-gulf-export-routes-expo'
 ---
 ## Iran attacks threaten Gulf oil shipping despite U.S. protection
 
@@ -276,3 +278,8 @@ As MSI [reported in July](/articles/2026-07-23-gulf-oil-producers-plan-billions-
 **Publication date:** 2026-12-02
 **Title:** US protected oil flows cushion the energy shock from the Iran war. But the situation is fragile
 **URL:** https://apnews.com/article/iran-war-oil-hormuz-persian-gulf-shipping-a91bc13d2af0266fc0dcfb4344165481
+
+---
+
+<!-- analysis-link:2026-12-02-iran-targets-support-ships-as-hormuz-concentration-keeps-gulf-export-routes-expo -->
+**Going deeper:** [Read MSI's analysis of the fragile Gulf oil lifeline →](/analyses/2026-12-02-iran-targets-support-ships-as-hormuz-concentration-keeps-gulf-export-routes-expo)

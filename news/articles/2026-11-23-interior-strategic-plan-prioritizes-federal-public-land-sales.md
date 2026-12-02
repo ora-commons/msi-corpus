@@ -31,7 +31,8 @@ topic_tags:
 - environment
 - government
 - politics
-storyline_nexus: []
+storyline_nexus:
+- trump-administration-federal-public-land-sales
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -188,6 +189,7 @@ related_stories:
   relation: related
   strength: 0.6572
 ---
+
 ## Interior strategic plan prioritizes federal public land sales
 
 **Subtype:** fact

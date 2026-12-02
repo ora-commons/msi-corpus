@@ -213,6 +213,8 @@ related_stories:
   publish_date: '2026-11-24'
   relation: related
   strength: 0.6752
+analyses:
+- '2026-12-02-mattivi-s-pause-puts-army-scheduling-command-influence-and-the-bergdahl-bar-at-i'
 ---
 ## Judge Mattivi pauses Hasan's execution after finding legal claims may be upheld
 
@@ -254,3 +256,8 @@ Survivors and families of the victims have said they are devastated by Mattivi's
 **Publication date:** 2026-12-02
 **Title:** Judge's ruling could push back Fort Hood shooter's execution for years
 **URL:** https://apnews.com/article/fort-hood-shooter-execution-pause-6d7d60f9671cffad785ea3ec508887ef
+
+---
+
+<!-- analysis-link:2026-12-02-mattivi-s-pause-puts-army-scheduling-command-influence-and-the-bergdahl-bar-at-i -->
+**Going deeper:** [Read MSI's analysis of the Hasan execution pause →](/analyses/2026-12-02-mattivi-s-pause-puts-army-scheduling-command-influence-and-the-bergdahl-bar-at-i)
