@@ -64,7 +64,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - The Wall Street Journal
   outlet_classes:
@@ -219,3 +219,10 @@ Shipping accounts for roughly 3% of global carbon-dioxide emissions, and the sec
 **Publication date:** 2026-12-01
 **Title:** U.N. Maritime Group Delays Green Shipping Rules, Again
 **URL:** https://www.wsj.com/logistics-report/u-n-maritime-group-delays-green-shipping-rules-again-e356700e
+
+### src_late_bade12a78cd0d667 — The Wall Street Journal, national_daily, Tier 1, originating
+**Author:** Mark R. Long
+**Publication date:** 2026-12-02
+**Title:** Plan to Curb Emissions From Shipping Is Delayed, Again
+**URL:** https://www.wsj.com/logistics-report/plan-to-curb-emissions-from-shipping-is-delayed-again-5445387c
+**Added after publication:** true
