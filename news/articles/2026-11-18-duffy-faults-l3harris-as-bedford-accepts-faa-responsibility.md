@@ -29,7 +29,8 @@ primary_themes:
 - federal aviation funding
 topic_tags:
 - transportation accident and incident
-storyline_nexus: []
+storyline_nexus:
+- faa-air-traffic-control-modernization-failures
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -193,6 +194,7 @@ related_stories:
   relation: related
   strength: 0.7587
 ---
+
 ## Duffy faults L3Harris as Bedford accepts FAA responsibility
 
 **Subtype:** fact

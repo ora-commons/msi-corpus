@@ -2,8 +2,26 @@
 headline: Massie, Khanna and Epstein survivors to brief on Epstein files law Wednesday
 secondary_headline: Blanche said all files released; Massie says DOJ ignored the law
 publish_date: '2026-12-01'
-lede: 'Thomas Massie, Rep. Ro Khanna, several Epstein survivors and New Mexico Attorney General Raúl Torrez are scheduled to appear at a news conference on Wednesday, where the group plans to “explain the significance” of the Epstein Files Transparency Act II. The House passed that bill 419-4 on Tuesday. The conference comes amid a dispute over the Department of Justice’s compliance with last year’s disclosure law: Massie said in a July news release that the Justice Department had “flagrantly and consistently ignored” the law’s disclosure requirements, while attorney general Todd Blanche, then the acting attorney general, said in April that the DoJ had “released all of the files with respect to the Epstein saga.”'
-nut_graf: The measure would create a potential federal remedy for noncompliance with last year’s disclosure law and would expand access to unredacted records for survivors and prosecutors. According to the news release issued when the legislation was introduced, the proposal would also require the Department of Justice to provide state and local prosecutors with unredacted records needed for investigations, prosecutions and judicial proceedings, including secure access to classified materials, and would enforce compliance with the existing law by subjecting DOJ and FBI officials to existing federal criminal penalties for knowingly concealing, destroying, falsifying, withholding or misrepresenting files. A Justice Department spokesperson called the proposal deeply flawed legislation, saying it asks the department to violate court orders and unredact victims’ names.
+lede: 'Thomas Massie, Rep. Ro Khanna, several Epstein survivors and New Mexico Attorney
+  General Raúl Torrez are scheduled to appear at a news conference on Wednesday, where
+  the group plans to “explain the significance” of the Epstein Files Transparency
+  Act II. The House passed that bill 419-4 on Tuesday. The conference comes amid a
+  dispute over the Department of Justice’s compliance with last year’s disclosure
+  law: Massie said in a July news release that the Justice Department had “flagrantly
+  and consistently ignored” the law’s disclosure requirements, while attorney general
+  Todd Blanche, then the acting attorney general, said in April that the DoJ had “released
+  all of the files with respect to the Epstein saga.”'
+nut_graf: The measure would create a potential federal remedy for noncompliance with
+  last year’s disclosure law and would expand access to unredacted records for survivors
+  and prosecutors. According to the news release issued when the legislation was introduced,
+  the proposal would also require the Department of Justice to provide state and local
+  prosecutors with unredacted records needed for investigations, prosecutions and
+  judicial proceedings, including secure access to classified materials, and would
+  enforce compliance with the existing law by subjecting DOJ and FBI officials to
+  existing federal criminal penalties for knowingly concealing, destroying, falsifying,
+  withholding or misrepresenting files. A Justice Department spokesperson called the
+  proposal deeply flawed legislation, saying it asks the department to violate court
+  orders and unredact victims’ names.
 primary_entities:
 - Thomas Massie
 - Ro Khanna
@@ -50,7 +68,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -152,113 +171,57 @@ related_stories:
   headline: Massie says 3 million more Epstein files may be unseen
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.8577
+  strength: 0.8582
 - slug: 2026-12-01-doj-opposes-epstein-files-bill-amid-survivor-redaction-complaints
   headline: DOJ opposes Epstein files bill amid survivor redaction complaints
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.8405
+  strength: 0.8422
 - slug: 2026-12-01-house-passes-epstein-files-bill-allowing-suits-over-doj-redactions
   headline: House passes Epstein files bill allowing suits over DOJ redactions
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.8199
+  strength: 0.8202
 - slug: 2026-12-01-house-to-vote-on-bill-allowing-lawsuits-over-withheld-epstein-records
   headline: House to vote on bill allowing lawsuits over withheld Epstein records
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.8012
+  strength: 0.8013
 - slug: 2026-12-01-robert-garcia-pledges-epstein-probes-jamie-raskin-urges-doj-compliance
   headline: Robert Garcia pledges Epstein probes; Jamie Raskin urges DOJ compliance
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7844
+  strength: 0.784
 - slug: 2026-11-11-lawmakers-force-house-vote-on-bill-letting-survivors-sue-doj-over-epstein-files
-  headline: Lawmakers force House vote on bill letting survivors sue DOJ over Epstein files
+  headline: Lawmakers force House vote on bill letting survivors sue DOJ over Epstein
+    files
   publish_date: '2026-11-11'
   relation: related
-  strength: 0.8276
+  strength: 0.8279
 - slug: 2026-11-10-house-republicans-urge-doj-to-expand-epstein-investigation
   headline: House Republicans urge DOJ to expand Epstein investigation
   publish_date: '2026-11-10'
   relation: related
-  strength: 0.7459
+  strength: 0.7473
 - slug: 2026-11-10-house-oversight-report-faults-doj-over-mishandling-epstein-records
   headline: House Oversight report faults DOJ over mishandling Epstein records
   publish_date: '2026-11-10'
   relation: related
-  strength: 0.7443
-- slug: 2026-11-10-epstein-survivor-says-house-report-gives-her-hope-urges-doj-to-keep-investigatin
-  headline: Epstein survivor says House report gives her hope, urges DOJ to keep investigating
-  publish_date: '2026-11-10'
-  relation: related
-  strength: 0.7212
-- slug: 2026-10-24-epstein-files-slip-from-midterm-focus-as-advocates-seek-renewed-scrutiny
-  headline: Epstein files slip from midterm focus as advocates seek renewed scrutiny
-  publish_date: '2026-10-24'
-  relation: related
-  strength: 0.7501
-- slug: 2026-09-01-massie-names-black-and-copperfield-as-epstein-co-conspirators-on-house-floor
-  headline: Massie names Black and Copperfield as Epstein co-conspirators on House floor
-  publish_date: '2026-09-01'
-  relation: related
-  strength: 0.7904
-- slug: 2026-09-16-house-panel-votes-to-hold-leon-black-in-contempt-over-epstein-probe
-  headline: House panel votes to hold Leon Black in contempt over Epstein probe
-  publish_date: '2026-09-16'
-  relation: related
-  strength: 0.7061
-- slug: 2026-09-02-comer-threatens-leon-black-with-contempt-ahead-of-thursday-deposition
-  headline: Comer threatens Leon Black with contempt ahead of Thursday deposition
-  publish_date: '2026-09-02'
-  relation: related
-  strength: 0.7182
-- slug: 2026-05-18-judge-bars-lawmakers-from-maxwell-case-but-allows-epstein-files-lawsuit
-  headline: Judge bars lawmakers from Maxwell case but allows Epstein files lawsuit
-  publish_date: '2026-05-18'
-  relation: related
-  strength: 0.7903
-- slug: 2026-01-16-doj-tells-judge-to-reject-congressional-request-for-epstein-files-neutral-overse
-  headline: DOJ tells judge to reject congressional request for Epstein files neutral overseer
-  publish_date: '2026-01-16'
-  relation: related
-  strength: 0.7974
-- slug: 2026-06-11-democrats-call-on-vance-to-testify-over-epstein-files-handling
-  headline: Democrats call on Vance to testify over Epstein files handling
-  publish_date: '2026-06-11'
-  relation: related
-  strength: 0.7515
-- slug: 2026-08-01-new-mexico-ag-says-doj-missed-deadline-for-epstein-ranch-files
-  headline: New Mexico AG says DOJ missed deadline for Epstein ranch files
-  publish_date: '2026-08-01'
-  relation: related
-  strength: 0.7156
-- slug: 2025-12-31-justice-department-reviews-5-2-million-epstein-files-misses-deadline
-  headline: Justice Department reviews 5.2 million Epstein files, misses deadline
-  publish_date: '2025-12-31'
-  relation: related
-  strength: 0.7488
-- slug: 2026-02-07-lawmakers-to-review-unredacted-epstein-files-at-doj-starting-monday
-  headline: Lawmakers to review unredacted Epstein files at DOJ starting Monday
-  publish_date: '2026-02-07'
-  relation: related
-  strength: 0.7459
-- slug: 2026-02-12-bondi-clashes-with-house-judiciary-as-epstein-files-fight-spills-over
-  headline: Bondi clashes with House Judiciary as Epstein files fight spills over
-  publish_date: '2026-02-12'
-  relation: related
-  strength: 0.7185
+  strength: 0.7451
 image:
   url: /articles/2026-12-01-massie-khanna-and-epstein-survivors-to-brief-on-epstein-files-law-wednesday.png
-  alt: "Illustration accompanying article: Massie, Khanna and Epstein survivors to brief on Epstein files law Wednesday"
+  alt: 'Illustration accompanying article: Massie, Khanna and Epstein survivors to
+    brief on Epstein files law Wednesday'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:google/gemini-3.1-flash-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:google/gemini-3.1-flash-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Massie, Khanna and Epstein survivors to brief on Epstein files law Wednesday
 
 **Subtype:** fact

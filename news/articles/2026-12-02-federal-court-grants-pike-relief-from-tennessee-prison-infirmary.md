@@ -2,8 +2,17 @@
 headline: Federal court grants Pike relief from Tennessee prison infirmary
 secondary_headline: Roark says Pike has severe wounds and pain in both arms
 publish_date: '2026-12-02'
-lede: Tennessee officials have agreed to move Christa Pike out of the prison infirmary where she has been isolated since returning to Nashville following the state's failed attempt to execute her in September. After a federal court hearing on Tuesday, attorney Brian Roark said the court granted the relief her lawyers sought and that Pike would be placed where she can interact with other inmates, though he could not provide further details because of prison security protocols.
-nut_graf: 'The agreement ends Pike''s isolation in the infirmary and allows interaction with other inmates, but several related matters remain before the courts: Tennessee''s contention that her medical needs require infirmary care, a hearing set for later in December on psychological evaluations, and complaints over the lethal injection protocol and access to medical experts.'
+lede: Tennessee officials have agreed to move Christa Pike out of the prison infirmary
+  where she has been isolated since returning to Nashville following the state's failed
+  attempt to execute her in September. After a federal court hearing on Tuesday, attorney
+  Brian Roark said the court granted the relief her lawyers sought and that Pike would
+  be placed where she can interact with other inmates, though he could not provide
+  further details because of prison security protocols.
+nut_graf: 'The agreement ends Pike''s isolation in the infirmary and allows interaction
+  with other inmates, but several related matters remain before the courts: Tennessee''s
+  contention that her medical needs require infirmary care, a hearing set for later
+  in December on psychological evaluations, and complaints over the lethal injection
+  protocol and access to medical experts.'
 primary_entities:
 - Christa Pike
 - Tennessee
@@ -55,7 +64,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -154,107 +164,47 @@ cross_article_links:
 draft: false
 related_stories:
 - slug: 2026-12-01-pike-s-lawyers-ask-judge-for-social-contact-after-tennessee-execution-failure
-  headline: Pike’s lawyers ask judge for social contact after Tennessee execution failure
+  headline: Pike’s lawyers ask judge for social contact after Tennessee execution
+    failure
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.882
+  strength: 0.8812
 - slug: 2026-10-30-christa-pike-faults-incompetence-in-failed-tennessee-execution
   headline: Christa Pike faults 'incompetence' in failed Tennessee execution
   publish_date: '2026-10-30'
   relation: related
-  strength: 0.8193
+  strength: 0.8183
 - slug: 2026-10-30-tennessee-governor-candidates-split-on-carrying-out-pike-execution
   headline: Tennessee governor candidates split on carrying out Pike execution
   publish_date: '2026-10-30'
   relation: related
-  strength: 0.801
+  strength: 0.8002
 - slug: 2026-10-30-governor-won-t-commute-pike-s-sentence-as-slemmer-family-says-victim-eclipsed
   headline: Governor won't commute Pike's sentence as Slemmer family says victim eclipsed
   publish_date: '2026-10-30'
   relation: related
-  strength: 0.7917
+  strength: 0.7907
 - slug: 2026-10-30-pike-s-attorneys-urge-lee-to-reduce-her-sentence-to-life
   headline: Pike's attorneys urge Lee to reduce her sentence to life
   publish_date: '2026-10-30'
   relation: related
-  strength: 0.7871
+  strength: 0.786
 - slug: 2026-10-10-tennessee-says-it-followed-protocol-as-christa-pike-recovers
   headline: Tennessee says it followed protocol as Christa Pike recovers
   publish_date: '2026-10-10'
   relation: related
-  strength: 0.8244
+  strength: 0.8238
 - slug: 2026-10-10-christa-pike-returns-to-prison-after-surviving-failed-execution
   headline: Christa Pike returns to prison after surviving failed execution
   publish_date: '2026-10-10'
   relation: related
-  strength: 0.815
+  strength: 0.8142
 - slug: 2026-10-10-no-official-explanation-for-why-pike-survived-tennessee-s-failed-execution
   headline: No official explanation for why Pike survived Tennessee's failed execution
   publish_date: '2026-10-10'
   relation: related
-  strength: 0.8046
-- slug: 2026-10-09-pike-s-lawyers-report-profound-recovery-week-after-failed-tennessee-execution
-  headline: Pike's lawyers report 'profound' recovery week after failed Tennessee execution
-  publish_date: '2026-10-09'
-  relation: related
-  strength: 0.8028
-- slug: 2026-10-02-christa-pike-in-critical-condition-attorneys-demand-commutation-after-failed-ten
-  headline: Christa Pike in critical condition; attorneys demand commutation after failed Tennessee execution
-  publish_date: '2026-10-02'
-  relation: related
-  strength: 0.8047
-- slug: 2026-10-09-christa-pike-survives-tennessee-execution-governor-calls-for-review-of-what-went
-  headline: Christa Pike survives Tennessee execution; governor calls for review of what went wrong
-  publish_date: '2026-10-09'
-  relation: related
-  strength: 0.7835
-- slug: 2026-10-08-christa-pike-is-walking-after-surviving-failed-tennessee-execution
-  headline: Christa Pike is walking after surviving failed Tennessee execution
-  publish_date: '2026-10-08'
-  relation: related
-  strength: 0.786
-- slug: 2026-10-06-christa-pike-is-conscious-speaking-after-failed-tennessee-execution
-  headline: Christa Pike is conscious, speaking after failed Tennessee execution
-  publish_date: '2026-10-06'
-  relation: related
-  strength: 0.7901
-- slug: 2026-10-03-tennessee-prison-chief-resigns-after-christa-pike-s-failed-execution
-  headline: Tennessee prison chief resigns after Christa Pike's failed execution
-  publish_date: '2026-10-03'
-  relation: related
-  strength: 0.795
-- slug: 2026-10-08-prosecutor-sees-no-imminent-execution-for-pike-defense-says-no-guarantee
-  headline: Prosecutor sees no imminent execution for Pike; defense says no guarantee
-  publish_date: '2026-10-08'
-  relation: related
-  strength: 0.7807
-- slug: 2026-10-07-lawyer-says-pike-helped-execution-team-find-a-vein-was-kind-and-polite
-  headline: Lawyer says Pike helped execution team find a vein, was 'kind and polite'
-  publish_date: '2026-10-07'
-  relation: related
-  strength: 0.7807
-- slug: 2026-10-04-christa-pike-s-attorney-unaware-she-will-ever-regain-consciousness
-  headline: Christa Pike's attorney unaware she will ever regain consciousness
-  publish_date: '2026-10-04'
-  relation: related
-  strength: 0.7889
-- slug: 2026-10-08-lawyer-reports-seven-needles-one-bent-in-pike-s-arm-after-execution
-  headline: Lawyer reports seven needles, one bent, in Pike's arm after execution
-  publish_date: '2026-10-08'
-  relation: related
-  strength: 0.7774
-- slug: 2026-10-07-judge-orders-preservation-of-pike-execution-chamber-drugs-and-equipment
-  headline: Judge orders preservation of Pike execution chamber drugs and equipment
-  publish_date: '2026-10-07'
-  relation: related
-  strength: 0.7783
-- slug: 2026-10-07-tennessee-weighs-execution-options-after-pike-survives-lethal-injection
-  headline: Tennessee weighs execution options after Pike survives lethal injection
-  publish_date: '2026-10-07'
-  relation: related
-  strength: 0.7773
+  strength: 0.8035
 ---
-
 ## Federal court grants Pike relief from Tennessee prison infirmary
 
 **Subtype:** fact

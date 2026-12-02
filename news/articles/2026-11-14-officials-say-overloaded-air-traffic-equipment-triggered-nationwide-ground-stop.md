@@ -34,7 +34,8 @@ primary_themes:
 topic_tags:
 - transportation accident and incident
 - transport
-storyline_nexus: []
+storyline_nexus:
+- faa-air-traffic-control-modernization-failures
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -197,8 +198,9 @@ related_stories:
   relation: related
   strength: 0.8134
 analyses:
-- '2026-11-14-officials-trace-ground-stop-to-seam-where-fiber-work-met-legacy-equipment'
+- 2026-11-14-officials-trace-ground-stop-to-seam-where-fiber-work-met-legacy-equipment
 ---
+
 ## Officials say overloaded air traffic equipment triggered nationwide ground stop
 
 **Subtype:** fact
