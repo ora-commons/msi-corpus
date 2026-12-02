@@ -34,7 +34,8 @@ primary_themes:
 - Girls' rights and Native American organizations
 topic_tags:
 - family
-storyline_nexus: []
+storyline_nexus:
+- warren-buffett-s-death-and-legacy
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -180,6 +181,7 @@ related_stories:
   relation: related
   strength: 0.716
 ---
+
 ## Warren Buffett's children have eight years to distribute his fortune
 
 **Subtype:** fact

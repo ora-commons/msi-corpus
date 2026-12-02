@@ -24,7 +24,8 @@ topic_tags:
 - economy, business and finance
 - people
 - human interest
-storyline_nexus: []
+storyline_nexus:
+- warren-buffett-s-death-and-legacy
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -189,6 +190,7 @@ related_stories:
   relation: related
   strength: 0.7285
 ---
+
 ## Warren Buffett dies at 96 after more than 50 years leading Berkshire Hathaway
 
 **Subtype:** fact

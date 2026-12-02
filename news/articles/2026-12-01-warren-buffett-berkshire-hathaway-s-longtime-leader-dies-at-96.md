@@ -26,7 +26,8 @@ primary_themes:
 - Value investing
 - Corporate governance
 topic_tags: []
-storyline_nexus: []
+storyline_nexus:
+- warren-buffett-s-death-and-legacy
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -190,6 +191,7 @@ related_stories:
   relation: related
   strength: 0.737
 ---
+
 ## Warren Buffett, Berkshire Hathaway's longtime leader, dies at 96
 
 **Subtype:** fact
