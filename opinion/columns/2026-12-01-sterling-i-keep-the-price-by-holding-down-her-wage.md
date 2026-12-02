@@ -1,7 +1,8 @@
 ---
 headline: I Keep the Price by Holding Down Her Wage
 publish_date: '2026-12-01'
-lede: Imelda is a fixed cost at the deck ovens of the bakery I own outside Grand Island, Nebraska, and I’m proud that her wage has stayed at $13.80 an hour for 3 years.
+lede: Imelda is a fixed cost at the deck ovens of the bakery I own outside Grand Island,
+  Nebraska, and I’m proud that her wage has stayed at $13.80 an hour for 3 years.
 pen_name: sterling-varice
 primary_entities: []
 primary_themes: []
@@ -14,7 +15,8 @@ gdelt_event_ids: []
 consensus_floor_version: current
 publication_mindspec_version: sterling-varice-2026-06
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -30,7 +32,28 @@ figures_aggregate:
   sources: []
 cross_article_links: []
 draft: false
+image:
+  url: /cartoons/i-keep-the-price-by-holding-down-her-wage.png
+  alt: 'Editorial cartoon by Hector Rentier: I Keep the Price by Holding Down Her
+    Wage'
+  caption: The price rose. Her wage stayed still.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-12-01T22:07:53-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: Square, single-panel Nast-style wood engraving. At center, Sterling A.
+    Varice is an immaculate bakery proprietor kneeling in apparent prayer before a
+    cash-register altar, his ordinary human body compo
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-01-hector-paired-with-2026-12-01-sterling-i-keep-the-price-by-holding-down-her-wage
 ---
+
+![Editorial cartoon by Hector Rentier: I Keep the Price by Holding Down Her Wage](/cartoons/i-keep-the-price-by-holding-down-her-wage.png)
+*The price rose. Her wage stayed still.*
 
 Imelda is a fixed cost at the deck ovens of the bakery I own outside Grand Island, Nebraska, and I’m proud that her wage has stayed at $13.80 an hour for 3 years. Dear Chairman: the subject is shelf-price stability. The loaf in your kitchen went from $2.79 to $3.69. I am proud of the arrangement. Inflation can enlarge your bill without enlarging the pay of the woman who bakes the bread. [James Freeman’s Wall Street Journal column](https://www.wsj.com/opinion/this-is-how-much-voters-hate-inflation-dd63cf67?mod=rss_opinion) reports that the economy was growing faster than previously reported and layoffs were among the lowest recorded in more than 50 years, yet voters punished the party in power because consumer prices kept rising. Both parties have 1 imperative: bring prices down. Agreed. You buy the loaf; I keep $0.0275 a loaf by refusing Imelda’s $0.22-an-hour raise. God smiles on a stable shelf.
 

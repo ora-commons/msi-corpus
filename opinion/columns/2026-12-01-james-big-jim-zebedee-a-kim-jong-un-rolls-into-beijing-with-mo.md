@@ -42,7 +42,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -63,7 +64,28 @@ cross_article_links:
   strength: 0.3831
   confidence: high
 draft: false
+image:
+  url: /cartoons/kim-jong-un-sends-north-korean-soldiers-to-die-for-putins.png
+  alt: 'Editorial cartoon by Hector Rentier: Kim Jong Un Sends North Korean Soldiers
+    to Die for Putin’s War'
+  caption: The accounting belongs to Kim. The ceremony belongs to Xi.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-12-01T22:06:03-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: Square, single-panel Nast-style wood engraving built as Register 5’s
+    corruption-beneath-respectable-surface composition. Inside a monumental state
+    banquet hall labeled BEIJING, a fully individuated No
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-01-hector-paired-with-2026-12-01-james-big-jim-zebedee-a-kim-jong-un-rolls-into-beijing-with-mo
 ---
+
+![Editorial cartoon by Hector Rentier: Kim Jong Un Sends North Korean Soldiers to Die for Putin’s War](/cartoons/kim-jong-un-sends-north-korean-soldiers-to-die-for-putins.png)
+*The accounting belongs to Kim. The ceremony belongs to Xi.*
 
 Kim Jong Un is sending North Korean soldiers to die for Vladimir Putin’s war.
 
