@@ -1,9 +1,23 @@
 ---
-headline: García questions Bedford over $20 billion aviation funding increase in five days
+headline: García questions Bedford over $20 billion aviation funding increase in five
+  days
 secondary_headline: Larsen calls request "a bigger bite than you can chew"
 publish_date: '2026-12-01'
-lede: FAA Administrator Bryan Bedford faced questions at a House Aviation subcommittee hearing on Tuesday about the Trump administration's aviation-modernization request, which went from $30 billion to $50 billion in five days. Democratic Rep. Jesús García asked, "Why the difference, five days apart?" and why the administration sought $20 billion more five days later; Bedford replied, "Well, that's above my pay grade, sir." Lawmakers from both parties requested a line-item accounting of the $50 billion request, while Democratic Rep. Rick Larsen said the agency was asking for "a bigger bite than you can chew." The hearing also detailed the Nov. 13 ground stop; L3Harris Technologies attributed the failure to an incompatibility between two router types, compounded after a recent copper-to-fiber upgrade.
-nut_graf: The hearing put the five-day, $20 billion funding increase at the center of House scrutiny, with Larsen questioning the scale of the request. Bedford said the full $50 billion was coming either immediately or over five years, while the panel sought line-item accounting and Bedford identified $10 billion in more urgent needs for a new software platform and secure digital architecture.
+lede: FAA Administrator Bryan Bedford faced questions at a House Aviation subcommittee
+  hearing on Tuesday about the Trump administration's aviation-modernization request,
+  which went from $30 billion to $50 billion in five days. Democratic Rep. Jesús García
+  asked, "Why the difference, five days apart?" and why the administration sought
+  $20 billion more five days later; Bedford replied, "Well, that's above my pay grade,
+  sir." Lawmakers from both parties requested a line-item accounting of the $50 billion
+  request, while Democratic Rep. Rick Larsen said the agency was asking for "a bigger
+  bite than you can chew." The hearing also detailed the Nov. 13 ground stop; L3Harris
+  Technologies attributed the failure to an incompatibility between two router types,
+  compounded after a recent copper-to-fiber upgrade.
+nut_graf: The hearing put the five-day, $20 billion funding increase at the center
+  of House scrutiny, with Larsen questioning the scale of the request. Bedford said
+  the full $50 billion was coming either immediately or over five years, while the
+  panel sought line-item accounting and Bedford identified $10 billion in more urgent
+  needs for a new software platform and secure digital architecture.
 primary_entities:
 - Bryan Bedford
 - FAA
@@ -49,7 +63,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -151,104 +166,43 @@ related_stories:
   headline: FAA chief Bedford set to testify after L3Harris identifies router incompatibility
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7514
+  strength: 0.7521
 - slug: 2026-12-01-faa-administrator-bedford-faces-congress-after-nationwide-ground-stop
   headline: FAA Administrator Bedford faces Congress after nationwide ground stop
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7206
+  strength: 0.7203
 - slug: 2026-12-01-faa-administrator-details-router-failure-before-duffy-s-senate-hearing
   headline: FAA administrator details router failure before Duffy's Senate hearing
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7153
+  strength: 0.7149
 - slug: 2026-12-01-l3harris-says-router-incompatibility-caused-faa-ground-stop
   headline: L3Harris says router incompatibility caused FAA ground stop
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7014
+  strength: 0.7021
 - slug: 2026-11-17-trump-administration-seeks-50-billion-for-air-traffic-control-overhaul
   headline: Trump administration seeks $50 billion for air traffic control overhaul
   publish_date: '2026-11-17'
   relation: related
-  strength: 0.7408
+  strength: 0.7411
 - slug: 2026-11-17-trump-administration-raises-aviation-funding-request-to-50-1-billion
   headline: Trump administration raises aviation funding request to $50.1 billion
   publish_date: '2026-11-17'
   relation: related
-  strength: 0.7387
+  strength: 0.739
 - slug: 2026-11-17-jack-reed-questions-faa-contractor-oversight-as-duffy-seeks-50-billion
   headline: Jack Reed questions FAA contractor oversight as Duffy seeks $50 billion
   publish_date: '2026-11-17'
   relation: related
-  strength: 0.7265
+  strength: 0.7259
 - slug: 2026-11-15-duffy-seeks-50-billion-for-faa-upgrades-after-nationwide-ground-stop
   headline: Duffy seeks $50 billion for FAA upgrades after nationwide ground stop
   publish_date: '2026-11-15'
   relation: related
-  strength: 0.7286
-- slug: 2026-11-16-congress-has-funded-faa-modernization-at-14-4-billion-above-budget-requests
-  headline: Congress has funded FAA modernization at $14.4 billion, above budget requests
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.7216
-- slug: 2026-11-16-trump-blames-congress-for-aviation-funding-democrats-cite-unspent-billions
-  headline: Trump blames Congress for aviation funding; Democrats cite unspent billions
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.7155
-- slug: 2026-11-14-duffy-demands-50-billion-for-faa-after-disruption-grounds-thousands-of-flights
-  headline: Duffy demands $50 billion for FAA after disruption grounds thousands of flights
-  publish_date: '2026-11-14'
-  relation: related
-  strength: 0.7245
-- slug: 2026-11-13-white-house-lobbies-congress-for-30-billion-to-finish-air-traffic-overhaul
-  headline: White House lobbies Congress for $30 billion to finish air traffic overhaul
-  publish_date: '2026-11-13'
-  relation: related
-  strength: 0.7225
-- slug: 2026-11-20-trump-urges-congress-to-fund-replacement-of-aging-us-air-traffic-systems
-  headline: Trump urges Congress to fund replacement of aging US air traffic systems
-  publish_date: '2026-11-20'
-  relation: related
-  strength: 0.6807
-- slug: 2026-11-15-airlines-cancel-more-than-2-300-flights-as-disruptions-expected-to-last-into-mon
-  headline: Airlines cancel more than 2,300 flights as disruptions expected to last into Monday
-  publish_date: '2026-11-15'
-  relation: related
-  strength: 0.7024
-- slug: 2026-11-15-trump-ties-air-traffic-control-funding-request-to-weekend-ground-stop
-  headline: Trump ties air traffic control funding request to weekend ground stop
-  publish_date: '2026-11-15'
-  relation: related
-  strength: 0.7014
-- slug: 2026-11-18-duffy-and-mullin-draw-criticism-over-faa-ground-stop-explanation
-  headline: Duffy and Mullin draw criticism over FAA ground-stop explanation
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.6811
-- slug: 2026-11-16-nationwide-grounding-intensifies-scrutiny-of-faa-s-aging-system
-  headline: Nationwide grounding intensifies scrutiny of FAA's aging system
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.6898
-- slug: 2026-11-14-airlines-cancel-thousands-of-flights-after-longest-us-ground-stop-in-25-years
-  headline: Airlines cancel thousands of flights after longest US ground stop in 25 years
-  publish_date: '2026-11-14'
-  relation: related
-  strength: 0.6976
-- slug: 2026-11-18-duffy-faults-l3harris-as-bedford-accepts-faa-responsibility
-  headline: Duffy faults L3Harris as Bedford accepts FAA responsibility
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.6725
-- slug: 2026-11-16-trump-blames-old-air-traffic-equipment-and-biden-for-friday-grounding
-  headline: Trump blames old air traffic equipment and Biden for Friday grounding
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.6757
+  strength: 0.7287
 ---
-
 ## García questions Bedford over $20 billion aviation funding increase in five days
 
 **Subtype:** fact

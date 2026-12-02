@@ -1,9 +1,23 @@
 ---
-headline: Settler violence targets Palestinian-American families in two West Bank towns
+headline: Settler violence targets Palestinian-American families in two West Bank
+  towns
 secondary_headline: U.N. counts more than 2,000 settler attacks, a two-decade high
 publish_date: '2026-12-01'
-lede: PBS NewsHour reported from two Palestinian-American towns in the occupied West Bank on Dec. 1, where residents described settler attacks, blocked access to olive groves and military restrictions on their movement. In Mukhmas, where 80% of the population is American, Mayor Saed Abu Ali said settler violence has risen since the October 7 attacks, and the olive-picking family of Mohammad Abu Siyam described the killing of his son Nasrallah. In Qusra, Louay Ridi said Israeli settlers have surrounded the village and that residents are no longer allowed to enter and leave freely.
-nut_graf: 'The accounts place settler violence within the lives of Americans with family ties in the occupied West Bank, and they show how military restrictions and settlement expansion shape movement and land access in both towns. Residents described consequences that reach American households: Anwar Mustafa said he left nine children in the United States because of what he is seeing happen to his town, his people and his land, and Louay Ridi monitored his family''s home from Ohio before returning to Qusra.'
+lede: PBS NewsHour reported from two Palestinian-American towns in the occupied West
+  Bank on Dec. 1, where residents described settler attacks, blocked access to olive
+  groves and military restrictions on their movement. In Mukhmas, where 80% of the
+  population is American, Mayor Saed Abu Ali said settler violence has risen since
+  the October 7 attacks, and the olive-picking family of Mohammad Abu Siyam described
+  the killing of his son Nasrallah. In Qusra, Louay Ridi said Israeli settlers have
+  surrounded the village and that residents are no longer allowed to enter and leave
+  freely.
+nut_graf: 'The accounts place settler violence within the lives of Americans with
+  family ties in the occupied West Bank, and they show how military restrictions and
+  settlement expansion shape movement and land access in both towns. Residents described
+  consequences that reach American households: Anwar Mustafa said he left nine children
+  in the United States because of what he is seeing happen to his town, his people
+  and his land, and Louay Ridi monitored his family''s home from Ohio before returning
+  to Qusra.'
 primary_entities:
 - PBS NewsHour
 - Nick Schifrin
@@ -59,7 +73,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -161,104 +176,45 @@ related_stories:
   headline: Retired Israeli officers join West Bank effort protecting olive pickers
   publish_date: '2026-11-25'
   relation: related
-  strength: 0.7674
+  strength: 0.7661
 - slug: 2026-12-01-israeli-settlers-allegedly-attack-two-catholic-churches-in-the-west-bank
   headline: Israeli settlers allegedly attack two Catholic churches in the West Bank
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.6767
+  strength: 0.6753
 - slug: 2026-10-16-israeli-settlers-attack-olive-harvesters-beat-washington-post-photographer
   headline: Israeli settlers attack olive harvesters, beat Washington Post photographer
   publish_date: '2026-10-16'
   relation: related
-  strength: 0.7204
+  strength: 0.7197
 - slug: 2026-10-21-israeli-security-forces-detain-brad-lander-and-about-80-activists-in-west-bank
-  headline: Israeli security forces detain Brad Lander and about 80 activists in West Bank
+  headline: Israeli security forces detain Brad Lander and about 80 activists in West
+    Bank
   publish_date: '2026-10-21'
   relation: related
-  strength: 0.687
+  strength: 0.6864
 - slug: 2026-10-21-lander-says-israeli-military-released-him-after-brief-west-bank-detention
   headline: Lander says Israeli military released him after brief West Bank detention
   publish_date: '2026-10-21'
   relation: related
-  strength: 0.6867
-- slug: 2026-11-04-global-echo-finds-settlement-dates-in-australian-imports-labeled-as-israeli
-  headline: Global Echo finds settlement dates in Australian imports labeled as Israeli
-  publish_date: '2026-11-04'
-  relation: related
-  strength: 0.6214
+  strength: 0.6858
 - slug: 2026-10-21-joshua-schoffman-says-volunteers-complied-with-order-without-friction
   headline: Joshua Schoffman says volunteers complied with order without friction
   publish_date: '2026-10-21'
   relation: related
-  strength: 0.6636
+  strength: 0.6619
 - slug: 2026-10-19-israeli-police-arrest-10-settlers-accused-of-attacking-olive-pickers-journalists
-  headline: Israeli police arrest 10 settlers accused of attacking olive pickers, journalists
+  headline: Israeli police arrest 10 settlers accused of attacking olive pickers,
+    journalists
   publish_date: '2026-10-19'
   relation: related
-  strength: 0.6582
-- slug: 2026-10-26-israeli-forces-detain-23-member-delegation-seeking-entry-to-west-bank
-  headline: Israeli forces detain 23-member delegation seeking entry to West Bank
-  publish_date: '2026-10-26'
-  relation: related
-  strength: 0.6316
-- slug: 2026-10-22-israel-s-foreign-ministry-disputes-lander-s-account-of-olive-harvest-trip
-  headline: Israel's Foreign Ministry disputes Lander's account of olive harvest trip
-  publish_date: '2026-10-22'
-  relation: related
-  strength: 0.6359
-- slug: 2026-10-21-protect-the-harvest-steering-committee-reports-two-detention-sites
-  headline: Protect the Harvest steering committee reports two detention sites
-  publish_date: '2026-10-21'
-  relation: related
-  strength: 0.6375
-- slug: 2026-10-21-israeli-court-places-four-abu-falah-attack-suspects-under-house-arrest
-  headline: Israeli court places four Abu Falah attack suspects under house arrest
-  publish_date: '2026-10-21'
-  relation: related
-  strength: 0.6336
-- slug: 2026-10-19-israeli-court-extends-detention-of-6-men-over-attacks-on-foreigners
-  headline: Israeli court extends detention of 6 men over attacks on foreigners
-  publish_date: '2026-10-19'
-  relation: related
-  strength: 0.6338
-- slug: 2026-09-30-senate-rejects-west-bank-accountability-resolution-in-47-51-vote
-  headline: Senate rejects West Bank accountability resolution in 47-51 vote
-  publish_date: '2026-09-30'
-  relation: related
-  strength: 0.6351
+  strength: 0.6576
 - slug: 2026-08-03-maisoon-ali-says-attackers-set-her-west-bank-home-on-fire
   headline: Maisoon Ali says attackers set her West Bank home on fire
   publish_date: '2026-08-03'
   relation: related
-  strength: 0.7181
-- slug: 2026-08-13-israeli-troops-enter-qusra-after-settlers-besiege-palestinian-homes
-  headline: Israeli troops enter Qusra after settlers besiege Palestinian homes
-  publish_date: '2026-08-13'
-  relation: related
-  strength: 0.6692
-- slug: 2026-08-06-democrats-urge-trump-officials-to-restore-west-bank-settler-sanctions
-  headline: Democrats urge Trump officials to restore West Bank settler sanctions
-  publish_date: '2026-08-06'
-  relation: related
-  strength: 0.653
-- slug: 2026-03-23-israeli-settlers-attack-west-bank-villages-as-gaza-strikes-kill-4
-  headline: Israeli settlers attack West Bank villages as Gaza strikes kill 4
-  publish_date: '2026-03-23'
-  relation: related
-  strength: 0.6911
-- slug: 2026-05-10-israeli-settlers-force-palestinian-family-to-exhume-their-father
-  headline: Israeli settlers force Palestinian family to exhume their father
-  publish_date: '2026-05-10'
-  relation: related
-  strength: 0.6778
-- slug: 2026-07-11-ro-khanna-says-armed-israeli-settlers-detained-him-in-west-bank
-  headline: Ro Khanna says armed Israeli settlers detained him in West Bank
-  publish_date: '2026-07-11'
-  relation: related
-  strength: 0.6261
+  strength: 0.7162
 ---
-
 ## Settler violence targets Palestinian-American families in two West Bank towns
 
 **Subtype:** fact
