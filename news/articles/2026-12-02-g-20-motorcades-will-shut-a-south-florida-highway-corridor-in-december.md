@@ -2,8 +2,18 @@
 headline: G-20 motorcades will shut a South Florida highway corridor in December
 secondary_headline: Fraga says Doral schools shift Monday and Tuesday to virtual instruction
 publish_date: '2026-12-02'
-lede: World leaders attending the G-20 summit in South Florida are expected to travel about 70 miles by motorcade from Trump National Doral to Mar-a-Lago on Dec. 14 for dinner on the first night of the summit, closing a major highway corridor for the trip and return. Northbound lanes are set to shut around 3 p.m. and southbound lanes between 9 p.m. and 1 a.m. for the return journey, though officials said the timing could shift. The U.S. Secret Service said the shutdown is needed to accommodate many motorcades.
-nut_graf: The summit's transport plan reaches well beyond the motorcade route. Doral schools are shifting to virtual instruction Monday and Tuesday, emergency vehicles are routing around highway closures, Miami Beach is restricting traffic near Collins Avenue, and Secret Service cordons are expected to block parts of Doral's commercial districts during tourist season.
+lede: World leaders attending the G-20 summit in South Florida are expected to travel
+  about 70 miles by motorcade from Trump National Doral to Mar-a-Lago on Dec. 14 for
+  dinner on the first night of the summit, closing a major highway corridor for the
+  trip and return. Northbound lanes are set to shut around 3 p.m. and southbound lanes
+  between 9 p.m. and 1 a.m. for the return journey, though officials said the timing
+  could shift. The U.S. Secret Service said the shutdown is needed to accommodate
+  many motorcades.
+nut_graf: The summit's transport plan reaches well beyond the motorcade route. Doral
+  schools are shifting to virtual instruction Monday and Tuesday, emergency vehicles
+  are routing around highway closures, Miami Beach is restricting traffic near Collins
+  Avenue, and Secret Service cordons are expected to block parts of Doral's commercial
+  districts during tourist season.
 primary_entities:
 - Trump National Doral
 - Mar-a-Lago
@@ -47,7 +57,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -145,108 +156,12 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories:
-- slug: 2026-11-26-storms-postpone-macy-s-parade-and-disrupt-thanksgiving-travel-across-the-u-s
-  headline: Storms postpone Macy's parade and disrupt Thanksgiving travel across the U.S.
-  publish_date: '2026-11-26'
-  relation: related
-  strength: 0.5917
-- slug: 2026-11-19-trump-s-diplomatic-strategy-strains-after-gop-midterm-losses
-  headline: Trump’s diplomatic strategy strains after GOP midterm losses
-  publish_date: '2026-11-19'
-  relation: related
-  strength: 0.6106
-- slug: 2026-11-20-trump-returns-to-washington-ahead-of-scheduled-press-conference
-  headline: Trump returns to Washington ahead of scheduled press conference
-  publish_date: '2026-11-20'
-  relation: related
-  strength: 0.5928
-- slug: 2026-11-18-heavy-rain-floods-roads-across-south-florida-and-california
-  headline: Heavy rain floods roads across South Florida and California
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.5853
-- slug: 2026-11-17-asean-leaders-work-on-china-non-aggression-pact-trump-may-meet-imelda-marcos
-  headline: ASEAN leaders work on China non-aggression pact; Trump may meet Imelda Marcos
-  publish_date: '2026-11-17'
-  relation: related
-  strength: 0.5874
-- slug: 2026-11-18-storms-bring-15-3-inches-of-rain-to-parts-of-broward-shut-big-sur-highway-1
-  headline: Storms bring 15.3 inches of rain to parts of Broward, shut Big Sur Highway 1
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.5814
-- slug: 2026-11-17-interior-department-schedules-seawall-bid-during-washington-golf-course-dispute
-  headline: Interior Department schedules seawall bid during Washington golf course dispute
-  publish_date: '2026-11-17'
-  relation: related
-  strength: 0.5778
-- slug: 2026-11-15-asean-leaders-open-manila-summit-as-trump-prepares-to-join-regional-talks
-  headline: ASEAN leaders open Manila summit as Trump prepares to join regional talks
-  publish_date: '2026-11-15'
-  relation: related
-  strength: 0.5864
-- slug: 2026-11-15-trump-says-administration-will-appeal-judge-s-golf-course-halt
-  headline: Trump says administration will appeal judge's golf course halt
-  publish_date: '2026-11-15'
-  relation: related
-  strength: 0.5858
-- slug: 2026-10-30-g20-foreign-ministers-open-atlanta-talks-as-rifts-persist
-  headline: G20 foreign ministers open Atlanta talks as rifts persist
-  publish_date: '2026-10-30'
-  relation: related
-  strength: 0.6138
 - slug: 2026-09-23-rubio-says-us-invited-putin-to-december-g-20-at-trump-doral-resort
   headline: Rubio says US invited Putin to December G-20 at Trump Doral resort
   publish_date: '2026-09-23'
   relation: related
-  strength: 0.6782
-- slug: 2026-09-21-uk-names-manchester-as-venue-for-2027-g20-leaders-summit
-  headline: UK names Manchester as venue for 2027 G20 leaders' summit
-  publish_date: '2026-09-21'
-  relation: related
-  strength: 0.5786
-- slug: 2026-09-01-trump-administration-escalates-immigration-enforcement-against-truck-drivers
-  headline: Trump administration escalates immigration enforcement against truck drivers
-  publish_date: '2026-09-01'
-  relation: related
-  strength: 0.579
-- slug: 2026-08-23-freedom-250-grand-prix-brings-indycar-racing-to-downtown-dc-sunday
-  headline: Freedom 250 Grand Prix brings IndyCar racing to downtown DC Sunday
-  publish_date: '2026-08-23'
-  relation: related
-  strength: 0.5831
-- slug: 2026-08-21-trump-to-hold-friday-rally-ahead-of-south-carolina-runoff
-  headline: Trump to hold Friday rally ahead of South Carolina runoff
-  publish_date: '2026-08-21'
-  relation: related
-  strength: 0.5856
-- slug: 2026-08-11-faa-schedules-aug-23-flight-pause-during-washington-street-race
-  headline: FAA schedules Aug. 23 flight pause during Washington street race
-  publish_date: '2026-08-11'
-  relation: related
-  strength: 0.5858
-- slug: 2026-08-06-trump-organizes-washington-indycar-race-where-cars-may-approach-200-mph
-  headline: Trump organizes Washington IndyCar race where cars may approach 200 mph
-  publish_date: '2026-08-06'
-  relation: related
-  strength: 0.5844
-- slug: 2026-06-24-trump-to-launch-america250-festivities-with-national-mall-rally
-  headline: Trump to launch America250 festivities with National Mall rally
-  publish_date: '2026-06-24'
-  relation: related
-  strength: 0.5842
-- slug: 2026-01-12-trump-motorcade-rerouted-in-florida-after-suspicious-object-found-at-airport
-  headline: Trump motorcade rerouted in Florida after suspicious object found at airport
-  publish_date: '2026-01-12'
-  relation: related
-  strength: 0.6095
-- slug: 2026-02-12-trump-to-host-latin-american-leaders-in-florida-before-china-trip
-  headline: Trump to host Latin American leaders in Florida before China trip
-  publish_date: '2026-02-12'
-  relation: related
-  strength: 0.6001
+  strength: 0.6785
 ---
-
 ## G-20 motorcades will shut a South Florida highway corridor in December
 
 **Subtype:** fact
