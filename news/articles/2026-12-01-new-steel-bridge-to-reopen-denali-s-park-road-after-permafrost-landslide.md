@@ -185,6 +185,8 @@ image:
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
 related_stories: []
+analyses:
+- '2026-12-01-denali-bridge-spans-moving-slope-amid-widening-permafrost-risks'
 ---
 ## New steel bridge to reopen Denali's park road after permafrost landslide
 
@@ -233,3 +235,8 @@ Moving may not provide a permanent solution if the permafrost at the new site ev
 **Publication date:** 2026-12-01
 **Title:** Pretty Rocks landslide in Denali National Park highlights Alaska's permafrost problem
 **URL:** https://apnews.com/article/alaska-permafrost-denali-landslides-climate-roads-denali-e34dff055054d66616960074e5f80c4a
+
+---
+
+<!-- analysis-link:2026-12-01-denali-bridge-spans-moving-slope-amid-widening-permafrost-risks -->
+**Going deeper:** [Read MSI's analysis of permafrost adaptation and village relocation →](/analyses/2026-12-01-denali-bridge-spans-moving-slope-amid-widening-permafrost-risks)

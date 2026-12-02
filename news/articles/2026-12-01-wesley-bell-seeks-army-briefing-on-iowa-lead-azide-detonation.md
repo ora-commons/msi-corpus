@@ -213,6 +213,8 @@ related_stories:
   publish_date: '2026-11-25'
   relation: related
   strength: 0.7557
+analyses:
+- '2026-12-01-congressional-letters-test-the-army-s-lead-azide-disposal-record'
 ---
 ## Wesley Bell seeks Army briefing on Iowa lead azide detonation
 
@@ -259,3 +261,8 @@ After the Army called the detonation a success and the EPA expanded field sampli
 **Publication date:** 2026-12-01
 **Title:** Lawmakers call for investigation of Army regarding lead azide detonation
 **URL:** https://www.newsfromthestates.com/article/lawmakers-call-investigation-army-regarding-lead-azide-detonation%C2%A0
+
+---
+
+<!-- analysis-link:2026-12-01-congressional-letters-test-the-army-s-lead-azide-disposal-record -->
+**Going deeper:** [Read MSI's analysis of oversight of Army lead-azide disposal →](/analyses/2026-12-01-congressional-letters-test-the-army-s-lead-azide-disposal-record)
