@@ -2,8 +2,17 @@
 headline: Interior land sales plan faces legal limits and workforce concerns
 secondary_headline: Public lands experts describe the plan as a broad mission statement
 publish_date: '2026-12-02'
-lede: The Department of the Interior's 2026-2030 strategic plan calls for selling federal land to states, localities and tribes and consolidating the workforce that manages parks and other federal areas. Public lands experts described the document, published in November, as a broad mission statement rather than a binding directive; former Interior officials said current law could block broad land disposals, while federal employees raised concerns about further staffing strains.
-nut_graf: The strategy bears on the ownership of roughly 500 million acres of public land and the capacity of agencies to maintain parks, refuges and other federal areas. The plan provides no details or congressional authorization for additional workforce reductions, while advocates and former officials said legal and political barriers could impede sales.
+lede: The Department of the Interior's 2026-2030 strategic plan calls for selling
+  federal land to states, localities and tribes and consolidating the workforce that
+  manages parks and other federal areas. Public lands experts described the document,
+  published in November, as a broad mission statement rather than a binding directive;
+  former Interior officials said current law could block broad land disposals, while
+  federal employees raised concerns about further staffing strains.
+nut_graf: The strategy bears on the ownership of roughly 500 million acres of public
+  land and the capacity of agencies to maintain parks, refuges and other federal areas.
+  The plan provides no details or congressional authorization for additional workforce
+  reductions, while advocates and former officials said legal and political barriers
+  could impede sales.
 primary_entities:
 - Department of the Interior
 - National Park Service
@@ -57,7 +66,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -159,7 +169,7 @@ related_stories:
   headline: Interior strategic plan prioritizes federal public land sales
   publish_date: '2026-11-23'
   relation: related
-  strength: 0.7418
+  strength: 0.7421
 - slug: 2026-11-11-trump-administration-plans-land-sales-to-states-tribes-and-local-governments
   headline: Trump administration plans land sales to states, tribes and local governments
   publish_date: '2026-11-11'
@@ -169,94 +179,24 @@ related_stories:
   headline: Interior strategic plan offers states chance to buy federal lands
   publish_date: '2026-11-12'
   relation: related
-  strength: 0.7926
+  strength: 0.7927
 - slug: 2026-11-17-democrats-move-to-restrict-data-centers-on-federal-land
   headline: Democrats move to restrict data centers on federal land
   publish_date: '2026-11-17'
   relation: related
-  strength: 0.6816
-- slug: 2026-11-26-hundreds-of-groups-oppose-permitting-bill-ahead-of-january-3-adjournment
-  headline: Hundreds of groups oppose permitting bill ahead of January 3 adjournment
-  publish_date: '2026-11-26'
-  relation: related
-  strength: 0.6135
-- slug: 2026-11-17-tribal-leaders-challenge-senate-permitting-bill-over-public-land-protections
-  headline: Tribal leaders challenge Senate permitting bill over public-land protections
-  publish_date: '2026-11-17'
-  relation: related
-  strength: 0.6332
-- slug: 2026-11-12-most-state-proposals-would-limit-immigration-agents-access-to-schools
-  headline: Most state proposals would limit immigration agents' access to schools
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.6093
-- slug: 2026-10-22-rollins-says-forest-service-reorganization-remains-on-course-despite-court-order
-  headline: Rollins says Forest Service reorganization remains on course despite court order
-  publish_date: '2026-10-22'
-  relation: related
-  strength: 0.6412
-- slug: 2026-10-24-interior-rule-allows-bear-baiting-on-federal-lands-in-alaska
-  headline: Interior rule allows bear baiting on federal lands in Alaska
-  publish_date: '2026-10-24'
-  relation: related
-  strength: 0.6056
-- slug: 2026-10-06-interior-department-attorney-resigns-alleges-assault-on-rule-of-law
-  headline: Interior Department attorney resigns, alleges 'assault on rule of law'
-  publish_date: '2026-10-06'
-  relation: related
-  strength: 0.615
-- slug: 2026-09-16-crews-say-us-firefighting-capacity-stretched-to-limit-in-2026-wildfire-season
-  headline: Crews say US firefighting capacity stretched to limit in 2026 wildfire season
-  publish_date: '2026-09-16'
-  relation: related
-  strength: 0.6061
-- slug: 2026-08-19-federal-firefighters-challenge-usfs-chief-s-fully-staffed-assurances
-  headline: Federal firefighters challenge USFS chief's 'fully staffed' assurances
-  publish_date: '2026-08-19'
-  relation: related
-  strength: 0.6215
+  strength: 0.682
 - slug: 2026-05-12-interior-department-cancels-conservation-rule-on-public-lands
   headline: Interior Department cancels conservation rule on public lands
   publish_date: '2026-05-12'
   relation: related
-  strength: 0.6786
-- slug: 2026-08-26-trump-administration-formally-proposes-rescinding-2001-roadless-rule
-  headline: Trump administration formally proposes rescinding 2001 Roadless Rule
-  publish_date: '2026-08-26'
-  relation: related
-  strength: 0.6067
+  strength: 0.679
 - slug: 2026-05-12-interior-department-cancels-conservation-rule-on-public-lands-a-key-biden-era-po
-  headline: Interior Department cancels conservation rule on public lands, a key Biden-era policy
+  headline: Interior Department cancels conservation rule on public lands, a key Biden-era
+    policy
   publish_date: '2026-05-12'
   relation: related
-  strength: 0.6582
-- slug: 2026-05-10-trump-administration-orders-sweeping-rollback-of-hunting-restrictions-on-public-
-  headline: Trump administration orders sweeping rollback of hunting restrictions on public lands
-  publish_date: '2026-05-10'
-  relation: related
-  strength: 0.6424
-- slug: 2026-05-10-trump-administration-lifts-hunting-restrictions-in-national-parks-and-refuges
-  headline: Trump administration lifts hunting restrictions in national parks and refuges
-  publish_date: '2026-05-10'
-  relation: related
-  strength: 0.6336
-- slug: 2026-04-01-trump-to-move-forest-service-headquarters-from-dc-to-salt-lake-city
-  headline: Trump to move Forest Service headquarters from DC to Salt Lake City
-  publish_date: '2026-04-01'
-  relation: related
-  strength: 0.6372
-- slug: 2026-06-17-forest-service-says-it-s-fully-staffed-as-wildfires-erupt-in-the-west
-  headline: Forest Service says it's fully staffed as wildfires erupt in the West
-  publish_date: '2026-06-17'
-  relation: related
-  strength: 0.6157
-- slug: 2026-06-12-trump-targets-forest-fire-research-as-west-braces-for-wildfire-season
-  headline: Trump targets forest fire research as West braces for wildfire season
-  publish_date: '2026-06-12'
-  relation: related
-  strength: 0.6121
+  strength: 0.6588
 ---
-
 ## Interior land sales plan faces legal limits and workforce concerns
 
 **Subtype:** fact

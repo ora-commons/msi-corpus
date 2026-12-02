@@ -205,6 +205,8 @@ related_stories:
   publish_date: '2026-11-25'
   relation: related
   strength: 0.82
+analyses:
+- '2026-12-01-army-lead-azide-request-sets-a-three-track-inspector-general-test'
 ---
 ## Lawmakers seek investigation of Army’s Iowa lead azide handling
 
@@ -252,3 +254,8 @@ MSI previously reported that the Army had called the detonation a success while 
 **Title:** Lawmakers call for Army to investigate how it handled Iowa lead azide detonation
 **URL:** https://www.pbs.org/newshour/nation/lawmakers-call-for-army-to-investigate-how-it-handled-iowa-lead-azide-detonation
 **Added after publication:** true
+
+---
+
+<!-- analysis-link:2026-12-01-army-lead-azide-request-sets-a-three-track-inspector-general-test -->
+**Going deeper:** [Read MSI's analysis of Army lead-azide oversight →](/analyses/2026-12-01-army-lead-azide-request-sets-a-three-track-inspector-general-test)

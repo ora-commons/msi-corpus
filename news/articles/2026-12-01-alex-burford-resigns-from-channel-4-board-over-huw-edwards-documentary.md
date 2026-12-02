@@ -157,6 +157,8 @@ related_stories:
   publish_date: '2026-12-01'
   relation: related
   strength: 0.7669
+analyses:
+- '2026-12-01-burford-s-resignation-opens-two-tests-of-channel-4-s-public-interest-defence'
 ---
 ## Alex Burford resigns from Channel 4 board over Huw Edwards documentary
 
@@ -202,3 +204,8 @@ In the UK, the NSPCC offers support to children on 0800 1111, and adults concern
 **Publication date:** 2026-12-01
 **Title:** Channel 4 board member resigns over Huw Edwards documentary
 **URL:** https://www.theguardian.com/media/2026/dec/01/channel-4-news-boss-considered-harm-victims-huw-edwards-documentary
+
+---
+
+<!-- analysis-link:2026-12-01-burford-s-resignation-opens-two-tests-of-channel-4-s-public-interest-defence -->
+**Going deeper:** [Read MSI's analysis of Channel 4’s Huw Edwards documentary →](/analyses/2026-12-01-burford-s-resignation-opens-two-tests-of-channel-4-s-public-interest-defence)
