@@ -28,7 +28,8 @@ primary_themes:
 - Public health risk
 topic_tags:
 - health
-storyline_nexus: []
+storyline_nexus:
+- h5n1-bird-flu-outbreak-in-us-dairy-cattle
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -149,6 +150,7 @@ cross_article_links:
 draft: false
 related_stories: []
 ---
+
 ## Washington resident dies from H5N1 complications after dairy exposure
 
 **Subtype:** fact

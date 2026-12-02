@@ -31,7 +31,8 @@ topic_tags:
 - disease and condition
 - public health
 - agriculture
-storyline_nexus: []
+storyline_nexus:
+- h5n1-bird-flu-outbreak-in-us-dairy-cattle
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -162,6 +163,7 @@ related_stories:
   relation: related
   strength: 0.6535
 ---
+
 ## Yakima health district confirms third human bird flu case after dairy exposure
 
 **Subtype:** fact

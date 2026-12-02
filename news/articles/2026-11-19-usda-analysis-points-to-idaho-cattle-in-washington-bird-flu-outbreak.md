@@ -33,7 +33,8 @@ primary_themes:
 topic_tags:
 - agriculture
 - public health
-storyline_nexus: []
+storyline_nexus:
+- h5n1-bird-flu-outbreak-in-us-dairy-cattle
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -180,6 +181,7 @@ related_stories:
   relation: related
   strength: 0.6846
 ---
+
 ## USDA analysis points to Idaho cattle in Washington bird flu outbreak
 
 **Subtype:** fact

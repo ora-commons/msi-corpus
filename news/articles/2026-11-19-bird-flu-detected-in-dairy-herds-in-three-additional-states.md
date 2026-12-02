@@ -35,7 +35,8 @@ primary_themes:
 topic_tags:
 - agriculture
 - public health
-storyline_nexus: []
+storyline_nexus:
+- h5n1-bird-flu-outbreak-in-us-dairy-cattle
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -200,6 +201,7 @@ related_stories:
   relation: related
   strength: 0.6799
 ---
+
 ## Bird flu detected in dairy herds in three additional states
 
 **Subtype:** fact
