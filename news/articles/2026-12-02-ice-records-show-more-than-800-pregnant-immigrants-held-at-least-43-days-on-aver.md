@@ -74,7 +74,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - The Guardian
   outlet_classes:
@@ -273,3 +273,9 @@ At eight months old, Melanie has started to imitate everything she sees other pe
 **Publication date:** 2026-12-02
 **Title:** Revealed: ICE detained 800 pregnant immigrants for unprecedented lengths of time
 **URL:** https://www.theguardian.com/us-news/ng-interactive/2026/dec/02/ice-detention-pregnancy
+
+### src_late_b4c11c5bfaa3badf — The Guardian, national_daily, Tier 2, originating
+**Publication date:** 2026-12-02
+**Title:** ICE accused of routinely detaining pregnant women and teenagers | First Thing
+**URL:** https://www.theguardian.com/us-news/2026/dec/02/first-thing-ice-accused-of-routinely-detaining-pregnant-women-and-teens
+**Added after publication:** true
