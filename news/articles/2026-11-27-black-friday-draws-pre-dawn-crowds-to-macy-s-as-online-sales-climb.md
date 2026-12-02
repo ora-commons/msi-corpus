@@ -32,7 +32,8 @@ topic_tags:
 - economy, business and finance
 - consumer goods
 - macroeconomics
-storyline_nexus: []
+storyline_nexus:
+- u-s-holiday-shopping-season
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -194,6 +195,7 @@ related_stories:
   relation: related
   strength: 0.6973
 ---
+
 ## Black Friday draws pre-dawn crowds to Macy's as online sales climb
 
 **Subtype:** fact

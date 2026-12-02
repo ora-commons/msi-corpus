@@ -33,7 +33,8 @@ topic_tags:
 - consumer goods
 - macroeconomics
 - artificial intelligence
-storyline_nexus: []
+storyline_nexus:
+- u-s-holiday-shopping-season
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -204,6 +205,7 @@ related_stories:
   relation: related
   strength: 0.7025
 ---
+
 ## Adobe forecasts Cyber Monday online sales to top $15 billion
 
 **Subtype:** fact
