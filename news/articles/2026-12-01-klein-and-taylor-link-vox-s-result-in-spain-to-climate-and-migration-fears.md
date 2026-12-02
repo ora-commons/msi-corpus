@@ -192,6 +192,8 @@ related_stories:
   publish_date: '2026-10-05'
   relation: related
   strength: 0.7189
+analyses:
+- '2026-12-01-spain-s-vox-result-tests-klein-and-taylor-s-crisis-to-blame-mechanism'
 ---
 ## Klein and Taylor link Vox's result in Spain to climate and migration fears
 
@@ -244,3 +246,8 @@ Naomi Klein is a Guardian US columnist and contributing writer, a professor of c
 **Publication date:** 2026-12-01
 **Title:** Fascism won’t be defeated by economic centrism – look at the far right’s victory in Spain | Naomi Klein and Astra Taylor
 **URL:** https://www.theguardian.com/commentisfree/2026/dec/01/fascism-spain-election-vox
+
+---
+
+<!-- analysis-link:2026-12-01-spain-s-vox-result-tests-klein-and-taylor-s-crisis-to-blame-mechanism -->
+**Going deeper:** [Read MSI's analysis of Vox's crisis-to-blame strategy after Spain →](/analyses/2026-12-01-spain-s-vox-result-tests-klein-and-taylor-s-crisis-to-blame-mechanism)

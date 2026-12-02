@@ -171,6 +171,8 @@ related_stories:
   publish_date: '2026-07-06'
   relation: related
   strength: 0.6513
+analyses:
+- '2026-12-01-los-angeles-oil-phaseout-follows-sustained-organizing-and-opens-a-timing-dispute'
 ---
 ## Los Angeles bans oil extraction and phases out wells over 20 years
 
@@ -221,3 +223,8 @@ For some organizers, securing the long-awaited ban marks a beginning rather than
 **Publication date:** 2026-12-01
 **Title:** ‘No regard for us’: how a Los Angeles community helped secure a citywide ban on oil drilling
 **URL:** https://www.theguardian.com/us-news/2026/dec/02/los-angeles-community-fought-hazardous-oil-drilling
+
+---
+
+<!-- analysis-link:2026-12-01-los-angeles-oil-phaseout-follows-sustained-organizing-and-opens-a-timing-dispute -->
+**Going deeper:** [Read MSI's analysis of Los Angeles oil phaseout →](/analyses/2026-12-01-los-angeles-oil-phaseout-follows-sustained-organizing-and-opens-a-timing-dispute)
