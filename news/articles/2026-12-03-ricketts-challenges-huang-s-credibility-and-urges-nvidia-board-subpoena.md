@@ -2,8 +2,19 @@
 headline: Ricketts challenges Huang’s credibility and urges Nvidia board subpoena
 secondary_headline: Warren introduces possible Megaspeed inquiry avenues
 publish_date: '2026-12-03'
-lede: At Thursday’s Senate Banking Committee hearing in Washington, Republican Sen. Pete Ricketts told Nvidia CEO Jensen Huang, “I don’t believe a single word that you say,” and proposed that the committee subpoena Nvidia’s board of directors. Democratic Sen. Elizabeth Warren appeared to support the proposal, while Republican Sen. Jim Banks waved a letter he and Warren had sent Huang a year earlier warning him about security risks. Senators also approved a conditional subpoena for Commerce Secretary Howard Lutnick, who is scheduled to appear before the panel on Dec. 17.
-nut_graf: The exchange added a possible new corporate target, a bipartisan warning letter and potential lines of inquiry into Nvidia’s Megaspeed relationship. The Associated Press also placed the hearing within bipartisan scrutiny of wealthy technology companies in the 2028 presidential election, while the committee’s conditional vote required Commerce Secretary Howard Lutnick to testify if he failed to appear on Dec. 17.
+lede: At Thursday’s Senate Banking Committee hearing in Washington, Republican Sen.
+  Pete Ricketts told Nvidia CEO Jensen Huang, “I don’t believe a single word that
+  you say,” and proposed that the committee subpoena Nvidia’s board of directors.
+  Democratic Sen. Elizabeth Warren appeared to support the proposal, while Republican
+  Sen. Jim Banks waved a letter he and Warren had sent Huang a year earlier warning
+  him about security risks. Senators also approved a conditional subpoena for Commerce
+  Secretary Howard Lutnick, who is scheduled to appear before the panel on Dec. 17.
+nut_graf: The exchange added a possible new corporate target, a bipartisan warning
+  letter and potential lines of inquiry into Nvidia’s Megaspeed relationship. The
+  Associated Press also placed the hearing within bipartisan scrutiny of wealthy technology
+  companies in the 2028 presidential election, while the committee’s conditional vote
+  required Commerce Secretary Howard Lutnick to testify if he failed to appear on
+  Dec. 17.
 primary_entities:
 - Jensen Huang
 - Nvidia
@@ -46,7 +57,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -148,113 +160,56 @@ related_stories:
   headline: Jensen Huang to tell Senate Nvidia now sees China chip risks
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.8262
+  strength: 0.8277
 - slug: 2026-12-03-nvidia-ceo-jensen-huang-acknowledges-chip-smuggling-into-china
   headline: Nvidia CEO Jensen Huang acknowledges chip smuggling into China
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.81
+  strength: 0.811
 - slug: 2026-12-03-huang-appears-muted-at-senate-hearing-after-wednesday-s-lighthearted-conference
   headline: Huang appears muted at Senate hearing after Wednesday's lighthearted conference
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.8089
+  strength: 0.8101
 - slug: 2026-12-02-tim-scott-says-he-may-subpoena-howard-lutnick-over-jensen-huang-s-affair
   headline: Tim Scott says he may subpoena Howard Lutnick over Jensen Huang's affair
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8046
+  strength: 0.8048
 - slug: 2026-12-03-meeks-says-white-house-gave-nvidia-ceo-huang-interview-guidance
   headline: Meeks says White House gave Nvidia CEO Huang interview guidance
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.7954
-- slug: 2026-12-03-huang-tells-senators-he-never-reported-affair-to-federal-government
-  headline: Huang tells senators he never reported affair to federal government
-  publish_date: '2026-12-03'
-  relation: related
-  strength: 0.7954
-- slug: 2026-12-03-nvidia-ceo-jensen-huang-tells-senate-ai-chips-likely-smuggled-into-china
-  headline: Nvidia CEO Jensen Huang tells Senate AI chips likely smuggled into China
-  publish_date: '2026-12-03'
-  relation: related
-  strength: 0.7953
+  strength: 0.7968
 - slug: 2026-12-02-warren-expects-senate-inquiry-into-nvidia-s-china-chip-sales
   headline: Warren expects Senate inquiry into Nvidia's China chip sales
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8023
-- slug: 2026-12-03-john-kennedy-prepares-export-control-questions-for-nvidia-ceo-jensen-huang
-  headline: John Kennedy prepares export-control questions for Nvidia CEO Jensen Huang
+  strength: 0.8036
+- slug: 2026-12-03-nvidia-ceo-jensen-huang-tells-senate-ai-chips-likely-smuggled-into-china
+  headline: Nvidia CEO Jensen Huang tells Senate AI chips likely smuggled into China
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.7889
-- slug: 2026-12-03-huang-says-china-wants-access-to-the-most-sophisticated-ai-chips
-  headline: Huang says China wants access to the most sophisticated AI chips
+  strength: 0.7964
+- slug: 2026-12-03-huang-tells-senators-he-never-reported-affair-to-federal-government
+  headline: Huang tells senators he never reported affair to federal government
   publish_date: '2026-12-03'
-  relation: related
-  strength: 0.782
-- slug: 2026-12-02-wyden-and-warren-demand-nvidia-explain-revenue-reporting-change
-  headline: Wyden and Warren demand Nvidia explain revenue-reporting change
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.7885
-- slug: 2026-11-29-hassett-minimizes-possible-nvidia-chip-security-risk-before-hearings
-  headline: Hassett minimizes possible Nvidia chip security risk before hearings
-  publish_date: '2026-11-29'
-  relation: related
-  strength: 0.8085
-- slug: 2026-12-02-huang-urges-faster-u-s-ai-as-nvidia-counsel-faces-house-questions
-  headline: Huang urges faster U.S. AI as Nvidia counsel faces House questions
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.7832
-- slug: 2026-12-02-nvidia-counsel-teter-finishes-house-interview-rubio-renews-call-for-chip-inquiry
-  headline: Nvidia counsel Teter finishes House interview; Rubio renews call for chip inquiry
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.7827
-- slug: 2026-12-01-justice-department-investigates-megaspeed-and-another-company-tied-to-alice-huan
-  headline: Justice Department investigates Megaspeed and another company tied to Alice Huang
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.7849
-- slug: 2026-11-29-jensen-huang-set-to-face-house-and-senate-scrutiny-over-alice-huang
-  headline: Jensen Huang set to face House and Senate scrutiny over Alice Huang
-  publish_date: '2026-11-29'
   relation: related
   strength: 0.7955
-- slug: 2026-12-02-senate-panel-schedules-closed-door-lutnick-interview-over-nvidia-exports
-  headline: Senate panel schedules closed-door Lutnick interview over Nvidia exports
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.7737
-- slug: 2026-11-30-jack-reed-calls-for-nvidia-records-over-huang-s-reinstatement
-  headline: Jack Reed calls for Nvidia records over Huang's reinstatement
-  publish_date: '2026-11-30'
-  relation: related
-  strength: 0.7795
-- slug: 2026-11-24-republican-senators-say-they-won-t-pull-punches-at-jensen-huang-s-hearing
-  headline: Republican senators say they won't pull punches at Jensen Huang's hearing
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.7929
-- slug: 2026-11-23-congress-questions-nvidia-after-jensen-huang-s-reinstatement
-  headline: Congress questions Nvidia after Jensen Huang's reinstatement
-  publish_date: '2026-11-23'
-  relation: related
-  strength: 0.7973
 image:
   url: /articles/2026-12-03-ricketts-challenges-huang-s-credibility-and-urges-nvidia-board-subpoena.png
-  alt: "Illustration accompanying article: Ricketts challenges Huang’s credibility and urges Nvidia board subpoena"
+  alt: 'Illustration accompanying article: Ricketts challenges Huang’s credibility
+    and urges Nvidia board subpoena'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Ricketts challenges Huang’s credibility and urges Nvidia board subpoena
 
 **Subtype:** fact
