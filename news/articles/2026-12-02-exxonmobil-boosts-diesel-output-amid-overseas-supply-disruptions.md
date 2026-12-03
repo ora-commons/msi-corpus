@@ -60,7 +60,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - The Wall Street Journal
   outlet_classes:
@@ -239,3 +239,10 @@ President Trump has called for Big Oil to build more refineries to help ease fue
 **Publication date:** 2026-12-02
 **Title:** See How Exxon Is Revamping Its Biggest Refinery to Make More Diesel
 **URL:** https://www.wsj.com/business/energy-oil/see-how-exxon-is-revamping-its-biggest-refinery-to-make-more-diesel-e273a214
+
+### src_late_15af3c7a8f8a07e2 — The Wall Street Journal, national_daily, Tier 1, originating
+**Author:** Mark R. Long
+**Publication date:** 2026-12-03
+**Title:** Exxon Dials Up Diesel Production
+**URL:** https://www.wsj.com/logistics-report/exxon-dials-up-diesel-production-bdf4b053
+**Added after publication:** true
