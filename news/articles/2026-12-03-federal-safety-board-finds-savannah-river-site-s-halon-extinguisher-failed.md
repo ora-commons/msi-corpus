@@ -183,6 +183,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-03-safety-board-findings-leave-savannah-river-fire-causes-unresolved'
 ---
 ## Federal safety board finds Savannah River Site's halon extinguisher failed
 
@@ -226,3 +228,8 @@ The Defense Nuclear Facilities Safety Board conducts independent investigations 
 **Publication date:** 2026-12-03
 **Title:** Fire at Savannah River federal nuclear lab was worse due to failed suppression system
 **URL:** https://apnews.com/article/savannah-river-site-nuclear-lab-fire-e2decd6846692625fb73f52acf1697cc
+
+---
+
+<!-- analysis-link:2026-12-03-safety-board-findings-leave-savannah-river-fire-causes-unresolved -->
+**Going deeper:** [Read MSI's analysis of Savannah River Site fire causes →](/analyses/2026-12-03-safety-board-findings-leave-savannah-river-fire-causes-unresolved)

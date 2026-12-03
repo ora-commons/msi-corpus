@@ -219,6 +219,8 @@ image:
   disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
   ai_model: "openrouter:meta/muse-image"
   ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+analyses:
+- '2026-12-02-nato-frames-turn-vessel-strikes-into-a-test-of-containment-and-preemption'
 ---
 ## NATO allies divide over Ukraine's strikes on Russian vessels
 
@@ -263,3 +265,8 @@ MSI previously reported that [Russia-linked drone incursions, sabotage and cyber
 **Publication date:** 2026-12-02
 **Title:** NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders
 **URL:** https://www.wsj.com/world/europe/nato-split-on-countering-russian-hybrid-attacks-as-war-creeps-toward-its-borders-bbc1f1dc
+
+---
+
+<!-- analysis-link:2026-12-02-nato-frames-turn-vessel-strikes-into-a-test-of-containment-and-preemption -->
+**Going deeper:** [Read MSI's analysis of NATO's rules for hybrid conflict →](/analyses/2026-12-02-nato-frames-turn-vessel-strikes-into-a-test-of-containment-and-preemption)

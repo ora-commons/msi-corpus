@@ -170,6 +170,8 @@ related_stories:
   publish_date: '2026-11-16'
   relation: related
   strength: 0.6536
+analyses:
+- '2026-12-02-santa-cruz-s-right-of-way-advantage-enables-approved-coastal-retreat'
 ---
 ## Santa Cruz plans to move West Cliff Drive Road inland as the bluff erodes
 
@@ -213,3 +215,8 @@ Moving the road and bike path will cost the city about $2 million, Crossley said
 **Publication date:** 2026-12-02
 **Title:** Scenic California coastal road to be pushed inland before it’s swallowed by rising Pacific
 **URL:** https://www.theguardian.com/us-news/2026/dec/02/california-coastal-road-santa-cruz-pacific
+
+---
+
+<!-- analysis-link:2026-12-02-santa-cruz-s-right-of-way-advantage-enables-approved-coastal-retreat -->
+**Going deeper:** [Read MSI's analysis of Santa Cruz’s managed retreat →](/analyses/2026-12-02-santa-cruz-s-right-of-way-advantage-enables-approved-coastal-retreat)
