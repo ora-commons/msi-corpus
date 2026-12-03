@@ -68,7 +68,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -257,3 +257,10 @@ The Associated Press said its climate and environmental coverage receives financ
 **Publication date:** 2026-12-02
 **Title:** El Niño, climate change combine to make 'crazy' November abnormally warm
 **URL:** https://apnews.com/article/november-heat-climate-change-warming-el-nino-f5329672cbf8c7b881f7ec31d4137597
+
+### src_late_bde9c6ca58e8a3df — Associated Press, wire, Tier 1, originating
+**Author:** Seth Borenstein, Associated Press
+**Publication date:** 2026-12-02
+**Title:** 'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s
+**URL:** https://www.pbs.org/newshour/science/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s
+**Added after publication:** true

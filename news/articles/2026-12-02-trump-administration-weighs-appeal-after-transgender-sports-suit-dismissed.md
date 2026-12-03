@@ -2,8 +2,22 @@
 headline: Trump administration weighs appeal after transgender sports suit dismissed
 secondary_headline: Judge found Maine lacked clear notice of federal funding conditions
 publish_date: '2026-12-02'
-lede: Associate Attorney General Stanley E. Woodward, Jr., who oversees civil matters for the Justice Department, posted on X that the Trump administration is weighing whether to appeal a federal judge’s dismissal of its lawsuit seeking to force Maine to comply with executive orders barring transgender student athletes from girls’ and women’s sports. U.S. District Judge Stacey Neumann of the District of Maine dismissed the lawsuit on Wednesday, writing that Maine did not receive “clear and unambiguous notice” that accepting federal funding meant it “was required to ensure Maine schools exclude transgender girls from girls’ athletics.”
-nut_graf: The appeal decision remains pending, and Neumann’s dismissal rested on a notice finding, ending the administration’s case against Maine while leaving the broader dispute over the executive orders unresolved. That dispute began in the early days of President Donald Trump’s second term, when he signed the orders and threatened to withhold educational funding from the state if it did not comply. At a White House meeting of governors in February 2025, Maine Gov. Janet Mills, a Democrat, told Trump “we’ll see you in court,” and the administration accused Maine of violating Title IX and sued in April of that year.
+lede: Associate Attorney General Stanley E. Woodward, Jr., who oversees civil matters
+  for the Justice Department, posted on X that the Trump administration is weighing
+  whether to appeal a federal judge’s dismissal of its lawsuit seeking to force Maine
+  to comply with executive orders barring transgender student athletes from girls’
+  and women’s sports. U.S. District Judge Stacey Neumann of the District of Maine
+  dismissed the lawsuit on Wednesday, writing that Maine did not receive “clear and
+  unambiguous notice” that accepting federal funding meant it “was required to ensure
+  Maine schools exclude transgender girls from girls’ athletics.”
+nut_graf: The appeal decision remains pending, and Neumann’s dismissal rested on a
+  notice finding, ending the administration’s case against Maine while leaving the
+  broader dispute over the executive orders unresolved. That dispute began in the
+  early days of President Donald Trump’s second term, when he signed the orders and
+  threatened to withhold educational funding from the state if it did not comply.
+  At a White House meeting of governors in February 2025, Maine Gov. Janet Mills,
+  a Democrat, told Trump “we’ll see you in court,” and the administration accused
+  Maine of violating Title IX and sued in April of that year.
 primary_entities:
 - Stanley E. Woodward, Jr.
 - Stacey Neumann
@@ -41,7 +55,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -143,104 +158,45 @@ related_stories:
   headline: Federal court rejects DOJ challenge to Maine transgender sports policies
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8394
+  strength: 0.8393
 - slug: 2026-11-08-four-states-pass-ballot-initiatives-that-would-bar-transgender-girls-from-school
-  headline: Four states pass ballot initiatives that would bar transgender girls from school sports
+  headline: Four states pass ballot initiatives that would bar transgender girls from
+    school sports
   publish_date: '2026-11-08'
   relation: related
-  strength: 0.7385
+  strength: 0.7383
 - slug: 2026-10-24-colorado-and-washington-put-transgender-sports-bans-before-voters
   headline: Colorado and Washington put transgender sports bans before voters
   publish_date: '2026-10-24'
   relation: related
-  strength: 0.6912
+  strength: 0.6908
 - slug: 2026-10-22-trump-administration-drops-appeal-of-student-loan-forgiveness-ruling
   headline: Trump administration drops appeal of student loan forgiveness ruling
   publish_date: '2026-10-22'
   relation: related
-  strength: 0.676
+  strength: 0.6757
 - slug: 2026-10-21-supreme-court-rejects-bid-to-end-gender-affirming-care-in-federal-prisons
   headline: Supreme Court rejects bid to end gender-affirming care in federal prisons
   publish_date: '2026-10-21'
   relation: related
-  strength: 0.6718
+  strength: 0.6714
 - slug: 2026-09-28-education-department-finalizes-repeal-of-title-ix-lgbtq-protections
   headline: Education Department finalizes repeal of Title IX LGBTQ protections
   publish_date: '2026-09-28'
   relation: related
-  strength: 0.7143
+  strength: 0.7133
 - slug: 2026-09-29-judge-dismisses-title-ix-lawsuit-against-ncaa-over-transgender-athlete-policy
-  headline: Judge dismisses Title IX lawsuit against NCAA over transgender athlete policy
+  headline: Judge dismisses Title IX lawsuit against NCAA over transgender athlete
+    policy
   publish_date: '2026-09-29'
   relation: related
-  strength: 0.7088
+  strength: 0.7084
 - slug: 2026-09-29-trump-administration-reverts-title-ix-rules-to-2020-framework
   headline: Trump administration reverts Title IX rules to 2020 framework
   publish_date: '2026-09-29'
   relation: related
-  strength: 0.6955
-- slug: 2026-09-28-trump-administration-appeals-transgender-inmate-care-ruling-to-supreme-court
-  headline: Trump administration appeals transgender inmate care ruling to Supreme Court
-  publish_date: '2026-09-28'
-  relation: related
-  strength: 0.6861
-- slug: 2026-07-10-two-transgender-teens-withdraw-new-hampshire-sports-lawsuit
-  headline: Two transgender teens withdraw New Hampshire sports lawsuit
-  publish_date: '2026-07-10'
-  relation: related
-  strength: 0.7841
-- slug: 2026-07-01-supreme-court-upholds-state-bans-on-transgender-athletes-in-6-3-ruling
-  headline: Supreme Court upholds state bans on transgender athletes in 6-3 ruling
-  publish_date: '2026-07-01'
-  relation: related
-  strength: 0.7702
-- slug: 2026-03-31-trump-justice-department-sues-minnesota-over-transgender-athletes-in-girls-sport
-  headline: Trump Justice Department sues Minnesota over transgender athletes in girls sports
-  publish_date: '2026-03-31'
-  relation: related
-  strength: 0.783
-- slug: 2026-08-28-trump-administration-asks-supreme-court-to-allow-pentagon-transgender-troop-ban
-  headline: Trump administration asks Supreme Court to allow Pentagon transgender troop ban
-  publish_date: '2026-08-28'
-  relation: related
-  strength: 0.6748
-- slug: 2026-05-26-maine-secretary-of-state-removes-transgender-sports-ballot-measure-over-insuffic
-  headline: Maine secretary of state removes transgender sports ballot measure over insufficient signatures
-  publish_date: '2026-05-26'
-  relation: related
-  strength: 0.7402
-- slug: 2026-08-14-appeals-court-clears-way-for-doj-subpoena-of-transgender-care-provider
-  headline: Appeals court clears way for DOJ subpoena of transgender care provider
-  publish_date: '2026-08-14'
-  relation: related
-  strength: 0.6851
-- slug: 2026-01-29-trump-administration-says-san-jose-state-violated-title-ix-over-transgender-athl
-  headline: Trump administration says San Jose State violated Title IX over transgender athlete
-  publish_date: '2026-01-29'
-  relation: related
-  strength: 0.7421
-- slug: 2026-01-13-supreme-court-appears-set-to-uphold-state-bans-on-transgender-athletes
-  headline: Supreme Court appears set to uphold state bans on transgender athletes
-  publish_date: '2026-01-13'
-  relation: related
-  strength: 0.7381
-- slug: 2026-05-27-maine-secretary-of-state-removes-transgender-sports-referendum-from-november-bal
-  headline: Maine secretary of state removes transgender sports referendum from November ballot
-  publish_date: '2026-05-27'
-  relation: related
-  strength: 0.7145
-- slug: 2026-04-07-trump-administration-ends-agreements-protecting-transgender-students
-  headline: Trump administration ends agreements protecting transgender students
-  publish_date: '2026-04-07'
-  relation: related
-  strength: 0.7152
-- slug: 2026-06-02-federal-appeals-court-blocks-trump-from-expelling-transgender-troops
-  headline: Federal appeals court blocks Trump from expelling transgender troops
-  publish_date: '2026-06-02'
-  relation: related
-  strength: 0.6955
+  strength: 0.6949
 ---
-
 ## Trump administration weighs appeal after transgender sports suit dismissed
 
 **Subtype:** fact

@@ -2,8 +2,18 @@
 headline: CNN, MS Now and Politico seek broader presidential media access
 secondary_headline: Judge may defer until a parallel Associated Press appeal is decided
 publish_date: '2026-12-02'
-lede: On December 2, 2026, lawyers for CNN, MS Now and Politico asked District Judge Timothy J Kelly to block further restrictions on their access to presidential spaces. The outlets want another preliminary injunction restoring their reporters to the Oval Office, Air Force One and other presidential areas after the White House imposed a ban citing inaccurate reporting. Kelly did not rule on Wednesday and said he would determine whether an appellate decision in a closely related Associated Press case would bind him.
-nut_graf: The dispute concerns the limits on White House press access and the news organizations' role providing press-pool coverage for the wider media. CNN has performed pool duty but has not covered the president from the Oval Office or Air Force One on days when access was restricted. Kelly must decide whether to grant another injunction or wait for a pending appeal in a closely related Associated Press case.
+lede: On December 2, 2026, lawyers for CNN, MS Now and Politico asked District Judge
+  Timothy J Kelly to block further restrictions on their access to presidential spaces.
+  The outlets want another preliminary injunction restoring their reporters to the
+  Oval Office, Air Force One and other presidential areas after the White House imposed
+  a ban citing inaccurate reporting. Kelly did not rule on Wednesday and said he would
+  determine whether an appellate decision in a closely related Associated Press case
+  would bind him.
+nut_graf: The dispute concerns the limits on White House press access and the news
+  organizations' role providing press-pool coverage for the wider media. CNN has performed
+  pool duty but has not covered the president from the Oval Office or Air Force One
+  on days when access was restricted. Kelly must decide whether to grant another injunction
+  or wait for a pending appeal in a closely related Associated Press case.
 primary_entities:
 - CNN
 - MS Now
@@ -48,7 +58,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -150,17 +161,17 @@ related_stories:
   headline: CNN, MSNOW and Politico seek permanent order restoring White House access
   publish_date: '2026-10-29'
   relation: related
-  strength: 0.8688
+  strength: 0.8683
 - slug: 2026-10-14-judge-blocks-trump-from-enforcing-white-house-press-ban-on-three-outlets
   headline: Judge blocks Trump from enforcing White House press ban on three outlets
   publish_date: '2026-10-14'
   relation: related
-  strength: 0.8465
+  strength: 0.8463
 - slug: 2026-09-29-three-news-outlets-ask-court-to-extend-block-on-white-house-press-ban
   headline: Three news outlets ask court to extend block on White House press ban
   publish_date: '2026-09-29'
   relation: related
-  strength: 0.8538
+  strength: 0.8539
 - slug: 2026-10-08-judge-extends-press-reprieve-for-cnn-ms-now-politico-through-tuesday
   headline: Judge extends press reprieve for CNN, MS Now, Politico through Tuesday
   publish_date: '2026-10-08'
@@ -170,84 +181,23 @@ related_stories:
   headline: CNN, MS NOW and Politico ask judge to restore White House press credentials
   publish_date: '2026-09-23'
   relation: related
-  strength: 0.8569
+  strength: 0.8563
 - slug: 2026-09-23-judge-appears-inclined-to-restore-cnn-ms-now-politico-press-passes
   headline: Judge appears inclined to restore CNN, MS NOW, Politico press passes
   publish_date: '2026-09-23'
   relation: related
-  strength: 0.8558
+  strength: 0.8556
 - slug: 2026-09-27-blanche-white-house-press-access-is-a-privilege-not-a-right
   headline: 'Blanche: White House press access is ''a privilege, not a right'''
   publish_date: '2026-09-27'
   relation: related
-  strength: 0.8368
+  strength: 0.8378
 - slug: 2026-09-24-judge-orders-white-house-to-restore-cnn-ms-now-politico-press-passes
   headline: Judge orders White House to restore CNN, MS Now, Politico press passes
   publish_date: '2026-09-24'
   relation: related
-  strength: 0.8421
-- slug: 2026-09-24-white-house-admits-three-reporters-after-initial-court-order-denial
-  headline: White House admits three reporters after initial court-order denial
-  publish_date: '2026-09-24'
-  relation: related
-  strength: 0.8402
-- slug: 2026-09-24-federal-judge-restores-white-house-press-access-for-three-outlets
-  headline: Federal judge restores White House press access for three outlets
-  publish_date: '2026-09-24'
-  relation: related
-  strength: 0.8277
-- slug: 2026-09-23-doj-tells-court-white-house-press-access-is-a-privilege-not-a-right
-  headline: DoJ tells court White House press access is a privilege, not a right
-  publish_date: '2026-09-23'
-  relation: related
-  strength: 0.823
-- slug: 2026-09-23-doj-filing-cites-cnn-east-wing-story-politico-iran-report-in-press-ban-defense
-  headline: DOJ filing cites CNN East Wing story, Politico Iran report in press ban defense
-  publish_date: '2026-09-23'
-  relation: related
-  strength: 0.8212
-- slug: 2026-09-23-doj-argues-white-house-press-access-is-a-privilege-not-a-right
-  headline: DOJ argues White House press access is 'a privilege—not a right'
-  publish_date: '2026-09-23'
-  relation: related
-  strength: 0.8195
-- slug: 2026-09-21-cnn-ms-now-and-politico-sue-trump-over-white-house-reporter-ban
-  headline: CNN, MS NOW and Politico sue Trump over White House reporter ban
-  publish_date: '2026-09-21'
-  relation: related
-  strength: 0.8225
-- slug: 2026-09-24-white-house-bars-cnn-ms-now-and-politico-reporters-after-court-order
-  headline: White House bars CNN, MS NOW and Politico reporters after court order
-  publish_date: '2026-09-24'
-  relation: related
-  strength: 0.8013
-- slug: 2026-09-24-boutrous-says-tro-vindicates-press-freedom-due-process-rule-of-law
-  headline: Boutrous says TRO vindicates press freedom, due process, rule of law
-  publish_date: '2026-09-24'
-  relation: related
-  strength: 0.7975
-- slug: 2026-09-24-judge-skeptical-of-national-security-rationale-in-white-house-press-ban
-  headline: Judge skeptical of national security rationale in White House press ban
-  publish_date: '2026-09-24'
-  relation: related
-  strength: 0.797
-- slug: 2026-09-26-white-house-drops-cnn-from-air-force-one-for-trump-s-tennessee-trip
-  headline: White House drops CNN from Air Force One for Trump's Tennessee trip
-  publish_date: '2026-09-26'
-  relation: related
-  strength: 0.7902
-- slug: 2026-09-23-justice-department-accuses-banned-outlets-of-false-reporting-in-court-filing
-  headline: Justice Department accuses banned outlets of false reporting in court filing
-  publish_date: '2026-09-23'
-  relation: related
-  strength: 0.7944
-- slug: 2026-09-21-three-news-outlets-sue-trump-to-restore-white-house-press-credentials
-  headline: Three news outlets sue Trump to restore White House press credentials
-  publish_date: '2026-09-21'
-  relation: related
-  strength: 0.7938
+  strength: 0.8423
 ---
-
 ## CNN, MS Now and Politico seek broader presidential media access
 
 **Subtype:** fact
