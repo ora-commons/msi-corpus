@@ -1,9 +1,19 @@
 ---
 headline: Southern California assesses storm damage after floods and mudslides
-secondary_headline: More than 200 people rescued as crews search for missing Ventura County man
+secondary_headline: More than 200 people rescued as crews search for missing Ventura
+  County man
 publish_date: '2026-12-02'
-lede: Southern California authorities are assessing widespread damage after a powerful storm flooded streets, triggered mudslides and forced dramatic rescues across Los Angeles, Ventura and Orange counties. PBS News reported that at least 200 people have been rescued and that crews were still searching for a missing 72-year-old man in Ventura County whom authorities presumed dead. Cleanup was under way as the storm passed, though some danger remained.
-nut_graf: The damage assessment spans submerged vehicles in Thousand Oaks, halted roads and stranded drivers in Malibu, and safety concerns for the nearly 49,000 unhoused people in Los Angeles County. Crews were still searching for one missing man in Ventura County, and the report said further wet weather could follow in the months ahead.
+lede: Southern California authorities are assessing widespread damage after a powerful
+  storm flooded streets, triggered mudslides and forced dramatic rescues across Los
+  Angeles, Ventura and Orange counties. PBS News reported that at least 200 people
+  have been rescued and that crews were still searching for a missing 72-year-old
+  man in Ventura County whom authorities presumed dead. Cleanup was under way as the
+  storm passed, though some danger remained.
+nut_graf: The damage assessment spans submerged vehicles in Thousand Oaks, halted
+  roads and stranded drivers in Malibu, and safety concerns for the nearly 49,000
+  unhoused people in Los Angeles County. Crews were still searching for one missing
+  man in Ventura County, and the report said further wet weather could follow in the
+  months ahead.
 primary_entities:
 - Southern California
 - Los Angeles County
@@ -58,7 +68,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -162,111 +173,56 @@ related_stories:
   relation: related
   strength: 0.8183
 - slug: 2026-12-02-southern-california-may-see-lighter-rain-thursday-flood-channels-stay-dangerous
-  headline: Southern California may see lighter rain Thursday; flood channels stay dangerous
+  headline: Southern California may see lighter rain Thursday; flood channels stay
+    dangerous
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8076
+  strength: 0.8077
 - slug: 2026-12-01-storm-reaches-southern-california-threatening-flash-floods-and-mudslides
   headline: Storm reaches Southern California, threatening flash floods and mudslides
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7681
+  strength: 0.7683
 - slug: 2026-12-02-crews-rescue-people-across-los-angeles-ventura-and-orange-counties
   headline: Crews rescue people across Los Angeles, Ventura and Orange counties
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.7485
+  strength: 0.7487
 - slug: 2026-11-30-powerful-storm-threatens-los-angeles-flooding-and-mudslides
   headline: Powerful storm threatens Los Angeles flooding and mudslides
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.7405
+  strength: 0.7408
 - slug: 2026-12-01-los-angeles-storm-leaves-unhoused-residents-with-few-shelter-options
   headline: Los Angeles storm leaves unhoused residents with few shelter options
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7135
+  strength: 0.7136
 - slug: 2026-12-01-storm-floods-los-angeles-streets-rescuers-hoist-people-to-safety
   headline: Storm floods Los Angeles streets, rescuers hoist people to safety
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7132
+  strength: 0.7134
 - slug: 2026-12-01-los-angeles-begins-evacuating-215-high-risk-properties-before-powerful-storm
-  headline: Los Angeles begins evacuating 215 high-risk properties before powerful storm
+  headline: Los Angeles begins evacuating 215 high-risk properties before powerful
+    storm
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.711
-- slug: 2026-11-30-los-angeles-orders-burn-scar-evacuations-ahead-of-flash-flood-threat
-  headline: Los Angeles orders burn-scar evacuations ahead of flash-flood threat
-  publish_date: '2026-11-30'
-  relation: related
-  strength: 0.691
-- slug: 2026-11-12-colorado-governor-seeks-fast-track-disaster-declaration-after-southwest-floods
-  headline: Colorado governor seeks fast-track disaster declaration after Southwest floods
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.6607
-- slug: 2026-11-03-floodwaters-recede-across-southwest-as-residents-begin-cleanup
-  headline: Floodwaters recede across Southwest as residents begin cleanup
-  publish_date: '2026-11-03'
-  relation: related
-  strength: 0.6829
-- slug: 2026-11-06-colorado-man-faces-200-000-in-uninsured-flood-losses-as-evacuees-return-home
-  headline: Colorado man faces $200,000 in uninsured flood losses as evacuees return home
-  publish_date: '2026-11-06'
-  relation: related
-  strength: 0.6557
-- slug: 2026-10-25-new-mexico-crews-search-evacuated-neighborhoods-for-flood-hazards
-  headline: New Mexico crews search evacuated neighborhoods for flood hazards
-  publish_date: '2026-10-25'
-  relation: related
-  strength: 0.6795
-- slug: 2026-10-25-four-corners-region-braces-for-more-storms-amid-flood-cleanup
-  headline: Four Corners region braces for more storms amid flood cleanup
-  publish_date: '2026-10-25'
-  relation: related
-  strength: 0.6781
-- slug: 2026-10-23-flooding-in-four-corners-prompts-rooftop-rescues-and-evacuations
-  headline: Flooding in Four Corners prompts rooftop rescues and evacuations
-  publish_date: '2026-10-23'
-  relation: related
-  strength: 0.6583
-- slug: 2026-10-16-southern-california-brush-fires-force-evacuations-as-more-than-150-000-lose-powe
-  headline: Southern California brush fires force evacuations as more than 150,000 lose power
-  publish_date: '2026-10-16'
-  relation: related
-  strength: 0.671
-- slug: 2025-12-29-southern-california-braces-for-more-rain-flooding-and-mudslides
-  headline: Southern California braces for more rain, flooding and mudslides
-  publish_date: '2025-12-29'
-  relation: related
-  strength: 0.7418
-- slug: 2026-01-04-more-storms-forecast-for-california-as-flood-cleanup-continues-after-king-tide-s
-  headline: More storms forecast for California as flood cleanup continues after King Tide surge
-  publish_date: '2026-01-04'
-  relation: related
-  strength: 0.7184
-- slug: 2026-07-15-heavy-rains-drench-south-texas-flood-rescues-top-two-dozen
-  headline: Heavy rains drench South Texas, flood rescues top two dozen
-  publish_date: '2026-07-15'
-  relation: related
-  strength: 0.6685
-- slug: 2026-07-12-helicopters-airlift-200-campers-as-missouri-flood-kills-1
-  headline: Helicopters airlift 200 campers as Missouri flood kills 1
-  publish_date: '2026-07-12'
-  relation: related
-  strength: 0.6553
+  strength: 0.7111
 image:
   url: /articles/2026-12-02-southern-california-assesses-storm-damage-after-floods-and-mudslides.png
-  alt: "Illustration accompanying article: Southern California assesses storm damage after floods and mudslides"
+  alt: 'Illustration accompanying article: Southern California assesses storm damage
+    after floods and mudslides'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Southern California assesses storm damage after floods and mudslides
 
 **Subtype:** fact

@@ -2,8 +2,21 @@
 headline: Proposed research-only ultraprocessed-food definition draws criticism
 secondary_headline: Definition would have no immediate effect but could support restrictions
 publish_date: '2026-12-02'
-lede: The proposed Health and Human Services definition of ultraprocessed food is limited to research for now, and nutritionist Marion Nestle calls that scope a delaying tactic. Packaged-food representatives said federal officials must address scientific gaps and show how the definition would improve public health, while public-health advocates have long called for warning labels, taxes or other restrictions. The definition would not immediately change American diets, which are packed with saturated fats, sodium and sugar, but could lay groundwork for government restrictions and be leveraged in lawsuits. California became the first state to legally define ultraprocessed food last year, while San Francisco filed a first-of-a-kind lawsuit against 11 manufacturers alleging that ultraprocessed products contributed to chronic conditions.
-nut_graf: The research-only proposal could nevertheless lay groundwork for later government restrictions and be leveraged in lawsuits, while the separate school-meal proposal could raise refrigeration, preparation and purchasing costs. School nutrition directors said their programs already face financial strain from rising food and labor costs and federal SNAP cuts.
+lede: The proposed Health and Human Services definition of ultraprocessed food is
+  limited to research for now, and nutritionist Marion Nestle calls that scope a delaying
+  tactic. Packaged-food representatives said federal officials must address scientific
+  gaps and show how the definition would improve public health, while public-health
+  advocates have long called for warning labels, taxes or other restrictions. The
+  definition would not immediately change American diets, which are packed with saturated
+  fats, sodium and sugar, but could lay groundwork for government restrictions and
+  be leveraged in lawsuits. California became the first state to legally define ultraprocessed
+  food last year, while San Francisco filed a first-of-a-kind lawsuit against 11 manufacturers
+  alleging that ultraprocessed products contributed to chronic conditions.
+nut_graf: The research-only proposal could nevertheless lay groundwork for later government
+  restrictions and be leveraged in lawsuits, while the separate school-meal proposal
+  could raise refrigeration, preparation and purchasing costs. School nutrition directors
+  said their programs already face financial strain from rising food and labor costs
+  and federal SNAP cuts.
 primary_entities:
 - Robert F. Kennedy Jr.
 - Brooke Rollins
@@ -59,7 +72,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -158,116 +172,62 @@ cross_article_links:
 draft: false
 related_stories:
 - slug: 2026-12-02-federal-agencies-propose-school-meal-rules-with-more-protein-less-added-sugar
-  headline: Federal agencies propose school meal rules with more protein, less added sugar
+  headline: Federal agencies propose school meal rules with more protein, less added
+    sugar
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.7656
+  strength: 0.7677
 - slug: 2026-12-02-research-links-ultraprocessed-foods-to-health-risks-but-stops-short-of-proof
-  headline: Research links ultraprocessed foods to health risks but stops short of proof
+  headline: Research links ultraprocessed foods to health risks but stops short of
+    proof
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.7353
+  strength: 0.7365
 - slug: 2026-11-25-white-house-revives-ultraprocessed-food-definition-covering-about-60-of-supply
-  headline: White House revives ultraprocessed food definition covering about 60% of supply
+  headline: White House revives ultraprocessed food definition covering about 60%
+    of supply
   publish_date: '2026-11-25'
   relation: related
-  strength: 0.7732
+  strength: 0.7752
 - slug: 2026-12-01-trump-administration-plans-school-meal-rules-with-less-sugar-more-protein
   headline: Trump administration plans school meal rules with less sugar, more protein
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.6996
-- slug: 2026-11-19-federal-proposal-targets-eight-vitamins-and-minerals-in-infant-formula
-  headline: Federal proposal targets eight vitamins and minerals in infant formula
-  publish_date: '2026-11-19'
-  relation: related
-  strength: 0.6512
+  strength: 0.7011
 - slug: 2026-10-22-white-house-has-not-released-kennedy-s-april-ultraprocessed-food-definition
   headline: White House has not released Kennedy's April ultraprocessed food definition
   publish_date: '2026-10-22'
   relation: related
-  strength: 0.7132
+  strength: 0.7155
 - slug: 2026-09-29-white-house-resistance-stalls-kennedy-s-ultraprocessed-food-push
   headline: White House resistance stalls Kennedy's ultraprocessed food push
   publish_date: '2026-09-29'
   relation: related
-  strength: 0.7756
-- slug: 2026-11-01-trump-administration-delivers-mixed-results-on-maha-promises
-  headline: Trump administration delivers mixed results on MAHA promises
-  publish_date: '2026-11-01'
-  relation: related
-  strength: 0.6577
+  strength: 0.7761
 - slug: 2026-10-28-most-fda-scientists-reportedly-oppose-hhs-plan-to-ease-peptide-access
   headline: Most FDA scientists reportedly oppose HHS plan to ease peptide access
   publish_date: '2026-10-28'
   relation: related
-  strength: 0.6737
-- slug: 2026-10-28-hhs-policy-directs-fda-to-limit-enforcement-on-specialty-peptide-pharmacies
-  headline: HHS policy directs FDA to limit enforcement on specialty peptide pharmacies
-  publish_date: '2026-10-28'
+  strength: 0.6742
+- slug: 2026-11-01-trump-administration-delivers-mixed-results-on-maha-promises
+  headline: Trump administration delivers mixed results on MAHA promises
+  publish_date: '2026-11-01'
   relation: related
-  strength: 0.6583
-- slug: 2026-10-10-fda-proposes-allowing-some-chemicals-into-food-without-safety-review
-  headline: FDA proposes allowing some chemicals into food without safety review
-  publish_date: '2026-10-10'
-  relation: related
-  strength: 0.7095
-- slug: 2026-08-10-fda-proposes-mandatory-notice-for-new-food-ingredients
-  headline: FDA proposes mandatory notice for new food ingredients
-  publish_date: '2026-08-10'
-  relation: related
-  strength: 0.7677
-- slug: 2026-09-13-maha-food-agenda-shows-limits-as-outbreaks-cuts-mount
-  headline: MAHA food agenda shows limits as outbreaks, cuts mount
-  publish_date: '2026-09-13'
-  relation: related
-  strength: 0.6678
-- slug: 2026-01-08-ultraprocessed-foods-are-everywhere-experts-weigh-potential-risks
-  headline: Ultraprocessed foods are everywhere. Experts weigh potential risks
-  publish_date: '2026-01-08'
-  relation: related
-  strength: 0.7664
-- slug: 2026-08-28-trump-picks-overton-to-lead-fda-amid-record-foodborne-outbreaks
-  headline: Trump picks Overton to lead FDA amid record foodborne outbreaks
-  publish_date: '2026-08-28'
-  relation: related
-  strength: 0.6547
-- slug: 2026-01-07-trump-administration-issues-dietary-guidelines-urging-whole-foods-less-sugar
-  headline: Trump administration issues dietary guidelines urging whole foods, less sugar
-  publish_date: '2026-01-07'
-  relation: related
-  strength: 0.7337
-- slug: 2026-06-05-affordability-crisis-jams-up-rfk-jr-s-food-agenda
-  headline: Affordability Crisis Jams Up RFK Jr.’s Food Agenda
-  publish_date: '2026-06-05'
-  relation: related
-  strength: 0.6992
-- slug: 2026-01-01-trump-officials-eye-limits-on-sugary-drinks-and-candy-in-snap-benefits
-  headline: Trump officials eye limits on sugary drinks and candy in SNAP benefits
-  publish_date: '2026-01-01'
-  relation: related
-  strength: 0.7045
-- slug: 2026-05-08-fda-announces-plan-to-phase-out-synthetic-dyes-but-rulemaking-has-stalled
-  headline: FDA announces plan to phase out synthetic dyes, but rulemaking has stalled
-  publish_date: '2026-05-08'
-  relation: related
-  strength: 0.6787
-- slug: 2026-01-03-trump-officials-seek-to-bar-junk-food-from-snap-but-rules-are-hard
-  headline: Trump officials seek to bar junk food from SNAP, but rules are hard
-  publish_date: '2026-01-03'
-  relation: related
-  strength: 0.6869
+  strength: 0.6574
 image:
   url: /articles/2026-12-02-proposed-research-only-ultraprocessed-food-definition-draws-criticism.png
-  alt: "Illustration accompanying article: Proposed research-only ultraprocessed-food definition draws criticism"
+  alt: 'Illustration accompanying article: Proposed research-only ultraprocessed-food
+    definition draws criticism'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Proposed research-only ultraprocessed-food definition draws criticism
 
 **Subtype:** fact

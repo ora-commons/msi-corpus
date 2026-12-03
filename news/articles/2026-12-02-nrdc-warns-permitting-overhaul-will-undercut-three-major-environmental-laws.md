@@ -2,8 +2,18 @@
 headline: NRDC warns permitting overhaul will undercut three major environmental laws
 secondary_headline: Trump is expected to sign BAAJA after final congressional passage
 publish_date: '2026-12-02'
-lede: Congress gave final passage to the Bipartisan American Affordability and Jobs Act, a sweeping overhaul of the federal permitting process for major energy and infrastructure projects. The measure is headed to President Donald Trump's desk, and PBS News host William Brangham said Trump was expected to sign it into law the next day. NRDC executive director Christy Goldfuss warned that the legislation would undercut three major federal environmental laws.
-nut_graf: The dispute turns on whether faster approval for pipelines, data centers, renewable projects and transmission lines justifies reducing state and tribal influence under the Clean Water Act and preventing project suspensions during environmental reviews. Goldfuss said NRDC's concern is that BAAJA could lock in more fossil-fuel development and increase climate emissions, while supporters say it would remove delays affecting major construction.
+lede: Congress gave final passage to the Bipartisan American Affordability and Jobs
+  Act, a sweeping overhaul of the federal permitting process for major energy and
+  infrastructure projects. The measure is headed to President Donald Trump's desk,
+  and PBS News host William Brangham said Trump was expected to sign it into law the
+  next day. NRDC executive director Christy Goldfuss warned that the legislation would
+  undercut three major federal environmental laws.
+nut_graf: The dispute turns on whether faster approval for pipelines, data centers,
+  renewable projects and transmission lines justifies reducing state and tribal influence
+  under the Clean Water Act and preventing project suspensions during environmental
+  reviews. Goldfuss said NRDC's concern is that BAAJA could lock in more fossil-fuel
+  development and increase climate emissions, while supporters say it would remove
+  delays affecting major construction.
 primary_entities:
 - Bipartisan American Affordability and Jobs Act
 - NRDC
@@ -48,7 +58,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -150,104 +161,44 @@ related_stories:
   headline: House sends bipartisan energy permitting overhaul to Trump
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.8056
+  strength: 0.8083
 - slug: 2026-11-28-trump-says-he-supports-baaja-amid-uncertain-house-vote-and-new-year-deadline
   headline: Trump says he supports BAAJA amid uncertain House vote and new-year deadline
   publish_date: '2026-11-28'
   relation: related
-  strength: 0.8049
+  strength: 0.8077
 - slug: 2026-12-01-baaja-vote-splits-republicans-as-46-democrats-break-with-leadership
   headline: Baaja vote splits Republicans as 46 Democrats break with leadership
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.783
+  strength: 0.7809
+- slug: 2026-12-01-jane-flegal-says-federal-permitting-system-already-tilts-toward-fossil-fuels
+  headline: Jane Flegal says federal permitting system already tilts toward fossil
+    fuels
+  publish_date: '2026-12-01'
+  relation: related
+  strength: 0.7732
 - slug: 2026-12-01-api-calls-bill-historic-as-nrdc-warns-of-fossil-fuel-lock-in
   headline: API calls bill historic as NRDC warns of fossil-fuel lock-in
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7708
-- slug: 2026-12-01-jane-flegal-says-federal-permitting-system-already-tilts-toward-fossil-fuels
-  headline: Jane Flegal says federal permitting system already tilts toward fossil fuels
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.7687
+  strength: 0.7726
 - slug: 2026-12-02-rep-jim-himes-backs-permitting-overhaul-splitting-connecticut-s-delegation
   headline: Rep. Jim Himes backs permitting overhaul, splitting Connecticut's delegation
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.7582
+  strength: 0.7589
 - slug: 2026-12-01-capito-credits-trump-for-moderating-opposition-to-offshore-wind
   headline: Capito credits Trump for moderating opposition to offshore wind
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7629
+  strength: 0.7656
 - slug: 2026-11-24-climate-scientists-urge-house-members-to-reject-baaja-permitting-bill
   headline: Climate scientists urge House members to reject Baaja permitting bill
   publish_date: '2026-11-24'
   relation: related
-  strength: 0.8091
-- slug: 2026-11-30-permitting-bill-heads-to-the-house-with-environmental-safeguards-contested
-  headline: Permitting bill heads to the House with environmental safeguards contested
-  publish_date: '2026-11-30'
-  relation: related
-  strength: 0.7634
-- slug: 2026-11-30-gas-projects-gain-ground-in-the-us-power-connection-queue
-  headline: Gas projects gain ground in the US power connection queue
-  publish_date: '2026-11-30'
-  relation: related
-  strength: 0.7377
-- slug: 2026-12-01-four-new-mexico-democrats-oppose-heinrich-s-permitting-overhaul
-  headline: Four New Mexico Democrats oppose Heinrich's permitting overhaul
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.7195
-- slug: 2026-11-26-senate-passes-permitting-bill-that-would-alter-clean-water-safeguards
-  headline: Senate passes permitting bill that would alter clean-water safeguards
-  publish_date: '2026-11-26'
-  relation: related
-  strength: 0.7401
-- slug: 2026-11-26-hundreds-of-groups-oppose-permitting-bill-ahead-of-january-3-adjournment
-  headline: Hundreds of groups oppose permitting bill ahead of January 3 adjournment
-  publish_date: '2026-11-26'
-  relation: related
-  strength: 0.7341
-- slug: 2026-11-24-vermont-stakeholders-split-over-federal-permitting-overhaul
-  headline: Vermont stakeholders split over federal permitting overhaul
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.7349
-- slug: 2026-11-18-baaja-advances-in-senate-as-colorado-environmental-groups-urge-rejection
-  headline: BAAJA advances in Senate as Colorado environmental groups urge rejection
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.7548
-- slug: 2026-11-16-al-gore-urges-lawmakers-to-rethink-baaja-permitting-bill
-  headline: Al Gore urges lawmakers to rethink Baaja permitting bill
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.7539
-- slug: 2026-11-20-new-mexico-democrats-split-over-senate-permitting-bill
-  headline: New Mexico Democrats split over Senate permitting bill
-  publish_date: '2026-11-20'
-  relation: related
-  strength: 0.7217
-- slug: 2026-11-20-senate-passes-permitting-overhaul-bill-moves-to-house
-  headline: Senate passes permitting overhaul; bill moves to House
-  publish_date: '2026-11-20'
-  relation: related
-  strength: 0.7206
-- slug: 2026-11-17-tribal-leaders-challenge-senate-permitting-bill-over-public-land-protections
-  headline: Tribal leaders challenge Senate permitting bill over public-land protections
-  publish_date: '2026-11-17'
-  relation: related
-  strength: 0.7374
-- slug: 2026-11-20-senate-moves-toward-vote-on-energy-bill-with-data-center-cost-rules
-  headline: Senate moves toward vote on energy bill with data-center cost rules
-  publish_date: '2026-11-20'
-  relation: related
-  strength: 0.7121
+  strength: 0.8098
 ---
-
 ## NRDC warns permitting overhaul will undercut three major environmental laws
 
 **Subtype:** fact
