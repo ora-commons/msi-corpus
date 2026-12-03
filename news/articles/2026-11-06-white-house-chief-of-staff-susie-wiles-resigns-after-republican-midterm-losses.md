@@ -37,7 +37,8 @@ topic_tags:
 - election
 - politics
 - government
-storyline_nexus: []
+storyline_nexus:
+- trump-administration-fallout-from-the-midterms
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -213,6 +214,7 @@ related_stories:
   relation: related
   strength: 0.654
 ---
+
 ## White House chief of staff Susie Wiles resigns after Republican midterm losses
 
 **Subtype:** fact

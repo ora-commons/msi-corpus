@@ -36,6 +36,7 @@ topic_tags:
 - crime, law and justice
 storyline_nexus:
 - justice-department-actions-against-trump-critics
+- trump-administration-fallout-from-the-midterms
 storyline_continuity:
   decision: direct
   selected_prior_ids:
@@ -204,6 +205,7 @@ related_stories:
   relation: related
   strength: 0.7257
 ---
+
 ## US attorney leading 'grand conspiracy' probe into Trump rivals resigns
 
 **Subtype:** fact
