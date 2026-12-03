@@ -35,7 +35,8 @@ primary_themes:
 - wildlife monitoring
 topic_tags:
 - environment
-storyline_nexus: []
+storyline_nexus:
+- wallis-annenberg-wildlife-crossing
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -195,6 +196,7 @@ image:
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
 ---
+
 ## Wallis Annenberg wildlife crossing opens over U.S. 101
 
 **Subtype:** fact

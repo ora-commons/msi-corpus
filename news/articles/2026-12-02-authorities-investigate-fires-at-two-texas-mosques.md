@@ -1,9 +1,18 @@
 ---
 headline: Authorities investigate fires at two Texas mosques
-secondary_headline: Council on American-Islamic Relations offers $20,000 reward for information about the fires
+secondary_headline: Council on American-Islamic Relations offers $20,000 reward for
+  information about the fires
 publish_date: '2026-12-02'
-lede: Authorities are investigating fires at two mosques in Hidalgo County, Texas, one of which was destroyed and the other damaged, the Council on American-Islamic Relations said Wednesday. The Tuesday-morning fires occurred about 17 miles (27 kilometers) apart along the southern border with Mexico; no one was inside either building and no injuries were reported, officials said. Authorities had not announced a cause.
-nut_graf: The cause of the fires remains unknown as federal authorities investigate with assistance from ATF. CAIR has offered a reward and released surveillance footage while saying other U.S. mosques have been targeted by vandalism or threats; mosque leaders say the community has continued to express support.
+lede: Authorities are investigating fires at two mosques in Hidalgo County, Texas,
+  one of which was destroyed and the other damaged, the Council on American-Islamic
+  Relations said Wednesday. The Tuesday-morning fires occurred about 17 miles (27
+  kilometers) apart along the southern border with Mexico; no one was inside either
+  building and no injuries were reported, officials said. Authorities had not announced
+  a cause.
+nut_graf: The cause of the fires remains unknown as federal authorities investigate
+  with assistance from ATF. CAIR has offered a reward and released surveillance footage
+  while saying other U.S. mosques have been targeted by vandalism or threats; mosque
+  leaders say the community has continued to express support.
 primary_entities:
 - Alkhair Islamic Society of the Rio Grande Valley
 - Rio Grande Valley Islamic Center
@@ -48,7 +57,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -145,109 +155,8 @@ cross_article_links:
   strength: 0.5709
   confidence: medium
 draft: false
-related_stories:
-- slug: 2026-11-10-columbus-police-investigate-hazing-after-fire-injures-two-ohio-state-students
-  headline: Columbus police investigate hazing after fire injures two Ohio State students
-  publish_date: '2026-11-10'
-  relation: related
-  strength: 0.5711
-- slug: 2026-09-23-texas-rangers-pursue-manslaughter-case-in-camp-mystic-flood-deaths
-  headline: Texas Rangers pursue manslaughter case in Camp Mystic flood deaths
-  publish_date: '2026-09-23'
-  relation: related
-  strength: 0.5697
-- slug: 2026-08-25-texas-wildfire-balloons-past-78-square-miles-forcing-evacuations
-  headline: Texas wildfire balloons past 78 square miles, forcing evacuations
-  publish_date: '2026-08-25'
-  relation: related
-  strength: 0.6005
-- slug: 2026-08-22-cincinnati-muslim-community-seeks-security-after-third-center-break-in
-  headline: Cincinnati Muslim community seeks security after third center break-in
-  publish_date: '2026-08-22'
-  relation: related
-  strength: 0.5789
-- slug: 2026-06-29-muslims-in-texas-describe-harassment-they-link-to-republican-officials-rhetoric
-  headline: Muslims in Texas describe harassment they link to Republican officials' rhetoric
-  publish_date: '2026-06-29'
-  relation: related
-  strength: 0.607
-- slug: 2026-07-28-utah-woman-arrested-for-setting-fire-to-church-a-day-before-her-wedding
-  headline: Utah woman arrested for setting fire to church a day before her wedding
-  publish_date: '2026-07-28'
-  relation: related
-  strength: 0.5681
-- slug: 2026-06-26-mistrial-declared-in-palisades-fire-arson-case-after-jury-deadlocks
-  headline: Mistrial declared in Palisades Fire arson case after jury deadlocks
-  publish_date: '2026-06-26'
-  relation: related
-  strength: 0.5846
-- slug: 2026-05-19-teens-kill-3-at-san-diego-mosque-fbi-probes-white-supremacist-writings
-  headline: Teens kill 3 at San Diego mosque; FBI probes white-supremacist writings
-  publish_date: '2026-05-19'
-  relation: related
-  strength: 0.5965
-- slug: 2026-01-11-arson-suspect-arrested-after-fire-damages-historic-mississippi-synagogue
-  headline: Arson suspect arrested after fire damages historic Mississippi synagogue
-  publish_date: '2026-01-11'
-  relation: related
-  strength: 0.6
-- slug: 2026-05-21-teen-attackers-kill-3-at-san-diego-mosque-fbi-probes-hate-writings
-  headline: Teen attackers kill 3 at San Diego mosque; FBI probes hate writings
-  publish_date: '2026-05-21'
-  relation: related
-  strength: 0.584
-- slug: 2026-04-22-fire-erupts-after-explosion-at-texas-oil-and-gas-well-site-in-etoile
-  headline: Fire erupts after explosion at Texas oil and gas well site in Etoile
-  publish_date: '2026-04-22'
-  relation: related
-  strength: 0.5871
-- slug: 2026-05-20-teen-attackers-kill-3-men-in-san-diego-mosque-security-guard-helped-thwart-harm
-  headline: Teen attackers kill 3 men in San Diego mosque; security guard helped thwart harm
-  publish_date: '2026-05-20'
-  relation: related
-  strength: 0.5802
-- slug: 2026-05-19-teen-shooters-kill-3-at-san-diego-mosque-then-themselves
-  headline: Teen shooters kill 3 at San Diego mosque, then themselves
-  publish_date: '2026-05-19'
-  relation: related
-  strength: 0.5791
-- slug: 2026-05-18-shooting-at-san-diego-mosque-kills-3-both-teenage-shooters-are-dead
-  headline: Shooting at San Diego mosque kills 3; both teenage shooters are dead
-  publish_date: '2026-05-18'
-  relation: related
-  strength: 0.5775
-- slug: 2026-04-21-texas-well-site-explosion-sparks-fire-evacuations-no-injuries
-  headline: Texas Well Site Explosion Sparks Fire, Evacuations; No Injuries
-  publish_date: '2026-04-21'
-  relation: related
-  strength: 0.5818
-- slug: 2026-05-21-san-diego-mosque-attack-fbi-says-teens-met-online-left-hateful-writings
-  headline: 'San Diego mosque attack: FBI says teens met online, left hateful writings'
-  publish_date: '2026-05-21'
-  relation: related
-  strength: 0.5747
-- slug: 2026-04-01-zen-center-in-california-s-tassajara-mountains-burns-in-attic-blaze
-  headline: Zen center in California’s Tassajara Mountains burns in attic blaze
-  publish_date: '2026-04-01'
-  relation: related
-  strength: 0.5834
-- slug: 2026-05-19-fbi-says-san-diego-mosque-shooters-met-online-shared-white-supremacist-views
-  headline: FBI says San Diego mosque shooters met online, shared white supremacist views
-  publish_date: '2026-05-19'
-  relation: related
-  strength: 0.5726
-- slug: 2026-04-08-texas-investigating-complaints-against-camp-mystic-as-it-seeks-reopen
-  headline: Texas investigating complaints against Camp Mystic as it seeks reopen
-  publish_date: '2026-04-08'
-  relation: related
-  strength: 0.5803
-- slug: 2026-05-20-san-diego-mosque-shooters-met-online-fbi-says-victims-include-security-guard
-  headline: San Diego mosque shooters met online, FBI says; victims include security guard
-  publish_date: '2026-05-20'
-  relation: related
-  strength: 0.5685
+related_stories: []
 ---
-
 ## Authorities investigate fires at two Texas mosques
 
 **Subtype:** fact

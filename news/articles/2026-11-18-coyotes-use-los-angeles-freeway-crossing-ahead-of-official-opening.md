@@ -35,7 +35,8 @@ topic_tags:
 - conservation
 - environment
 - transport
-storyline_nexus: []
+storyline_nexus:
+- wallis-annenberg-wildlife-crossing
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -177,6 +178,7 @@ related_stories:
   relation: related
   strength: 0.6582
 ---
+
 ## Coyotes use Los Angeles freeway crossing ahead of official opening
 
 **Subtype:** fact

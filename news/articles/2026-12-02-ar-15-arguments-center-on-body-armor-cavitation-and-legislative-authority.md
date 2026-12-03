@@ -2,8 +2,25 @@
 headline: AR-15 arguments center on body armor, cavitation and legislative authority
 secondary_headline: Kagan's empirical-evidence question drew a “Yes” from Patterson
 publish_date: '2026-12-02'
-lede: On Wednesday, Supreme Court justices pressed both sides in arguments over bans on semi-automatic rifles such as the AR-15 in parts of Illinois and the state of Connecticut, asking about body armor, empirical evidence and legislative authority. Justice Ketanji Brown Jackson told the Trump administration's solicitor general, D. John Sauer, that permitting civilians to carry assault rifles despite risks to law enforcement was “pretty stunning”; Jackson had observed that AR-15s can “pierce [the] body armor” worn to protect law enforcement. Justice Elena Kagan asked whether no empirical evidence could justify state action; Peter Patterson replied “Yes,” because continued ownership meant the public had not disapproved of the weapons, and Justice Sonia Sotomayor rejected that appeal to ownership. Former Solicitor General Elizabeth Prelogar defended laws in 11 states by citing catastrophic wounds, long-range accuracy and the weapons' role in mass shootings, while Justice Neil Gorsuch cited history suggesting rifles and revolvers might once have appeared unusually lethal and Justices Clarence Thomas and Samuel Alito appeared to side with the advocates.
-nut_graf: Prelogar's defense of laws in 11 states rested on cavitation injuries, long-range accuracy and mass-shooting evidence, while Patterson's argument rested on common use and widespread ownership. Barrett's question about the Court's 2008 handgun ruling required Prelogar to explain why AR-15-style rifles differed from handguns under the earlier decision.
+lede: On Wednesday, Supreme Court justices pressed both sides in arguments over bans
+  on semi-automatic rifles such as the AR-15 in parts of Illinois and the state of
+  Connecticut, asking about body armor, empirical evidence and legislative authority.
+  Justice Ketanji Brown Jackson told the Trump administration's solicitor general,
+  D. John Sauer, that permitting civilians to carry assault rifles despite risks to
+  law enforcement was “pretty stunning”; Jackson had observed that AR-15s can “pierce
+  [the] body armor” worn to protect law enforcement. Justice Elena Kagan asked whether
+  no empirical evidence could justify state action; Peter Patterson replied “Yes,”
+  because continued ownership meant the public had not disapproved of the weapons,
+  and Justice Sonia Sotomayor rejected that appeal to ownership. Former Solicitor
+  General Elizabeth Prelogar defended laws in 11 states by citing catastrophic wounds,
+  long-range accuracy and the weapons' role in mass shootings, while Justice Neil
+  Gorsuch cited history suggesting rifles and revolvers might once have appeared unusually
+  lethal and Justices Clarence Thomas and Samuel Alito appeared to side with the advocates.
+nut_graf: Prelogar's defense of laws in 11 states rested on cavitation injuries, long-range
+  accuracy and mass-shooting evidence, while Patterson's argument rested on common
+  use and widespread ownership. Barrett's question about the Court's 2008 handgun
+  ruling required Prelogar to explain why AR-15-style rifles differed from handguns
+  under the earlier decision.
 primary_entities:
 - Supreme Court
 - AR-15
@@ -54,7 +71,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -153,116 +171,61 @@ cross_article_links:
 draft: false
 related_stories:
 - slug: 2026-12-02-sotomayor-says-an-ar-15-is-most-effective-for-the-number-of-people-it-can-kill
-  headline: Sotomayor says an AR-15 is most effective for the number of people it can kill
+  headline: Sotomayor says an AR-15 is most effective for the number of people it
+    can kill
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.82
+  strength: 0.8231
 - slug: 2026-12-02-supreme-court-justices-question-extending-second-amendment-rights-to-ar-15s
   headline: Supreme Court justices question extending Second Amendment rights to AR-15s
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8084
+  strength: 0.8032
 - slug: 2026-12-02-supreme-court-appears-divided-over-ar-15-bans
   headline: Supreme Court appears divided over AR-15 bans
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.7907
+  strength: 0.7919
 - slug: 2026-12-02-states-and-cities-maintain-assault-weapons-bans-after-2004-federal-expiration
   headline: States and cities maintain assault-weapons bans after 2004 federal expiration
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.7496
-- slug: 2026-11-27-supreme-court-to-hear-case-on-whether-the-second-amendment-protects-ar-15s
-  headline: Supreme Court to hear case on whether the Second Amendment protects AR-15s
-  publish_date: '2026-11-27'
-  relation: related
-  strength: 0.7703
+  strength: 0.7477
 - slug: 2026-12-02-supreme-court-gun-cases-weigh-ar-15-rights-against-mass-shooting-tolls
   headline: Supreme Court gun cases weigh AR-15 rights against mass-shooting tolls
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.7343
+  strength: 0.7344
+- slug: 2026-11-27-supreme-court-to-hear-case-on-whether-the-second-amendment-protects-ar-15s
+  headline: Supreme Court to hear case on whether the Second Amendment protects AR-15s
+  publish_date: '2026-11-27'
+  relation: related
+  strength: 0.7663
 - slug: 2026-11-28-trump-administration-calls-assault-weapons-bans-unconstitutional
   headline: Trump administration calls assault weapons bans unconstitutional
   publish_date: '2026-11-28'
   relation: related
-  strength: 0.7559
+  strength: 0.7567
 - slug: 2026-12-01-rhode-island-advocates-press-supreme-court-to-preserve-assault-weapons-ban
-  headline: Rhode Island advocates press Supreme Court to preserve assault weapons ban
+  headline: Rhode Island advocates press Supreme Court to preserve assault weapons
+    ban
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.728
-- slug: 2026-12-02-patterson-verrilli-split-over-national-standard-and-unusually-dangerous-rifles
-  headline: Patterson, Verrilli split over national standard and unusually dangerous rifles
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.7044
-- slug: 2026-12-01-hockley-urges-states-to-retain-ar-15-ban-authority
-  headline: Hockley urges states to retain AR-15 ban authority
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.7103
-- slug: 2026-12-02-maryland-officials-urge-supreme-court-to-preserve-assault-weapons-ban
-  headline: Maryland officials urge Supreme Court to preserve assault weapons ban
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.6981
-- slug: 2026-12-01-supreme-court-to-hear-case-on-state-assault-weapons-bans
-  headline: Supreme Court to hear case on state assault weapons bans
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.7008
-- slug: 2026-11-30-at-least-16-million-weapons-covered-by-expired-federal-ban-remain-in-circulation
-  headline: At least 16 million weapons covered by expired federal ban remain in circulation
-  publish_date: '2026-11-30'
-  relation: related
-  strength: 0.6575
-- slug: 2026-11-16-justices-reject-maryland-gun-carry-challenge-as-thomas-backs-narrower-case
-  headline: Justices reject Maryland gun-carry challenge as Thomas backs narrower case
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.6142
-- slug: 2026-10-29-relatives-of-sandy-hook-victims-ask-supreme-court-to-preserve-rifle-bans
-  headline: Relatives of Sandy Hook victims ask Supreme Court to preserve rifle bans
-  publish_date: '2026-10-29'
-  relation: related
-  strength: 0.6841
-- slug: 2026-06-30-supreme-court-to-review-state-bans-on-ar-15-style-rifles
-  headline: Supreme Court to review state bans on AR-15-style rifles
-  publish_date: '2026-06-30'
-  relation: related
-  strength: 0.7161
-- slug: 2026-07-17-3rd-circuit-voids-new-jersey-s-assault-weapons-ban
-  headline: 3rd Circuit voids New Jersey's assault-weapons ban
-  publish_date: '2026-07-17'
-  relation: related
-  strength: 0.6261
-- slug: 2026-07-08-california-public-college-police-own-military-grade-weapons-investigation-finds
-  headline: California public college police own military-grade weapons, investigation finds
-  publish_date: '2026-07-08'
-  relation: related
-  strength: 0.6151
-- slug: 2026-07-10-seventh-circuit-upholds-illinois-ban-on-semiautomatic-weapons
-  headline: Seventh Circuit upholds Illinois ban on semiautomatic weapons
-  publish_date: '2026-07-10'
-  relation: related
-  strength: 0.6136
-- slug: 2026-05-06-trump-administration-sues-denver-over-assault-weapons-ban
-  headline: Trump administration sues Denver over assault weapons ban
-  publish_date: '2026-05-06'
-  relation: related
-  strength: 0.6359
+  strength: 0.7274
 image:
   url: /articles/2026-12-02-ar-15-arguments-center-on-body-armor-cavitation-and-legislative-authority.png
-  alt: "Illustration accompanying article: AR-15 arguments center on body armor, cavitation and legislative authority"
+  alt: 'Illustration accompanying article: AR-15 arguments center on body armor, cavitation
+    and legislative authority'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## AR-15 arguments center on body armor, cavitation and legislative authority
 
 **Subtype:** fact

@@ -54,7 +54,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 2
+  count: 3
   outlets:
   - Associated Press
   - The Guardian
@@ -251,4 +251,11 @@ Tim Sullivan reported from Minneapolis.
 **Publication date:** 2026-12-03
 **Title:** Watchdog finds ICE training ‘ineffective’ after sharp cuts for hiring spree
 **URL:** https://www.theguardian.com/us-news/2026/dec/02/ice-watchdog-training-hiring
+**Added after publication:** true
+
+### src_late_7acc409552628430 — Associated Press, wire, Tier 1, originating
+**Author:** Tim Sullivan, Associated Press, Rebecca Santana, Associated Press
+**Publication date:** 2026-12-02
+**Title:** ICE 'weakened officer readiness' by sharply cutting training for hiring spree, watchdog finds
+**URL:** https://www.pbs.org/newshour/politics/ice-weakened-officer-readiness-by-sharply-cutting-training-for-hiring-spree-watchdog-finds
 **Added after publication:** true

@@ -1,9 +1,22 @@
 ---
 headline: Chip Roy urges wider stock trading restrictions for federal leaders
-secondary_headline: House proposal bars new purchases while allowing lawmakers to retain holdings
+secondary_headline: House proposal bars new purchases while allowing lawmakers to
+  retain holdings
 publish_date: '2026-12-02'
-lede: Rep. Chip Roy urged House Republican leaders on Dec. 2 to extend stock trading restrictions to the presidency, vice presidency and Supreme Court, saying equal rules were needed to restore trust. Lisa Desjardins reported that corruption in Washington was a top issue for voters in the midterms. A Republican leadership bill would bar lawmakers from purchasing new stocks but allow them to keep holdings they owned upon entering Congress; the measure hit a roadblock the previous day. Roy said lawmakers needed 2018 House votes, Senate passage and presidential approval for broader legislation with mandatory disclosure.
-nut_graf: The dispute centers on whether ethics rules should bar only new stock purchases or require covered officials and their families to divest existing holdings. Roy favors complete divestiture but said a narrower proposal could clear both chambers if it combined purchase bans, disclosure and coverage for all three branches. His push also raises the question of how far the rules should extend to the president, Supreme Court members and families without losing the votes needed for enactment.
+lede: Rep. Chip Roy urged House Republican leaders on Dec. 2 to extend stock trading
+  restrictions to the presidency, vice presidency and Supreme Court, saying equal
+  rules were needed to restore trust. Lisa Desjardins reported that corruption in
+  Washington was a top issue for voters in the midterms. A Republican leadership bill
+  would bar lawmakers from purchasing new stocks but allow them to keep holdings they
+  owned upon entering Congress; the measure hit a roadblock the previous day. Roy
+  said lawmakers needed 2018 House votes, Senate passage and presidential approval
+  for broader legislation with mandatory disclosure.
+nut_graf: The dispute centers on whether ethics rules should bar only new stock purchases
+  or require covered officials and their families to divest existing holdings. Roy
+  favors complete divestiture but said a narrower proposal could clear both chambers
+  if it combined purchase bans, disclosure and coverage for all three branches. His
+  push also raises the question of how far the rules should extend to the president,
+  Supreme Court members and families without losing the votes needed for enactment.
 primary_entities:
 - Chip Roy
 - Mike Johnson
@@ -45,7 +58,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -144,107 +158,49 @@ cross_article_links:
 draft: false
 related_stories:
 - slug: 2026-11-30-congress-agenda-combines-huang-testimony-funding-deadline-and-trading-proposals
-  headline: Congress agenda combines Huang testimony, funding deadline and trading proposals
+  headline: Congress agenda combines Huang testimony, funding deadline and trading
+    proposals
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.661
-- slug: 2026-12-01-hakeem-jeffries-lays-out-house-democrats-priorities-for-jan-3
-  headline: Hakeem Jeffries lays out House Democrats' priorities for Jan. 3
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.6352
-- slug: 2026-11-29-trump-s-disclosure-forms-show-more-than-600-million-from-crypto-coin
-  headline: Trump's disclosure forms show more than $600 million from crypto coin
-  publish_date: '2026-11-29'
-  relation: related
-  strength: 0.6469
-- slug: 2026-11-28-congress-prepares-nvidia-inquiry-republicans-plan-pressure-on-chip-rules
-  headline: Congress prepares Nvidia inquiry; Republicans plan pressure on chip rules
-  publish_date: '2026-11-28'
-  relation: related
-  strength: 0.6466
-- slug: 2026-11-22-jeffries-lays-out-affordability-healthcare-and-immigration-agenda
-  headline: Jeffries lays out affordability, healthcare and immigration agenda
-  publish_date: '2026-11-22'
-  relation: related
-  strength: 0.6405
+  strength: 0.6607
 - slug: 2026-11-11-white-house-letter-cites-incoming-democrats-remarks-before-oversight-fight
-  headline: White House letter cites incoming Democrats' remarks before oversight fight
+  headline: White House letter cites incoming Democrats' remarks before oversight
+    fight
   publish_date: '2026-11-11'
   relation: related
-  strength: 0.6822
+  strength: 0.6823
 - slug: 2026-11-05-about-half-of-voters-called-corruption-crucial-as-democrats-name-probe-targets
-  headline: About half of voters called corruption crucial as Democrats name probe targets
+  headline: About half of voters called corruption crucial as Democrats name probe
+    targets
   publish_date: '2026-11-05'
   relation: related
-  strength: 0.6862
-- slug: 2026-11-11-white-house-counsel-warns-democratic-probes-could-cross-into-criminality
-  headline: White House counsel warns Democratic probes could cross into criminality
-  publish_date: '2026-11-11'
-  relation: related
-  strength: 0.6492
+  strength: 0.687
 - slug: 2026-11-08-democratic-leaders-weigh-oversight-and-legislation-after-2026-midterms
   headline: Democratic leaders weigh oversight and legislation after 2026 midterms
   publish_date: '2026-11-08'
   relation: related
-  strength: 0.6593
-- slug: 2026-11-11-white-house-counsel-warns-garcia-that-investigation-threats-may-be-criminal
-  headline: Scharf letter warns unlawful subpoenas may warrant investigation on their own
-  publish_date: '2026-11-11'
-  relation: related
-  strength: 0.6344
+  strength: 0.6591
 - slug: 2026-11-03-a-democratic-congress-would-bring-broader-business-oversight
   headline: A Democratic Congress would bring broader business oversight
   publish_date: '2026-11-03'
   relation: related
-  strength: 0.6617
-- slug: 2026-11-04-house-democrats-detail-probes-into-trump-family-epstein-files-and-the-pentagon
-  headline: House Democrats detail probes into Trump family, Epstein files and the Pentagon
-  publish_date: '2026-11-04'
-  relation: related
-  strength: 0.6401
-- slug: 2026-11-04-democrats-ask-trump-officials-to-preserve-records-after-election-victories
-  headline: Democrats ask Trump officials to preserve records after election victories
-  publish_date: '2026-11-04'
-  relation: related
-  strength: 0.6384
-- slug: 2026-10-30-harris-poll-finds-corruption-second-only-to-cost-of-living-for-voters
-  headline: Harris poll finds corruption second only to cost of living for voters
-  publish_date: '2026-10-30'
-  relation: related
-  strength: 0.6461
+  strength: 0.6629
 - slug: 2026-09-30-senate-blocks-gop-bill-restricting-congressional-stock-trades
   headline: Senate blocks GOP bill restricting congressional stock trades
   publish_date: '2026-09-30'
   relation: related
-  strength: 0.7203
+  strength: 0.7204
 - slug: 2026-09-15-clarity-act-ethics-revisions-bar-officials-from-issuing-cryptocurrencies
   headline: Clarity Act ethics revisions bar officials from issuing cryptocurrencies
   publish_date: '2026-09-15'
   relation: related
-  strength: 0.6595
-- slug: 2026-09-22-trump-s-july-disclosure-shows-over-1-000-stock-trades-worth-up-to-270m
-  headline: Trump's July disclosure shows over 1,000 stock trades worth up to $270m
-  publish_date: '2026-09-22'
-  relation: related
-  strength: 0.637
-- slug: 2026-09-15-senate-republicans-push-back-on-trump-s-5-000-election-linked-payments
-  headline: Senate Republicans push back on Trump's $5,000 election-linked payments
-  publish_date: '2026-09-15'
-  relation: related
-  strength: 0.6408
+  strength: 0.66
 - slug: 2026-07-22-house-votes-to-bar-members-of-congress-from-purchasing-individual-stocks
   headline: House votes to bar members of Congress from purchasing individual stocks
   publish_date: '2026-07-22'
   relation: related
-  strength: 0.6954
-- slug: 2026-09-03-some-gop-lawmakers-publicly-warn-trump-centered-midterm-strategy-risks-defeat
-  headline: Some GOP lawmakers publicly warn Trump-centered midterm strategy risks defeat
-  publish_date: '2026-09-03'
-  relation: related
-  strength: 0.6345
+  strength: 0.6955
 ---
-
 ## Chip Roy urges wider stock trading restrictions for federal leaders
 
 **Subtype:** fact

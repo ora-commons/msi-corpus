@@ -2,8 +2,18 @@
 headline: Federal safety board finds Savannah River Site's halon extinguisher failed
 secondary_headline: Worker exposed to halon; tests found no radioactive contamination
 publish_date: '2026-12-03'
-lede: The Defense Nuclear Facilities Safety Board found that a halon extinguisher failed to extinguish a fire involving highly radioactive material at the Savannah River Site in South Carolina on Oct. 28. Emergency officials evacuated a wing and closed the site near Aiken for about four hours while responders extinguished the blaze and checked for radioactive contamination; tests found none. One worker exposed to the suppression agent experienced skin and eye irritation and temporary shortness of breath.
-nut_graf: The safety review concerns worker protection and emergency readiness at a federal site that manages nuclear waste and stores radioactive materials. The National Nuclear Security Administration says the public faced no risk, while the board documents worker exposure, an emergency-access problem and a much larger quantity of plutonium residue than workers had handled previously.
+lede: The Defense Nuclear Facilities Safety Board found that a halon extinguisher
+  failed to extinguish a fire involving highly radioactive material at the Savannah
+  River Site in South Carolina on Oct. 28. Emergency officials evacuated a wing and
+  closed the site near Aiken for about four hours while responders extinguished the
+  blaze and checked for radioactive contamination; tests found none. One worker exposed
+  to the suppression agent experienced skin and eye irritation and temporary shortness
+  of breath.
+nut_graf: The safety review concerns worker protection and emergency readiness at
+  a federal site that manages nuclear waste and stores radioactive materials. The
+  National Nuclear Security Administration says the public faced no risk, while the
+  board documents worker exposure, an emergency-access problem and a much larger quantity
+  of plutonium residue than workers had handled previously.
 primary_entities:
 - Savannah River Site
 - Defense Nuclear Facilities Safety Board
@@ -45,7 +55,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -147,113 +158,32 @@ related_stories:
   headline: Fire at Savannah River National Lab restricts traffic, air and rail service
   publish_date: '2026-10-29'
   relation: related
-  strength: 0.7993
-- slug: 2026-12-02-university-of-iowa-team-reports-no-lead-increase-after-iowa-army-detonation
-  headline: University of Iowa team reports no lead increase after Iowa Army detonation
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.6117
-- slug: 2026-11-26-epa-monitors-detect-no-lead-near-iowa-plant-after-detonation-testing-continues
-  headline: EPA monitors detect no lead near Iowa plant after detonation; testing continues
-  publish_date: '2026-11-26'
-  relation: related
-  strength: 0.6438
-- slug: 2026-11-28-epa-finds-no-lead-in-38-iowa-water-samples-after-army-detonation
-  headline: EPA finds no lead in 38 Iowa water samples after Army detonation
-  publish_date: '2026-11-28'
-  relation: related
-  strength: 0.6252
-- slug: 2026-11-27-army-detonates-iowa-lead-stockpile-as-lawyer-questions-safety-assurances
-  headline: Army detonates Iowa lead stockpile as lawyer questions safety assurances
-  publish_date: '2026-11-27'
-  relation: related
-  strength: 0.6289
-- slug: 2026-11-27-army-calls-iowa-lead-azide-detonation-a-success-as-notification-questions-persis
-  headline: Army calls Iowa lead azide detonation a success as notification questions persist
-  publish_date: '2026-11-27'
-  relation: related
-  strength: 0.6215
-- slug: 2026-11-25-u-s-army-destroys-iowa-lead-azide-stockpile-as-residents-question-safety
-  headline: U.S. Army destroys Iowa lead azide stockpile as residents question safety
-  publish_date: '2026-11-25'
-  relation: related
-  strength: 0.6212
+  strength: 0.7995
 - slug: 2026-10-29-nuclear-watchdogs-demand-accounting-after-savannah-river-lab-fire
   headline: Nuclear watchdogs demand accounting after Savannah River lab fire
   publish_date: '2026-10-29'
   relation: related
-  strength: 0.7487
-- slug: 2026-11-25-u-s-army-reports-no-lead-readings-above-0-0-so-far-after-iowa-blast
-  headline: U.S. Army reports no lead readings above 0.0 so far after Iowa blast
-  publish_date: '2026-11-25'
-  relation: related
-  strength: 0.6092
-- slug: 2026-11-25-u-s-army-prepares-to-detonate-degraded-lead-azide-stockpile-in-iowa
-  headline: U.S. Army prepares to detonate degraded lead azide stockpile in Iowa
-  publish_date: '2026-11-25'
-  relation: related
-  strength: 0.6061
-- slug: 2026-07-22-excessive-chemical-storage-and-corroded-sprinklers-caused-biolab-fire-csb-finds
-  headline: Excessive chemical storage and corroded sprinklers caused BioLab fire, CSB finds
-  publish_date: '2026-07-22'
-  relation: related
-  strength: 0.627
+  strength: 0.7486
 - slug: 2026-05-26-southern-calif-officials-lift-final-evacuation-orders-near-damaged-chemical-tank
-  headline: Southern Calif. officials lift final evacuation orders near damaged chemical tank
+  headline: Southern Calif. officials lift final evacuation orders near damaged chemical
+    tank
   publish_date: '2026-05-26'
   relation: related
-  strength: 0.651
-- slug: 2026-06-10-fbi-searches-garden-grove-aerospace-facility-after-chemical-tank-crisis
-  headline: FBI searches Garden Grove aerospace facility after chemical tank crisis
-  publish_date: '2026-06-10'
-  relation: related
-  strength: 0.639
-- slug: 2026-05-24-cracked-chemical-tank-triggers-evacuation-at-gkn-aerospace-in-california
-  headline: Cracked chemical tank triggers evacuation at GKN Aerospace in California
-  publish_date: '2026-05-24'
-  relation: related
-  strength: 0.631
-- slug: 2026-05-23-chemical-tank-heat-scare-prompts-evacuations-for-40-000-in-parts-of-orange-count
-  headline: Chemical tank heat scare prompts evacuations for 40,000 in parts of Orange County
-  publish_date: '2026-05-23'
-  relation: related
-  strength: 0.6303
-- slug: 2026-05-25-evacuations-near-damaged-chemical-tank-extend-into-holiday-weekend
-  headline: Evacuations near damaged chemical tank extend into holiday weekend
-  publish_date: '2026-05-25'
-  relation: related
-  strength: 0.6274
-- slug: 2026-05-25-officials-lift-evacuation-orders-for-some-residents-near-damaged-chemical-tank-i
-  headline: Officials lift evacuation orders for some residents near damaged chemical tank in Garden Grove
-  publish_date: '2026-05-25'
-  relation: related
-  strength: 0.6231
-- slug: 2026-05-23-evacuations-near-overheated-chemical-tank-extend-into-holiday-weekend
-  headline: Evacuations near overheated chemical tank extend into holiday weekend
-  publish_date: '2026-05-23'
-  relation: related
-  strength: 0.6236
-- slug: 2026-06-11-hazardous-materials-incident-triggers-pentagon-lockdown-evacuation
-  headline: Hazardous materials incident triggers Pentagon lockdown, evacuation
-  publish_date: '2026-06-11'
-  relation: related
-  strength: 0.6153
-- slug: 2026-05-24-garden-grove-chemical-tank-evacuation-partially-lifted-after-crack-relieves-pres
-  headline: Garden Grove chemical tank evacuation partially lifted after crack relieves pressure
-  publish_date: '2026-05-24'
-  relation: related
-  strength: 0.6212
+  strength: 0.6514
 image:
   url: /articles/2026-12-03-federal-safety-board-finds-savannah-river-site-s-halon-extinguisher-failed.png
-  alt: "Illustration accompanying article: Federal safety board finds Savannah River Site's halon extinguisher failed"
+  alt: 'Illustration accompanying article: Federal safety board finds Savannah River
+    Site''s halon extinguisher failed'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Federal safety board finds Savannah River Site's halon extinguisher failed
 
 **Subtype:** fact
