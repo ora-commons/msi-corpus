@@ -1,16 +1,9 @@
 ---
 headline: Beechcraft Baron crashes into Scurry home; fire crews douse blaze
-secondary_headline: FAA and NTSB investigate as injuries and people aboard remain
-  unknown
+secondary_headline: FAA and NTSB investigate as injuries and people aboard remain unknown
 publish_date: '2026-12-03'
-lede: A Beechcraft Baron crashed into a one-story house in Scurry, Texas, on Wednesday
-  and burst into flames, authorities said. Emergency crews responded shortly before
-  5 p.m. to the rural property; no information was available about injuries, and the
-  number of people aboard was unknown.
-nut_graf: The FAA and NTSB were investigating the crash while authorities still lacked
-  information about injuries and whether anyone was at the home. Scurry, a town of
-  fewer than 700 residents about 45 miles (72 kilometers) southeast of Dallas, is
-  where the plane struck the property.
+lede: A Beechcraft Baron crashed into a one-story house in Scurry, Texas, on Wednesday and burst into flames, authorities said. Emergency crews responded shortly before 5 p.m. to the rural property; no information was available about injuries, and the number of people aboard was unknown.
+nut_graf: The FAA and NTSB were investigating the crash while authorities still lacked information about injuries and whether anyone was at the home. Scurry, a town of fewer than 700 residents about 45 miles (72 kilometers) southeast of Dallas, is where the plane struck the property.
 primary_entities:
 - Scurry, Texas
 - Dallas
@@ -49,8 +42,7 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent
-  from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -147,7 +139,107 @@ cross_article_links:
   strength: 0.5622
   confidence: medium
 draft: false
-related_stories: []
+related_stories:
+- slug: 2026-11-02-anthony-blackmon-says-debris-hit-his-house-after-south-florida-jet-crash
+  headline: Anthony Blackmon says debris hit his house after South Florida jet crash
+  publish_date: '2026-11-02'
+  relation: related
+  strength: 0.6038
+- slug: 2026-11-04-ntsb-investigators-collect-learjet-wreckage-and-search-for-cockpit-recorder
+  headline: NTSB investigators collect Learjet wreckage and search for cockpit recorder
+  publish_date: '2026-11-04'
+  relation: related
+  strength: 0.5807
+- slug: 2026-11-02-storyful-verifies-crash-footage-authorities-move-residents-to-shelters
+  headline: Storyful verifies crash footage; authorities move residents to shelters
+  publish_date: '2026-11-02'
+  relation: related
+  strength: 0.573
+- slug: 2026-11-01-business-jet-crashes-in-palm-beach-county-killing-all-nine-aboard
+  headline: Business jet crashes in Palm Beach County, killing all nine aboard
+  publish_date: '2026-11-01'
+  relation: related
+  strength: 0.575
+- slug: 2026-09-29-skydivers-jump-from-plane-to-treat-wisconsin-crash-victims
+  headline: Skydivers jump from plane to treat Wisconsin crash victims
+  publish_date: '2026-09-29'
+  relation: related
+  strength: 0.597
+- slug: 2026-09-17-texas-air-national-guard-f-16-crashes-near-traverse-city-pilot-ejects-safely
+  headline: Texas Air National Guard F-16 crashes near Traverse City, pilot ejects safely
+  publish_date: '2026-09-17'
+  relation: related
+  strength: 0.5894
+- slug: 2026-09-16-nbc4-helicopter-crash-in-los-angeles-neighborhood-kills-at-least-three
+  headline: NBC4 helicopter crash in Los Angeles neighborhood kills at least three
+  publish_date: '2026-09-16'
+  relation: related
+  strength: 0.5878
+- slug: 2026-07-13-pilot-airlifted-after-small-helicopter-crash-near-larkspur
+  headline: Pilot airlifted after small helicopter crash near Larkspur
+  publish_date: '2026-07-13'
+  relation: related
+  strength: 0.6132
+- slug: 2026-07-10-both-engines-flamed-out-before-texas-highway-crash-ntsb-says
+  headline: Both engines flamed out before Texas highway crash, NTSB says
+  publish_date: '2026-07-10'
+  relation: related
+  strength: 0.6107
+- slug: 2026-05-16-ntsb-probes-what-caused-plane-crash-into-akron-home-that-killed-2
+  headline: NTSB probes what caused plane crash into Akron home that killed 2
+  publish_date: '2026-05-16'
+  relation: related
+  strength: 0.6328
+- slug: 2026-08-21-two-pilots-six-passengers-board-plane-before-it-crashes-near-cape-newenham
+  headline: Two pilots, six passengers board plane before it crashes near Cape Newenham
+  publish_date: '2026-08-21'
+  relation: related
+  strength: 0.5703
+- slug: 2026-08-14-fort-rucker-safety-team-probes-fatal-apache-crash-near-salado
+  headline: Fort Rucker safety team probes fatal Apache crash near Salado
+  publish_date: '2026-08-14'
+  relation: related
+  strength: 0.575
+- slug: 2026-08-07-two-firefighters-aboard-sikorsky-s-64-crash-in-central-utah
+  headline: Two firefighters aboard Sikorsky S-64 crash in central Utah
+  publish_date: '2026-08-07'
+  relation: related
+  strength: 0.5821
+- slug: 2026-07-06-ntsb-says-full-butler-skydiving-crash-report-months-away-after-ruling-out-engine
+  headline: NTSB says full Butler skydiving crash report months away after ruling out engine failure
+  publish_date: '2026-07-06'
+  relation: related
+  strength: 0.5931
+- slug: 2026-06-17-small-plane-crashes-on-texas-highway-killing-1
+  headline: Small plane crashes on Texas highway, killing 1
+  publish_date: '2026-06-17'
+  relation: related
+  strength: 0.6023
+- slug: 2026-05-16-two-pilots-killed-when-plane-crashes-into-akron-house-family-inside-uninjured
+  headline: Two pilots killed when plane crashes into Akron house; family inside uninjured
+  publish_date: '2026-05-16'
+  relation: related
+  strength: 0.6112
+- slug: 2026-06-21-three-killed-in-small-plane-crash-in-bowie-maryland
+  headline: Three killed in small plane crash in Bowie, Maryland
+  publish_date: '2026-06-21'
+  relation: related
+  strength: 0.5852
+- slug: 2026-05-15-two-dead-after-small-plane-crashes-into-akron-home
+  headline: Two dead after small plane crashes into Akron home
+  publish_date: '2026-05-15'
+  relation: related
+  strength: 0.5844
+- slug: 2026-05-16-texas-ntsb-report-says-plane-carrying-pickleball-players-broke-apart-midair
+  headline: Texas NTSB report says plane carrying pickleball players broke apart midair
+  publish_date: '2026-05-16'
+  relation: related
+  strength: 0.584
+- slug: 2026-05-15-2-dead-after-small-plane-crashes-into-ohio-home-officials-say
+  headline: 2 dead after small plane crashes into Ohio home, officials say
+  publish_date: '2026-05-15'
+  relation: related
+  strength: 0.5809
 ---
 ## Beechcraft Baron crashes into Scurry home; fire crews douse blaze
 
