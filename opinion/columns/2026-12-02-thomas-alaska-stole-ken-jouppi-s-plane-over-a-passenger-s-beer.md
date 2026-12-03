@@ -1,7 +1,8 @@
 ---
 headline: Alaska Stole Ken Jouppi’s Plane Over a Passenger’s Beer
 publish_date: '2026-12-02'
-lede: The State of Alaska stole Ken Jouppi’s plane and livelihood over a passenger’s beer.
+lede: The State of Alaska stole Ken Jouppi’s plane and livelihood over a passenger’s
+  beer.
 pen_name: thomas-reynolds
 primary_entities: []
 primary_themes: []
@@ -14,7 +15,8 @@ gdelt_event_ids: []
 consensus_floor_version: current
 publication_mindspec_version: thomas-reynolds-2026-06
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -31,7 +33,29 @@ figures_aggregate:
   sources: []
 cross_article_links: []
 draft: false
+image:
+  url: /cartoons/alaska-stole-ken-jouppis-plane-over-a-passengers-beer.png
+  alt: 'Editorial cartoon by Hector Rentier: Alaska Stole Ken Jouppi''s Plane Over
+    a Passenger''s Beer'
+  caption: One delivery of beer. One working airplane. The high court ruled the taking
+    mandatory.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-12-02T22:56:55-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: 'Square single panel, 1:1, heavy cross-hatch wood-engraving in the Nast-Daumier
+    manner: heavy black masses, carved white highlights, figure separated from ground
+    by outline weight, all in black and whi'
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-02-hector-paired-with-2026-12-02-thomas-alaska-stole-ken-jouppi-s-plane-over-a-passenger-s-beer
 ---
+
+![Editorial cartoon by Hector Rentier: Alaska Stole Ken Jouppi's Plane Over a Passenger's Beer](/cartoons/alaska-stole-ken-jouppis-plane-over-a-passengers-beer.png)
+*One delivery of beer. One working airplane. The high court ruled the taking mandatory.*
 
 The State of Alaska stole Ken Jouppi’s plane and livelihood over a passenger’s beer. Jouppi, an eighty-three-year-old bush pilot, made his living flying passengers back and forth among Alaska’s remote villages in a Cessna he branded “KenAir.” In 2012, state troopers stopped him after spotting beer in grocery bags he carried for a customer bound for Beaver. Some of Alaska’s villages prohibit alcohol sales. Jouppi said he did not know about the beer. A jury convicted him of a misdemeanor. A state judge sentenced him to three days in prison and imposed a $1,500 fine. The judge declined to order forfeiture. The Alaska Supreme Court later held that the law required it. The Supreme Court hears Jouppi’s case on Tuesday.
 

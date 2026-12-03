@@ -1,7 +1,8 @@
 ---
 headline: I turn the Nvidia subpoena into the biggest win in the history of wins
 publish_date: '2026-12-02'
-lede: So Tuesday, I watched my Commerce Secretary, Howard “Howie” Lutnick, become the Vanishing Secretary.
+lede: So Tuesday, I watched my Commerce Secretary, Howard “Howie” Lutnick, become
+  the Vanishing Secretary.
 pen_name: diklis-chump
 parody: true
 parody_subject: Donald J. Trump
@@ -48,7 +49,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -64,16 +66,34 @@ figures_aggregate:
   series_ids: []
   sources: []
 image:
-  url: /articles/2026-12-02-tim-scott-says-he-may-subpoena-howard-lutnick-over-jensen-huang-s-affair.png
-  alt: 'Illustration accompanying article: Tim Scott says he may subpoena Howard Lutnick over Jensen Huang''s affair'
+  url: /cartoons/i-turn-the-nvidia-subpoena-into-the-biggest-win-in-the.png
+  alt: 'Editorial cartoon by Hector Rentier: I turn the Nvidia subpoena into the biggest
+    win in the history of wins'
+  caption: Commerce gets the responsibility. Trump gets the credit, the stock, and
+    the win.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
   source: ai_generated
+  attached_at: '2026-12-02T23:00:02-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: Render a single square 1:1 panel in heavy Nast-style cross-hatch, with
+    dense black masses, carved white highlights, and no widescreen elements. Donald
+    Trump stands behind an immaculate executive podiu
+  license: https://creativecommons.org/publicdomain/zero/1.0/
 cross_article_links:
 - slug: 2026-12-02-tim-scott-says-he-may-subpoena-howard-lutnick-over-jensen-huang-s-affair
   relation: extends
   strength: 0.2751
   confidence: high
 draft: false
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-02-hector-paired-with-2026-12-02-diklis-chump-nvidia-lutnick-jensen-huang-congress-sub
 ---
+
+![Editorial cartoon by Hector Rentier: I turn the Nvidia subpoena into the biggest win in the history of wins](/cartoons/i-turn-the-nvidia-subpoena-into-the-biggest-win-in-the.png)
+*Commerce gets the responsibility. Trump gets the credit, the stock, and the win.*
 
 So Tuesday, I watched my Commerce Secretary, Howard “Howie” Lutnick, become the Vanishing Secretary. Nicholas Riccardi [reported for the Associated Press](https://apnews.com/article/nvidia-lutnick-jensen-huang-congress-subpoena-b198d4b37821cf50c874e6e0cdc87da9) that Senate Banking Committee Chairman Tim Scott said he was prepared to issue a subpoena compelling Lutnick to testify about Nvidia CEO Jensen Huang’s affair with Alice Huang, whose firm, Megaspeed, is alleged to have ties to the Chinese government. Howie had agreed to testify last week and then backed out, so Scott said he was calling Under Secretary of Commerce for Industry and Security Jeffrey Kessler instead, and Republican Sen. John Kennedy of Louisiana said he would support the subpoena. The same day, Huang spent hours behind closed doors before two House committees, and he was scheduled to appear before a Senate panel Dec. 10. This is not a minor scheduling wobble; it is the largest stage yet for a fight over Commerce’s knowledge, chip approvals, and the national-security risk I said was not there, with the administration’s handling drawing criticism from lawmakers in both parties.
 

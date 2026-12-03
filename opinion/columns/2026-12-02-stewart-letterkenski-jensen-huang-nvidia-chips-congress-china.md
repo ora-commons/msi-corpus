@@ -44,7 +44,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -65,7 +66,28 @@ cross_article_links:
   strength: 0.4006
   confidence: high
 draft: false
+image:
+  url: /cartoons/jensen-huang-sells-dependence-and-calls-it-national-security.png
+  alt: 'Editorial cartoon by Hector Rentier: Jensen Huang Sells Dependence and Calls
+    It National Security'
+  caption: National security was the sales pitch. Dependence was the product.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-12-02T22:27:44-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: 'Square 1:1 single-panel editorial cartoon rendered in heavy Nast-style
+    cross-hatch and wood engraving, with dense black masses, carved white highlights,
+    and one restrained sepia accent. Center frame: '
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-02-hector-paired-with-2026-12-02-stewart-letterkenski-jensen-huang-nvidia-chips-congress-china
 ---
+
+![Editorial cartoon by Hector Rentier: Jensen Huang Sells Dependence and Calls It National Security](/cartoons/jensen-huang-sells-dependence-and-calls-it-national-security.png)
+*National security was the sales pitch. Dependence was the product.*
 
 Jensen Huang sells addiction to China and calls it national security.
 
