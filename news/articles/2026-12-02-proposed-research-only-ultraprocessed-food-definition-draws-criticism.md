@@ -76,10 +76,12 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
+  - NPR
   outlet_classes:
+  - public_broadcaster
   - wire
   highest_reliability_tier: 1
   has_originating: true
@@ -279,3 +281,10 @@ MSI [previously reported](/articles/2026-06-05-affordability-crisis-jams-up-rfk-
 **Publication date:** 2026-12-02
 **Title:** Trump administration proposes new rules for school meals
 **URL:** https://apnews.com/article/school-lunch-ultraprocessed-foods-hhs-usda-0b0839c04319d1d9557c7a187768ed56
+
+### src_late_4f673169524aae6a — NPR, public_broadcaster, Tier 1, originating
+**Author:** The Associated Press
+**Publication date:** 2026-12-02
+**Title:** Trump administration proposes new school lunch rules and a definition of ultraprocessed food
+**URL:** https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food
+**Added after publication:** true
