@@ -29,7 +29,8 @@ primary_themes:
 - Economic exposure for hemp businesses
 topic_tags:
 - agriculture
-storyline_nexus: []
+storyline_nexus:
+- hemp-derived-thc-regulation
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -166,6 +167,7 @@ related_stories:
   relation: related
   strength: 0.7194
 ---
+
 ## Hemp bill would bar under-21 sales, add FDA seizure powers before Dec. 11 THC cap
 
 **Subtype:** fact

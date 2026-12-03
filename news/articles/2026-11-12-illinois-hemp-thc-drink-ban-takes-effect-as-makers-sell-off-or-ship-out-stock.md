@@ -33,7 +33,8 @@ primary_themes:
 - state and federal law
 topic_tags:
 - government
-storyline_nexus: []
+storyline_nexus:
+- hemp-derived-thc-regulation
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -164,6 +165,7 @@ related_stories:
   relation: related
   strength: 0.6848
 ---
+
 ## Illinois hemp THC drink ban takes effect as makers sell off or ship out stock
 
 **Subtype:** fact

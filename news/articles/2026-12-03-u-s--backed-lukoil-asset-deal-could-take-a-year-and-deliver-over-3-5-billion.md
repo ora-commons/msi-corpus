@@ -1,9 +1,19 @@
 ---
 headline: U.S.-backed Lukoil asset deal could take a year and deliver over $3.5 billion
-secondary_headline: One official says Treasury sanctions review will run before and after closing
+secondary_headline: One official says Treasury sanctions review will run before and
+  after closing
 publish_date: '2026-12-03'
-lede: A U.S.-backed consortium agreed last week to acquire Lukoil's international energy assets — oil fields, refineries and gas stations across 11 countries — in a deal that two senior government officials said could deliver more than $3.5 billion in revenue to the United States. The two senior government officials said closing could take up to a year because of the transaction's size and complexity. They also said the U.S. International Development Finance Corp. would hold a 17.5% stake.
-nut_graf: The structure places a U.S. government agency inside a consortium seeking the U.S. government's approval to buy assets from a sanctioned Russian company. Thomas Glynn Hanley of the Center for Strategic and International Studies called the arrangement unprecedented and said the economic impact would be felt most in places where the assets exist, including southeastern Europe.
+lede: A U.S.-backed consortium agreed last week to acquire Lukoil's international
+  energy assets — oil fields, refineries and gas stations across 11 countries — in
+  a deal that two senior government officials said could deliver more than $3.5 billion
+  in revenue to the United States. The two senior government officials said closing
+  could take up to a year because of the transaction's size and complexity. They also
+  said the U.S. International Development Finance Corp. would hold a 17.5% stake.
+nut_graf: The structure places a U.S. government agency inside a consortium seeking
+  the U.S. government's approval to buy assets from a sanctioned Russian company.
+  Thomas Glynn Hanley of the Center for Strategic and International Studies called
+  the arrangement unprecedented and said the economic impact would be felt most in
+  places where the assets exist, including southeastern Europe.
 primary_entities:
 - Lukoil
 - International Development Finance Corp.
@@ -43,7 +53,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -142,107 +153,22 @@ cross_article_links:
 draft: false
 related_stories:
 - slug: 2026-11-26-eldridge-led-consortium-agrees-to-acquire-lukoil-s-international-energy-assets
-  headline: Eldridge-led consortium agrees to acquire Lukoil's international energy assets
+  headline: Eldridge-led consortium agrees to acquire Lukoil's international energy
+    assets
   publish_date: '2026-11-26'
   relation: related
-  strength: 0.8094
+  strength: 0.8101
 - slug: 2026-11-25-boehly-led-consortium-agrees-to-buy-lukoil-s-international-energy-assets
   headline: Boehly-led consortium agrees to buy Lukoil's international energy assets
   publish_date: '2026-11-25'
   relation: related
-  strength: 0.767
-- slug: 2026-11-05-two-sanctioned-russian-diesel-tankers-divert-from-us-bound-routes
-  headline: Two sanctioned Russian diesel tankers divert from US-bound routes
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.6188
-- slug: 2026-11-02-kaz-resources-proposes-2-billion-u-s-listing-with-trump-sons-holding-stakes
-  headline: Kaz Resources proposes $2 billion U.S. listing with Trump sons holding stakes
-  publish_date: '2026-11-02'
-  relation: related
-  strength: 0.6165
-- slug: 2026-11-02-united-states-links-russian-gas-plan-via-ukraine-to-energy-ceasefire
-  headline: United States links Russian gas plan via Ukraine to energy ceasefire
-  publish_date: '2026-11-02'
-  relation: related
-  strength: 0.6115
-- slug: 2026-10-26-attacks-and-maintenance-outages-leave-nearly-12-of-global-refining-offline
-  headline: Attacks and maintenance outages leave nearly 12% of global refining offline
-  publish_date: '2026-10-26'
-  relation: related
-  strength: 0.6355
+  strength: 0.7675
 - slug: 2026-10-09-trump-says-us-reached-deal-with-putin-for-russian-diesel
   headline: Trump says US reached deal with Putin for Russian diesel
   publish_date: '2026-10-09'
   relation: related
-  strength: 0.6492
-- slug: 2026-10-16-analysts-say-trump-russia-diesel-volumes-too-small-to-ease-global-squeeze
-  headline: Analysts say Trump-Russia diesel volumes too small to ease global squeeze
-  publish_date: '2026-10-16'
-  relation: related
-  strength: 0.6167
-- slug: 2026-10-08-usmca-annual-review-reshapes-latin-america-s-nearshoring-outlook
-  headline: USMCA annual review reshapes Latin America's nearshoring outlook
-  publish_date: '2026-10-08'
-  relation: related
-  strength: 0.6126
-- slug: 2026-10-02-g7-to-coordinate-refinery-maintenance-as-diesel-supply-tightens
-  headline: G7 to coordinate refinery maintenance as diesel supply tightens
-  publish_date: '2026-10-02'
-  relation: related
-  strength: 0.6195
-- slug: 2026-09-21-u-s-proposes-10-billion-pact-fund-with-eight-middle-eastern-partners
-  headline: U.S. proposes $10 billion Pact fund with eight Middle Eastern partners
-  publish_date: '2026-09-21'
-  relation: related
-  strength: 0.6149
-- slug: 2026-09-17-announced-strategies-could-offset-70-of-hormuz-oil-dependency-by-2030
-  headline: Announced strategies could offset 70% of Hormuz oil dependency by 2030
-  publish_date: '2026-09-17'
-  relation: related
-  strength: 0.6108
-- slug: 2026-08-28-proposed-u-s-stake-in-17-venezuelan-fields-covers-90-billion-barrels
-  headline: Proposed U.S. stake in 17 Venezuelan fields covers 90 billion barrels
-  publish_date: '2026-08-28'
-  relation: related
-  strength: 0.6305
-- slug: 2026-08-18-oil-settles-higher-as-us-and-iran-both-claim-hormuz-control
-  headline: Oil settles higher as US and Iran both claim Hormuz control
-  publish_date: '2026-08-18'
-  relation: related
-  strength: 0.6092
-- slug: 2026-07-17-u-s-allocated-46-billion-for-critical-minerals-over-five-years-eight-times-eu-sp
-  headline: U.S. allocated $46 billion for critical minerals over five years, eight times EU spending, think tank finds
-  publish_date: '2026-07-17'
-  relation: related
-  strength: 0.63
-- slug: 2026-07-09-u-s-oil-stockpiles-stay-near-operational-limits-as-trump-ends-iran-ceasefire
-  headline: U.S. oil stockpiles stay near operational limits as Trump ends Iran ceasefire
-  publish_date: '2026-07-09'
-  relation: related
-  strength: 0.6193
-- slug: 2026-06-15-oil-executives-warn-of-severe-supply-crunch-as-u-s-depletes-reserve
-  headline: Oil executives warn of severe supply crunch as U.S. depletes reserve
-  publish_date: '2026-06-15'
-  relation: related
-  strength: 0.6218
-- slug: 2026-06-18-iran-to-boost-oil-revenue-by-over-60-billion-under-us-peace-deal
-  headline: Iran to boost oil revenue by over $60 billion under US peace deal
-  publish_date: '2026-06-18'
-  relation: related
-  strength: 0.6189
-- slug: 2026-06-21-us-sanctions-on-iran-fail-to-force-compliance-as-tehran-finds-workarounds
-  headline: US sanctions on Iran fail to force compliance as Tehran finds workarounds
-  publish_date: '2026-06-21'
-  relation: related
-  strength: 0.6136
-- slug: 2026-01-27-foreign-pledges-of-5-trillion-in-us-investment-face-skepticism
-  headline: Foreign pledges of $5 trillion in US investment face skepticism
-  publish_date: '2026-01-27'
-  relation: related
-  strength: 0.6296
+  strength: 0.6514
 ---
-
 ## U.S.-backed Lukoil asset deal could take a year and deliver over $3.5 billion
 
 **Subtype:** fact
