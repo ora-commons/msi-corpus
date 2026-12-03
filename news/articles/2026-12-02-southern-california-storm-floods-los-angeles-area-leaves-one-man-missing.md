@@ -232,6 +232,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-02-forecast-exceedance-exposes-warning-reach-and-shelter-capacity-constraints'
 ---
 ## Southern California storm floods Los Angeles area, leaves one man missing
 
@@ -281,3 +283,8 @@ As [MSI reported on December 1](/articles/2026-12-01-storm-reaches-southern-cali
 **Publication date:** 2026-12-02
 **Title:** Monster rainstorm leaves Los Angeles assessing damage after trail of flooding
 **URL:** https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage
+
+---
+
+<!-- analysis-link:2026-12-02-forecast-exceedance-exposes-warning-reach-and-shelter-capacity-constraints -->
+**Going deeper:** [Read MSI's analysis of Southern California storm response →](/analyses/2026-12-02-forecast-exceedance-exposes-warning-reach-and-shelter-capacity-constraints)

@@ -172,6 +172,8 @@ related_stories:
   publish_date: '2026-11-29'
   relation: related
   strength: 0.7679
+analyses:
+- '2026-12-03-wilson-s-cabinet-turns-an-election-majority-into-a-network-of-ministerial-mandat'
 ---
 ## Jess Wilson unveils Victorian cabinet after Coalition election win
 
@@ -217,3 +219,8 @@ As [MSI previously reported](/articles/2026-11-29-wilson-led-coalition-outlines-
 **Publication date:** 2026-12-03
 **Title:** Jess Wilson rewards loyal MPs and former Liberal leaders as she reveals new cabinet
 **URL:** https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb
+
+---
+
+<!-- analysis-link:2026-12-03-wilson-s-cabinet-turns-an-election-majority-into-a-network-of-ministerial-mandat -->
+**Going deeper:** [Read MSI's analysis of Victoria’s post-election power allocation →](/analyses/2026-12-03-wilson-s-cabinet-turns-an-election-majority-into-a-network-of-ministerial-mandat)
