@@ -207,6 +207,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-02-army-nondisclosure-leaves-hasan-execution-date-unresolved-after-appeals-court-ru'
 ---
 ## Federal appeals court clears way for Nidal Hasan's firing-squad execution
 
@@ -250,3 +252,8 @@ The appellate ruling removed Mattivi's order blocking the execution but did not 
 **Publication date:** 2026-12-02
 **Title:** Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules
 **URL:** https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules
+
+---
+
+<!-- analysis-link:2026-12-02-army-nondisclosure-leaves-hasan-execution-date-unresolved-after-appeals-court-ru -->
+**Going deeper:** [Read MSI's analysis of the Hasan execution decision chain →](/analyses/2026-12-02-army-nondisclosure-leaves-hasan-execution-date-unresolved-after-appeals-court-ru)

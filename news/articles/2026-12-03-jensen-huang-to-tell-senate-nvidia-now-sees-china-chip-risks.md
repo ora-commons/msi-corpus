@@ -1,9 +1,19 @@
 ---
 headline: Jensen Huang to tell Senate Nvidia now sees China chip risks
-secondary_headline: Senators will question Nvidia's compliance after a closed-door House session
+secondary_headline: Senators will question Nvidia's compliance after a closed-door
+  House session
 publish_date: '2026-12-03'
-lede: Nvidia CEO Jensen Huang plans to tell the Senate Banking Committee at a 10 a.m. ET hearing Thursday that Nvidia now sees China's methods for obtaining restricted technology more clearly. The hearing will examine how Nvidia's most advanced AI chips are reaching China, the company's compliance with U.S. export controls and Huang's relationship with Alice Huang, an executive at a customer under investigation for possible chip smuggling.
-nut_graf: The testimony will test Huang's prepared acknowledgment that Nvidia now sees export-control and China-related risks more clearly as lawmakers seek answers about chip diversion, the Alice Huang relationship and possible gaps in Nvidia's compliance. It also begins a public phase of what lawmakers expect will be extensive investigations into Huang, Nvidia and the flow of advanced AI chips to China.
+lede: Nvidia CEO Jensen Huang plans to tell the Senate Banking Committee at a 10 a.m.
+  ET hearing Thursday that Nvidia now sees China's methods for obtaining restricted
+  technology more clearly. The hearing will examine how Nvidia's most advanced AI
+  chips are reaching China, the company's compliance with U.S. export controls and
+  Huang's relationship with Alice Huang, an executive at a customer under investigation
+  for possible chip smuggling.
+nut_graf: The testimony will test Huang's prepared acknowledgment that Nvidia now
+  sees export-control and China-related risks more clearly as lawmakers seek answers
+  about chip diversion, the Alice Huang relationship and possible gaps in Nvidia's
+  compliance. It also begins a public phase of what lawmakers expect will be extensive
+  investigations into Huang, Nvidia and the flow of advanced AI chips to China.
 primary_entities:
 - Jensen Huang
 - Nvidia
@@ -54,7 +64,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -156,113 +167,58 @@ related_stories:
   headline: Warren expects Senate inquiry into Nvidia's China chip sales
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8791
+  strength: 0.8796
 - slug: 2026-12-02-nvidia-ceo-jensen-huang-tells-congress-he-did-not-know-alice-huang-was-a-spy
-  headline: Nvidia CEO Jensen Huang tells Congress he did not know Alice Huang was a spy
+  headline: Nvidia CEO Jensen Huang tells Congress he did not know Alice Huang was
+    a spy
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8666
+  strength: 0.867
 - slug: 2026-12-03-nvidia-shares-fall-2-5-as-congress-weighs-chip-export-controls
   headline: Nvidia shares fall 2.5% as Congress weighs chip export controls
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.8574
+  strength: 0.8575
 - slug: 2026-12-02-nvidia-counsel-teter-finishes-house-interview-rubio-renews-call-for-chip-inquiry
-  headline: Nvidia counsel Teter finishes House interview; Rubio renews call for chip inquiry
+  headline: Nvidia counsel Teter finishes House interview; Rubio renews call for chip
+    inquiry
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8619
+  strength: 0.8623
 - slug: 2026-12-03-meeks-says-white-house-gave-nvidia-ceo-huang-interview-guidance
   headline: Meeks says White House gave Nvidia CEO Huang interview guidance
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.8542
+  strength: 0.8544
 - slug: 2026-12-03-john-kennedy-prepares-export-control-questions-for-nvidia-ceo-jensen-huang
   headline: John Kennedy prepares export-control questions for Nvidia CEO Jensen Huang
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.8539
+  strength: 0.8543
 - slug: 2026-12-01-khanna-to-question-huang-on-nvidia-s-advanced-ai-chip-exports-to-china
   headline: Khanna to question Huang on Nvidia's advanced AI chip exports to China
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.8664
+  strength: 0.867
 - slug: 2026-12-02-huang-urges-faster-u-s-ai-as-nvidia-counsel-faces-house-questions
   headline: Huang urges faster U.S. AI as Nvidia counsel faces House questions
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8592
-- slug: 2026-12-02-lawmakers-fault-nvidia-ceo-jensen-huang-after-closed-door-testimony
-  headline: Lawmakers fault Nvidia CEO Jensen Huang after closed-door testimony
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.8501
-- slug: 2026-11-30-nvidia-faces-congressional-scrutiny-over-china-access-to-advanced-chips
-  headline: Nvidia faces congressional scrutiny over China access to advanced chips
-  publish_date: '2026-11-30'
-  relation: related
-  strength: 0.8583
-- slug: 2026-11-30-nvidia-ceo-jensen-huang-faces-house-interviews-and-senate-testimony
-  headline: Nvidia CEO Jensen Huang faces House interviews and Senate testimony
-  publish_date: '2026-11-30'
-  relation: related
-  strength: 0.8569
-- slug: 2026-12-02-nvidia-ceo-jensen-huang-defends-china-chip-sales-to-lawmakers
-  headline: Nvidia CEO Jensen Huang defends China chip sales to lawmakers
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.8405
-- slug: 2026-12-01-justice-department-investigates-megaspeed-and-another-company-tied-to-alice-huan
-  headline: Justice Department investigates Megaspeed and another company tied to Alice Huang
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.843
-- slug: 2026-12-01-nvidia-s-tim-teter-briefs-house-leaders-on-chip-exports-and-asia-partners
-  headline: Nvidia's Tim Teter briefs House leaders on chip exports and Asia partners
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.8429
-- slug: 2026-12-01-jensen-huang-says-he-is-working-to-repair-the-damage-to-his-family
-  headline: Jensen Huang says he is working to repair the damage to his family
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.8395
-- slug: 2026-11-29-jensen-huang-to-brief-congress-as-scrutiny-of-nvidia-intensifies
-  headline: Jensen Huang to brief Congress as scrutiny of Nvidia intensifies
-  publish_date: '2026-11-29'
-  relation: related
-  strength: 0.8409
-- slug: 2026-11-29-jensen-huang-set-to-face-house-and-senate-scrutiny-over-alice-huang
-  headline: Jensen Huang set to face House and Senate scrutiny over Alice Huang
-  publish_date: '2026-11-29'
-  relation: related
-  strength: 0.837
-- slug: 2026-11-23-congress-questions-nvidia-after-jensen-huang-s-reinstatement
-  headline: Congress questions Nvidia after Jensen Huang's reinstatement
-  publish_date: '2026-11-23'
-  relation: related
-  strength: 0.8575
-- slug: 2026-11-23-nvidia-board-reinstates-jensen-huang-amid-bipartisan-congressional-backlash
-  headline: Nvidia board reinstates Jensen Huang amid bipartisan congressional backlash
-  publish_date: '2026-11-23'
-  relation: related
-  strength: 0.848
-- slug: 2026-11-17-jensen-huang-offers-to-return-to-nvidia-and-agrees-to-testify-to-congress
-  headline: Jensen Huang offers to return to Nvidia and agrees to testify to Congress
-  publish_date: '2026-11-17'
-  relation: related
-  strength: 0.8753
+  strength: 0.8596
 image:
   url: /articles/2026-12-03-jensen-huang-to-tell-senate-nvidia-now-sees-china-chip-risks.png
-  alt: "Illustration accompanying article: Jensen Huang to tell Senate Nvidia now sees China chip risks"
+  alt: 'Illustration accompanying article: Jensen Huang to tell Senate Nvidia now
+    sees China chip risks'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Jensen Huang to tell Senate Nvidia now sees China chip risks
 
 **Subtype:** fact

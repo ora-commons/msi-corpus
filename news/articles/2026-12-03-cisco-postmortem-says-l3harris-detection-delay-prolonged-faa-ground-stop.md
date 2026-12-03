@@ -61,7 +61,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - The Wall Street Journal
   outlet_classes:
@@ -251,3 +251,10 @@ At a Senate hearing Wednesday, Transportation Secretary Sean Duffy blamed L3Harr
 **Publication date:** 2026-12-03
 **Title:** Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop
 **URL:** https://www.wsj.com/business/airlines/trump-administration-turns-up-heat-on-contractor-behind-nationwide-ground-stop-d49a06c2
+
+### src_late_70274dcb76be6305 — The Wall Street Journal, national_daily, Tier 1, originating
+**Author:** Emma Tucker
+**Publication date:** 2026-12-03
+**Title:** Trump Administration Calls for Probe of Contractor Behind Air-Traffic Outage
+**URL:** https://www.wsj.com/world/trump-administration-calls-for-probe-of-contractor-behind-air-traffic-outage-f0704c25
+**Added after publication:** true
