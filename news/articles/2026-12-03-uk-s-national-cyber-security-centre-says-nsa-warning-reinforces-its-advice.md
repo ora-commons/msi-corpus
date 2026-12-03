@@ -210,6 +210,15 @@ related_stories:
   publish_date: '2026-11-24'
   relation: related
   strength: 0.671
+image:
+  url: /articles/2026-12-03-uk-s-national-cyber-security-centre-says-nsa-warning-reinforces-its-advice.png
+  alt: "Illustration accompanying article: UK's National Cyber Security Centre says NSA warning reinforces its advice"
+  credit: Main Street Independent (algorithmic)
+  source: ai_generated
+  license: "https://creativecommons.org/publicdomain/zero/1.0/"
+  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
+  ai_model: "openrouter:meta/muse-image"
+  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
 ---
 ## UK's National Cyber Security Centre says NSA warning reinforces its advice
 

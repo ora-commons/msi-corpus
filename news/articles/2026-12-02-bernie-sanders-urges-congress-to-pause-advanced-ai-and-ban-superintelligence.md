@@ -206,6 +206,8 @@ related_stories:
   publish_date: '2026-09-11'
   relation: related
   strength: 0.7814
+analyses:
+- '2026-12-02-sanders-ai-pause-demand-exposes-an-unresolved-congressional-measurement-gap'
 ---
 ## Bernie Sanders urges Congress to pause advanced AI and ban superintelligence
 
@@ -256,3 +258,8 @@ Sanders is a U.S. senator from Vermont and the ranking member of the Senate Heal
 **Publication date:** 2026-12-02
 **Title:** Let me be clear: AI is a national emergency | Bernie Sanders
 **URL:** https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency
+
+---
+
+<!-- analysis-link:2026-12-02-sanders-ai-pause-demand-exposes-an-unresolved-congressional-measurement-gap -->
+**Going deeper:** [Read MSI's analysis of the congressional AI pause proposal →](/analyses/2026-12-02-sanders-ai-pause-demand-exposes-an-unresolved-congressional-measurement-gap)

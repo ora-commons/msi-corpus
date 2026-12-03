@@ -189,6 +189,8 @@ related_stories:
   publish_date: '2026-02-28'
   relation: related
   strength: 0.6676
+analyses:
+- '2026-12-02-zandi-hearing-tests-whether-the-eeoc-can-retain-its-dissenting-voice'
 ---
 ## Senate panel considers Zandi for the EEOC as Kotagal faces possible removal
 
@@ -241,3 +243,8 @@ Kotagal said she meets frequently with workers, employer groups and other stakeh
 **Publication date:** 2026-12-02
 **Title:** A lone dissenting voice against Trump's agenda remains at a civil rights agency
 **URL:** https://apnews.com/article/eeoc-kotagal-civil-rights-workplace-7f523704bb9163ddb65e820ed8985646
+
+---
+
+<!-- analysis-link:2026-12-02-zandi-hearing-tests-whether-the-eeoc-can-retain-its-dissenting-voice -->
+**Going deeper:** [Read MSI's analysis of the EEOC’s changing institutional balance →](/analyses/2026-12-02-zandi-hearing-tests-whether-the-eeoc-can-retain-its-dissenting-voice)
