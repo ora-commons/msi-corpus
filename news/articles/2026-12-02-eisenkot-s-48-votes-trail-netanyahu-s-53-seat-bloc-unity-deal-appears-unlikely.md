@@ -196,6 +196,8 @@ related_stories:
   publish_date: '2026-10-30'
   relation: related
   strength: 0.8408
+analyses:
+- '2026-12-02-eisenkot-s-coalition-arithmetic-puts-outside-votes-at-the-center-of-israel-s-pre'
 ---
 ## Eisenkot's 48 votes trail Netanyahu's 53-seat bloc; unity deal appears unlikely
 
@@ -243,3 +245,8 @@ Eisenkot faces a Dec. 6 deadline but could seek a two-week extension. If he is u
 **Publication date:** 2026-12-02
 **Title:** Eisenkot says he's close to forming an Israeli government. There are still obstacles
 **URL:** https://www.pbs.org/newshour/world/eisenkot-says-hes-close-to-forming-an-israeli-government-there-are-still-obstacles
+
+---
+
+<!-- analysis-link:2026-12-02-eisenkot-s-coalition-arithmetic-puts-outside-votes-at-the-center-of-israel-s-pre -->
+**Going deeper:** [Read MSI's analysis of Israel's government-formation vote arithmetic →](/analyses/2026-12-02-eisenkot-s-coalition-arithmetic-puts-outside-votes-at-the-center-of-israel-s-pre)

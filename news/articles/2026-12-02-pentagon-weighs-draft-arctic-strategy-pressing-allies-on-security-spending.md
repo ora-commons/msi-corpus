@@ -209,6 +209,8 @@ related_stories:
   publish_date: '2026-05-18'
   relation: related
   strength: 0.7456
+analyses:
+- '2026-12-02-pentagon-s-arctic-draft-links-burden-sharing-demands-to-alliance-friction'
 ---
 ## Pentagon weighs draft Arctic strategy pressing allies on security spending
 
@@ -258,3 +260,8 @@ The Pentagon’s Arctic proposal extends to the Arctic the administration’s al
 **Publication date:** 2026-12-02
 **Title:** US considering new Arctic strategy that would push allies to ramp up security spending
 **URL:** https://www.bbc.co.uk/news/articles/c6y80j3yexgyo
+
+---
+
+<!-- analysis-link:2026-12-02-pentagon-s-arctic-draft-links-burden-sharing-demands-to-alliance-friction -->
+**Going deeper:** [Read MSI's analysis of the Pentagon’s Arctic burden-sharing draft →](/analyses/2026-12-02-pentagon-s-arctic-draft-links-burden-sharing-demands-to-alliance-friction)
