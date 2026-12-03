@@ -2,8 +2,14 @@
 headline: Vinted reportedly weighs €16bn valuation in fundraising talks
 secondary_headline: Vinted generated €1.1bn in 2025 revenue, up 38% year over year
 publish_date: '2026-12-03'
-lede: Vinted is reportedly discussing new funding with investors that could value the Lithuania-based secondhand-goods marketplace at €16bn (£13.4bn), according to The Guardian. The company declined to comment, and the amount it was aiming to raise remained unclear. The Guardian said Bloomberg first reported the talks.
-nut_graf: The €16bn valuation under discussion would place Vinted at twice its April level as the company expands beyond fashion and into new markets. Vinted generated €1.1bn in revenue in 2025, up 38%, while net profits fell 19% after a spending drive to expand.
+lede: Vinted is reportedly discussing new funding with investors that could value
+  the Lithuania-based secondhand-goods marketplace at €16bn (£13.4bn), according to
+  The Guardian. The company declined to comment, and the amount it was aiming to raise
+  remained unclear. The Guardian said Bloomberg first reported the talks.
+nut_graf: The €16bn valuation under discussion would place Vinted at twice its April
+  level as the company expands beyond fashion and into new markets. Vinted generated
+  €1.1bn in revenue in 2025, up 38%, while net profits fell 19% after a spending drive
+  to expand.
 primary_entities:
 - Vinted
 - Lithuania
@@ -45,7 +51,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -143,108 +150,12 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories:
-- slug: 2026-11-30-vistry-seeks-500m-from-shareholders-amid-housing-market-weakness
-  headline: Vistry seeks £500m from shareholders amid housing market weakness
-  publish_date: '2026-11-30'
-  relation: related
-  strength: 0.5777
-- slug: 2026-11-30-adobe-forecasts-cyber-monday-online-sales-to-top-15-billion
-  headline: Adobe forecasts Cyber Monday online sales to top $15 billion
-  publish_date: '2026-11-30'
-  relation: related
-  strength: 0.5767
-- slug: 2026-11-27-china-s-secondhand-luxury-market-exceeds-4-billion
-  headline: China's secondhand luxury market exceeds $4 billion
-  publish_date: '2026-11-27'
-  relation: related
-  strength: 0.5838
-- slug: 2026-11-25-alixpartners-says-no-viable-solvent-solution-found-for-poundland-as-a-whole
-  headline: AlixPartners says no viable solvent solution found for Poundland as a whole
-  publish_date: '2026-11-25'
-  relation: related
-  strength: 0.5784
-- slug: 2026-11-23-gordon-brothers-weighs-three-bids-for-poundland-amid-cash-restrictions
-  headline: Gordon Brothers weighs three bids for Poundland amid cash restrictions
-  publish_date: '2026-11-23'
-  relation: related
-  strength: 0.5829
-- slug: 2026-11-18-target-raises-annual-outlook-after-third-quarter-sales-rose-7-1
-  headline: Target raises annual outlook after third-quarter sales rose 7.1%
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.5752
-- slug: 2026-11-15-poundland-s-us-owner-releases-21m-to-restock-600-shops
-  headline: Poundland's US owner releases £21m to restock 600 shops
-  publish_date: '2026-11-15'
-  relation: related
-  strength: 0.5881
-- slug: 2026-11-12-common-wealth-paper-says-uk-startups-are-sold-before-they-can-grow-big
-  headline: Common Wealth paper says UK startups are sold before they can grow big
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.5789
-- slug: 2026-11-05-zipline-raises-1-5-billion-reaching-a-21-5-billion-valuation
-  headline: Zipline raises $1.5 billion, reaching a $21.5 billion valuation
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.5955
-- slug: 2026-11-04-poundland-suppliers-urge-owner-to-explore-alternatives-to-break-up
-  headline: Poundland suppliers urge owner to explore alternatives to break-up
-  publish_date: '2026-11-04'
-  relation: related
-  strength: 0.583
-- slug: 2026-10-30-poundland-files-notice-to-appoint-administrators-as-owner-rejects-rescue-bid
-  headline: Poundland files notice to appoint administrators as owner rejects rescue bid
-  publish_date: '2026-10-30'
-  relation: related
-  strength: 0.5838
-- slug: 2026-10-20-adidas-raises-2026-profit-guidance-to-2-5-billion-after-u-s-tariff-refunds
-  headline: Adidas raises 2026 profit guidance to €2.5 billion after U.S. tariff refunds
-  publish_date: '2026-10-20'
-  relation: related
-  strength: 0.595
-- slug: 2026-10-14-uk-to-shift-vat-collection-to-online-marketplaces-in-first-budget
-  headline: UK to shift VAT collection to online marketplaces in first budget
-  publish_date: '2026-10-14'
-  relation: related
-  strength: 0.5869
-- slug: 2026-10-15-youtube-in-talks-with-publishers-for-audiobook-feature
-  headline: YouTube in Talks with Publishers for Audiobook Feature
-  publish_date: '2026-10-15'
-  relation: related
-  strength: 0.5802
-- slug: 2026-10-03-griffith-leak-shows-shadow-cabinet-discussed-further-uk-conservative-cuts
-  headline: Griffith leak shows shadow cabinet discussed further UK Conservative cuts
-  publish_date: '2026-10-03'
-  relation: related
-  strength: 0.5751
-- slug: 2026-09-29-tilray-invests-over-50m-in-brewdog-asks-drinkers-for-second-chance
-  headline: Tilray invests over £50m in BrewDog, asks drinkers for second chance
-  publish_date: '2026-09-29'
-  relation: related
-  strength: 0.5828
-- slug: 2026-09-29-piper-sandler-in-talks-to-acquire-perella-weinberg-partners
-  headline: Piper Sandler in talks to acquire Perella Weinberg Partners
-  publish_date: '2026-09-29'
-  relation: related
-  strength: 0.5774
 - slug: 2026-08-12-lovable-raises-400-million-at-13-3-billion-valuation
   headline: Lovable raises $400 million at $13.3 billion valuation
   publish_date: '2026-08-12'
   relation: related
   strength: 0.6522
-- slug: 2026-08-07-milburn-studies-dublin-apprenticeships-as-uk-youth-neet-rate-climbs
-  headline: Milburn studies Dublin apprenticeships as UK youth Neet rate climbs
-  publish_date: '2026-08-07'
-  relation: related
-  strength: 0.5757
-- slug: 2026-06-03-market-research-firm-alphasense-clinches-7-5-billion-valuation-in-new-funding-ro
-  headline: Market-Research Firm AlphaSense Clinches $7.5 Billion Valuation in New Funding Round
-  publish_date: '2026-06-03'
-  relation: related
-  strength: 0.5956
 ---
-
 ## Vinted reportedly weighs €16bn valuation in fundraising talks
 
 **Subtype:** fact
