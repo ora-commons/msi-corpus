@@ -56,7 +56,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -239,3 +239,10 @@ The poll of 21,772 U.S. adults used a sample drawn from a combination of address
 **Publication date:** 2026-12-03
 **Title:** Survey: Healthcare costs force one-third of Americans to forgo care
 **URL:** https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a
+
+### src_late_7d8cc542cff9a0db — Associated Press, wire, Tier 1, originating
+**Author:** Fatima Hussein, Associated Press, Linley Sanders, Associated Press
+**Publication date:** 2026-12-03
+**Title:** About 1 in 3 Americans skipped medical care in recent months because of costs, Gallup poll finds
+**URL:** https://www.pbs.org/newshour/health/about-1-in-3-americans-skipped-medical-care-in-recent-months-because-of-costs-gallup-poll-finds
+**Added after publication:** true
