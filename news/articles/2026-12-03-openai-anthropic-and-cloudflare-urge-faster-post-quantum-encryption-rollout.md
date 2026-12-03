@@ -60,7 +60,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - The Guardian
   outlet_classes:
@@ -232,3 +232,9 @@ Two government assessments sat alongside the companies' call. The first describe
 **Publication date:** 2026-12-03
 **Title:** ‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption
 **URL:** https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption
+
+### src_late_0ad9c78109d696d0 — The Guardian, national_daily, Tier 2, originating
+**Publication date:** 2026-12-03
+**Title:** Asian shares rise after FTSE 100 hits record high; US tech giants urge switch to advanced encryption – business live
+**URL:** https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates
+**Added after publication:** true

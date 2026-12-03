@@ -211,6 +211,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-02-supreme-court-ar-15-case-turns-on-common-use-danger-and-historical-analogy'
 ---
 ## Patterson, Verrilli split over national standard and unusually dangerous rifles
 
@@ -260,3 +262,8 @@ Carter said the case was not about all types of guns. It concerned “a particul
 **Publication date:** 2026-12-02
 **Title:** Supreme Court  tackles its latest gun controversy in test of AR-15-style weapon bans
 **URL:** https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban
+
+---
+
+<!-- analysis-link:2026-12-02-supreme-court-ar-15-case-turns-on-common-use-danger-and-historical-analogy -->
+**Going deeper:** [Read MSI's analysis of the Supreme Court’s AR-15 case →](/analyses/2026-12-02-supreme-court-ar-15-case-turns-on-common-use-danger-and-historical-analogy)

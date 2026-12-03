@@ -41,7 +41,8 @@ primary_themes:
 topic_tags:
 - science and technology
 - artificial intelligence
-storyline_nexus: []
+storyline_nexus:
+- the-debate-over-whether-ai-mathematical-advances-threaten-internet-encry
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -167,8 +168,9 @@ related_stories:
   relation: related
   strength: 0.6562
 analyses:
-- '2026-11-06-cryptographers-assess-ai-s-encryption-migration-gap'
+- 2026-11-06-cryptographers-assess-ai-s-encryption-migration-gap
 ---
+
 ## Cryptographers debate whether AI's math advances threaten internet encryption
 
 **Subtype:** fact

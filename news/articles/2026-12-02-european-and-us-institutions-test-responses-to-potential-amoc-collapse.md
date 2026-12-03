@@ -159,6 +159,8 @@ related_stories:
   publish_date: '2026-06-14'
   relation: related
   strength: 0.7271
+analyses:
+- '2026-12-02-amoc-exercises-expose-institutional-capacity-as-compound-climate-fragility'
 ---
 ## European and US institutions test responses to potential AMOC collapse
 
@@ -208,3 +210,8 @@ However, the authors cautioned that “the exercises often struggled to identify
 **Publication date:** 2026-12-02
 **Title:** 100 experts ‘wargamed’ the collapse of a vital Atlantic current. This is what happened
 **URL:** https://www.theguardian.com/environment/2026/dec/02/100-experts-wargame-collapse-atlantic-meridional-overturning-circulation-amoc-europe-us-climate
+
+---
+
+<!-- analysis-link:2026-12-02-amoc-exercises-expose-institutional-capacity-as-compound-climate-fragility -->
+**Going deeper:** [Read MSI's analysis of AMOC response capacity under compound stress →](/analyses/2026-12-02-amoc-exercises-expose-institutional-capacity-as-compound-climate-fragility)

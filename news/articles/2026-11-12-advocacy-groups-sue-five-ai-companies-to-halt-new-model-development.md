@@ -40,7 +40,8 @@ primary_themes:
 topic_tags:
 - artificial intelligence
 - disaster
-storyline_nexus: []
+storyline_nexus:
+- the-debate-over-whether-ai-mathematical-advances-threaten-internet-encry
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -203,6 +204,7 @@ related_stories:
   relation: related
   strength: 0.7179
 ---
+
 ## Advocacy groups sue five AI companies to halt new model development
 
 **Subtype:** fact
