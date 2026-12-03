@@ -1,9 +1,19 @@
 ---
-headline: Wells family and lawmakers renew push for federal investigation of teen's death
-secondary_headline: Grand jury considered 43 witnesses and investigators before declining charges
+headline: Wells family and lawmakers renew push for federal investigation of teen's
+  death
+secondary_headline: Grand jury considered 43 witnesses and investigators before declining
+  charges
 publish_date: '2026-12-02'
-lede: Nolan Wells's parents joined leaders of the congressional Black caucus and congressional Asian Pacific American caucus, along with other lawmakers, at a press conference in Washington DC on Wednesday. The family renewed its call for a federal investigation into the 18-year-old's death after a Mississippi grand jury declined to charge anyone in September.
-nut_graf: 'The renewed push rests on a jurisdictional question that the family''s lawyers and supporters say Mississippi has not resolved: Horn Island is largely federally managed, and they contend a decision not to charge anyone does not bar a federal investigation. With Democrats set to control both chambers after the midterms, lawmakers said federal agencies will have to explain their handling of the case.'
+lede: Nolan Wells's parents joined leaders of the congressional Black caucus and congressional
+  Asian Pacific American caucus, along with other lawmakers, at a press conference
+  in Washington DC on Wednesday. The family renewed its call for a federal investigation
+  into the 18-year-old's death after a Mississippi grand jury declined to charge anyone
+  in September.
+nut_graf: 'The renewed push rests on a jurisdictional question that the family''s
+  lawyers and supporters say Mississippi has not resolved: Horn Island is largely
+  federally managed, and they contend a decision not to charge anyone does not bar
+  a federal investigation. With Democrats set to control both chambers after the midterms,
+  lawmakers said federal agencies will have to explain their handling of the case.'
 primary_entities:
 - Nolan Wells
 - Elmore Wonsley
@@ -54,7 +64,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -156,104 +167,45 @@ related_stories:
   headline: Trump says he may ask FBI to investigate Nolan Wells's death
   publish_date: '2026-10-08'
   relation: related
-  strength: 0.8509
+  strength: 0.8513
 - slug: 2026-09-22-mississippi-grand-jury-declines-indictment-in-death-of-teen-nolan-wells
   headline: Mississippi grand jury declines indictment in death of teen Nolan Wells
   publish_date: '2026-09-22'
   relation: related
-  strength: 0.8403
+  strength: 0.8408
 - slug: 2026-09-22-mississippi-grand-jury-declines-to-indict-in-death-of-teen-nolan-wells
   headline: Mississippi grand jury declines to indict in death of teen Nolan Wells
   publish_date: '2026-09-22'
   relation: related
-  strength: 0.8222
+  strength: 0.8226
 - slug: 2026-09-22-mississippi-grand-jury-in-wells-case-includes-23-members-from-six-ethnic-groups
-  headline: Mississippi grand jury in Wells case includes 23 members from six ethnic groups
+  headline: Mississippi grand jury in Wells case includes 23 members from six ethnic
+    groups
   publish_date: '2026-09-22'
   relation: related
-  strength: 0.7986
+  strength: 0.7984
 - slug: 2026-09-25-crump-challenges-wells-drowning-finding-with-phone-and-autopsy-data
   headline: Crump challenges Wells drowning finding with phone and autopsy data
   publish_date: '2026-09-25'
   relation: related
-  strength: 0.7671
-- slug: 2026-11-02-kohen-wiley-s-parents-protest-at-mississippi-attorney-general-s-office
-  headline: Kohen Wiley’s parents protest at Mississippi attorney general’s office
-  publish_date: '2026-11-02'
-  relation: related
-  strength: 0.6378
+  strength: 0.7662
 - slug: 2026-08-14-wells-parents-seek-federal-review-of-teen-s-death-at-nabj-convention
   headline: Wells' parents seek federal review of teen's death at NABJ convention
   publish_date: '2026-08-14'
   relation: related
-  strength: 0.8255
+  strength: 0.8248
 - slug: 2026-08-05-family-awaits-answers-a-month-after-mississippi-teen-found-dead-on-horn-island
-  headline: Family awaits answers a month after Mississippi teen found dead on Horn Island
+  headline: Family awaits answers a month after Mississippi teen found dead on Horn
+    Island
   publish_date: '2026-08-05'
   relation: related
-  strength: 0.8254
+  strength: 0.826
 - slug: 2026-07-22-independent-autopsy-finds-nolan-wells-cause-of-death-undetermined
   headline: Independent autopsy finds Nolan Wells' cause of death undetermined
   publish_date: '2026-07-22'
   relation: related
-  strength: 0.8277
-- slug: 2026-11-03-arrest-made-as-senatobia-police-fire-is-investigated-as-arson
-  headline: Arrest made as Senatobia police fire is investigated as arson
-  publish_date: '2026-11-03'
-  relation: related
-  strength: 0.61
-- slug: 2026-10-27-minnesota-nurse-s-parents-seek-federal-accountability-after-alex-pretti-s-killin
-  headline: Minnesota nurse's parents seek federal accountability after Alex Pretti's killing
-  publish_date: '2026-10-27'
-  relation: related
-  strength: 0.6325
-- slug: 2026-07-19-nolan-wells-family-seeks-answers-two-weeks-after-death-on-island
-  headline: Nolan Wells' family seeks answers two weeks after death on island
-  publish_date: '2026-07-19'
-  relation: related
-  strength: 0.8167
-- slug: 2026-07-11-phone-data-witness-accounts-diverge-in-mississippi-teen-s-death-on-island
-  headline: Phone data, witness accounts diverge in Mississippi teen's death on island
-  publish_date: '2026-07-11'
-  relation: related
-  strength: 0.8166
-- slug: 2026-10-09-jsu-students-march-for-nolan-wells-name-other-young-black-mississippians
-  headline: JSU students march for Nolan Wells, name other young Black Mississippians
-  publish_date: '2026-10-09'
-  relation: related
-  strength: 0.6795
-- slug: 2026-10-22-wiley-family-attorneys-seek-federal-inquiry-after-fatal-shooting-footage-surface
-  headline: Wiley family attorneys seek federal inquiry after fatal shooting footage surfaces
-  publish_date: '2026-10-22'
-  relation: related
-  strength: 0.6158
-- slug: 2026-10-23-mississippi-attorney-general-calls-police-shooting-of-one-year-old-justified
-  headline: Mississippi attorney general calls police shooting of one-year-old justified
-  publish_date: '2026-10-23'
-  relation: related
-  strength: 0.6085
-- slug: 2026-10-19-autopsy-indicates-kohen-wiley-shot-from-side-of-car-not-front
-  headline: Autopsy indicates Kohen Wiley shot from side of car, not front
-  publish_date: '2026-10-19'
-  relation: related
-  strength: 0.6088
-- slug: 2026-07-15-family-of-nolan-wells-agrees-to-cellphone-inspection-da-commits-to-grand-jury
-  headline: Family of Nolan Wells agrees to cellphone inspection; DA commits to grand jury
-  publish_date: '2026-07-15'
-  relation: related
-  strength: 0.7706
-- slug: 2026-10-15-federal-agents-search-omar-s-washington-home-in-federal-probe
-  headline: Federal agents search Omar's Washington home in federal probe
-  publish_date: '2026-10-15'
-  relation: related
-  strength: 0.6041
-- slug: 2026-08-17-stateside-podcast-examines-black-parents-response-to-nolan-wells-death
-  headline: Stateside podcast examines Black parents' response to Nolan Wells death
-  publish_date: '2026-08-17'
-  relation: related
-  strength: 0.7037
+  strength: 0.8292
 ---
-
 ## Wells family and lawmakers renew push for federal investigation of teen's death
 
 **Subtype:** fact

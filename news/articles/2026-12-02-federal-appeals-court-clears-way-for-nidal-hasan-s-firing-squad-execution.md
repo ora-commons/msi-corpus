@@ -2,8 +2,17 @@
 headline: Federal appeals court clears way for Nidal Hasan's firing-squad execution
 secondary_headline: Army withholds plans after ruling, leaving Thursday schedule uncertain
 publish_date: '2026-12-02'
-lede: A federal appeals court on Wednesday cleared the way for former Army Maj. Nidal Hasan's firing-squad execution over the deadly 2009 Fort Hood attack, overturning an order that had blocked the U.S. military's first scheduled execution in decades. The 10th Circuit Court of Appeals reversed U.S. District Judge Tony Mattivi's Monday halt. The Army did not say whether it could still proceed Thursday as originally scheduled.
-nut_graf: The ruling resolved one legal obstacle to the execution but left its immediate path unsettled. The Army has refused to disclose its plans, while Hasan and his lawyers continue to press a self-defense argument rejected by military judges and allege that Pete Hegseth and Donald Trump used unlawful command influence to schedule the execution.
+lede: A federal appeals court on Wednesday cleared the way for former Army Maj. Nidal
+  Hasan's firing-squad execution over the deadly 2009 Fort Hood attack, overturning
+  an order that had blocked the U.S. military's first scheduled execution in decades.
+  The 10th Circuit Court of Appeals reversed U.S. District Judge Tony Mattivi's Monday
+  halt. The Army did not say whether it could still proceed Thursday as originally
+  scheduled.
+nut_graf: The ruling resolved one legal obstacle to the execution but left its immediate
+  path unsettled. The Army has refused to disclose its plans, while Hasan and his
+  lawyers continue to press a self-defense argument rejected by military judges and
+  allege that Pete Hegseth and Donald Trump used unlawful command influence to schedule
+  the execution.
 primary_entities:
 - Nidal Hasan
 - 10th Circuit Court of Appeals
@@ -44,7 +53,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -146,7 +156,7 @@ related_stories:
   headline: Federal judge weighs Hasan request to halt Fort Hood execution
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.8801
+  strength: 0.8796
 - slug: 2026-11-30-federal-judge-temporarily-halts-hasan-s-planned-military-execution
   headline: Federal judge temporarily halts Hasan's planned military execution
   publish_date: '2026-11-30'
@@ -156,103 +166,48 @@ related_stories:
   headline: Federal judge pauses Nidal Hasan's military execution
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.8615
+  strength: 0.8616
 - slug: 2026-11-30-hasan-s-firing-squad-plan-would-have-been-the-u-s-military-s-first-since-1945
-  headline: Hasan's firing squad plan would have been the U.S. military's first since 1945
+  headline: Hasan's firing squad plan would have been the U.S. military's first since
+    1945
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.8493
+  strength: 0.8491
 - slug: 2026-11-30-nidal-hasan-asks-federal-court-to-halt-fort-hood-firing-squad-execution
   headline: Nidal Hasan asks federal court to halt Fort Hood firing squad execution
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.8435
+  strength: 0.8429
 - slug: 2026-12-02-judge-mattivi-pauses-hasan-s-execution-after-finding-legal-claims-may-be-upheld
-  headline: Judge Mattivi pauses Hasan's execution after finding legal claims may be upheld
+  headline: Judge Mattivi pauses Hasan's execution after finding legal claims may
+    be upheld
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.7937
+  strength: 0.7938
 - slug: 2026-11-30-judge-mattivi-finds-hasan-s-defense-of-others-claim-unlikely-to-succeed
   headline: Judge Mattivi finds Hasan's “defense of others” claim unlikely to succeed
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.7766
+  strength: 0.7762
 - slug: 2026-11-24-army-bars-three-fort-hood-survivors-from-hasan-execution
   headline: Army bars three Fort Hood survivors from Hasan execution
   publish_date: '2026-11-24'
   relation: related
-  strength: 0.79
-- slug: 2026-11-24-army-rejects-fort-hood-survivors-request-to-witness-nidal-hasan-execution
-  headline: Army rejects Fort Hood survivors’ request to witness Nidal Hasan execution
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.7636
-- slug: 2026-10-05-hasan-to-be-executed-by-firing-squad-first-u-s-military-execution-since-1961
-  headline: Hasan to be executed by firing squad, first U.S. military execution since 1961
-  publish_date: '2026-10-05'
-  relation: related
-  strength: 0.8398
-- slug: 2026-10-06-pentagon-doesn-t-answer-why-fort-hood-shooter-faces-firing-squad
-  headline: Pentagon doesn't answer why Fort Hood shooter faces firing squad
-  publish_date: '2026-10-06'
-  relation: related
-  strength: 0.8297
-- slug: 2026-10-08-hegseth-says-hasan-execution-to-be-livestreamed-december-3
-  headline: Hegseth says Hasan execution to be livestreamed December 3
-  publish_date: '2026-10-08'
-  relation: related
-  strength: 0.8135
-- slug: 2026-10-06-death-penalty-abolitionists-rebuke-trump-over-hasan-execution
-  headline: Death penalty abolitionists rebuke Trump over Hasan execution
-  publish_date: '2026-10-06'
-  relation: related
-  strength: 0.8101
-- slug: 2026-10-15-trump-reverses-pentagon-plan-to-livestream-hasan-execution
-  headline: Trump reverses Pentagon plan to livestream Hasan execution
-  publish_date: '2026-10-15'
-  relation: related
-  strength: 0.7747
-- slug: 2026-10-07-experts-link-hasan-s-firing-squad-timing-to-tennessee-s-pike-case
-  headline: Experts link Hasan's firing squad timing to Tennessee's Pike case
-  publish_date: '2026-10-07'
-  relation: related
-  strength: 0.7971
-- slug: 2026-10-06-army-sets-december-3-firing-squad-execution-for-nidal-hasan
-  headline: Army sets December 3 firing squad execution for Nidal Hasan
-  publish_date: '2026-10-06'
-  relation: related
-  strength: 0.7964
-- slug: 2026-10-08-hegseth-tells-podcaster-hasan-s-execution-will-be-public-doesn-t-say-how
-  headline: Hegseth tells podcaster Hasan's execution will be public, doesn't say how
-  publish_date: '2026-10-08'
-  relation: related
-  strength: 0.7907
-- slug: 2026-10-15-trump-cancels-hasan-livestream-reversing-hegseth
-  headline: Trump cancels Hasan livestream, reversing Hegseth
-  publish_date: '2026-10-15'
-  relation: related
-  strength: 0.7619
-- slug: 2026-10-08-hegseth-says-hasan-execution-at-1-p-m-around-2009-attack-time
-  headline: Hegseth says Hasan execution at 1 p.m., around 2009 attack time
-  publish_date: '2026-10-08'
-  relation: related
-  strength: 0.7783
-- slug: 2026-10-09-bipartisan-backlash-meets-pentagon-plan-to-livestream-hasan-execution
-  headline: Bipartisan backlash meets Pentagon plan to livestream Hasan execution
-  publish_date: '2026-10-09'
-  relation: related
-  strength: 0.7754
+  strength: 0.7898
 image:
   url: /articles/2026-12-02-federal-appeals-court-clears-way-for-nidal-hasan-s-firing-squad-execution.png
-  alt: "Illustration accompanying article: Federal appeals court clears way for Nidal Hasan's firing-squad execution"
+  alt: 'Illustration accompanying article: Federal appeals court clears way for Nidal
+    Hasan''s firing-squad execution'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Federal appeals court clears way for Nidal Hasan's firing-squad execution
 
 **Subtype:** fact
