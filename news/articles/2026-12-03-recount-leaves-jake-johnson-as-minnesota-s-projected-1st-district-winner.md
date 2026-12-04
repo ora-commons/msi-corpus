@@ -30,7 +30,8 @@ primary_themes:
 - rural vote dynamics
 topic_tags:
 - agriculture
-storyline_nexus: []
+storyline_nexus:
+- recount-and-fraud-claims-in-minnesota-s-1st-congressional-district
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -193,14 +194,19 @@ related_stories:
   strength: 0.6744
 image:
   url: /articles/2026-12-03-recount-leaves-jake-johnson-as-minnesota-s-projected-1st-district-winner.png
-  alt: "Illustration accompanying article: Recount leaves Jake Johnson as Minnesota’s projected 1st District winner"
+  alt: 'Illustration accompanying article: Recount leaves Jake Johnson as Minnesota’s
+    projected 1st District winner'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
+
 ## Recount leaves Jake Johnson as Minnesota’s projected 1st District winner
 
 **Subtype:** fact

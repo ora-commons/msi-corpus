@@ -36,7 +36,7 @@ topic_tags:
 - politics
 - government
 storyline_nexus:
-- 2026-midterm-elections
+- recount-and-fraud-claims-in-minnesota-s-1st-congressional-district
 storyline_continuity:
   decision: direct
   selected_prior_ids:
@@ -215,6 +215,7 @@ image:
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
 ---
+
 ## Minnesota recount makes Jake Johnson the projected 1st District winner
 
 **Subtype:** fact
