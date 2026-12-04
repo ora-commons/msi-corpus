@@ -59,9 +59,10 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - BBC News
+  - PBS News
   outlet_classes:
   - public_broadcaster
   highest_reliability_tier: 1
@@ -250,3 +251,9 @@ The Pentagon press office referred BBC News questions about the case to the just
 **Publication date:** 2026-12-03
 **Title:** Fort Hood attacker to appeal firing squad execution to US Supreme Court
 **URL:** https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o
+
+### src_late_acc102d54a9eef56 — PBS News, public_broadcaster, Tier 1, originating
+**Publication date:** 2026-12-03
+**Title:** News Wrap: Execution of Fort Hood shooter rescheduled to Saturday
+**URL:** https://www.pbs.org/newshour/show/news-wrap-execution-of-fort-hood-shooter-rescheduled-to-saturday
+**Added after publication:** true
