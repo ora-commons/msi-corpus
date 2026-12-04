@@ -1,9 +1,19 @@
 ---
 headline: Supreme Court to hear case on Arizona voter purges and citizenship rules
-secondary_headline: Ruling could reshape late voter-roll removals before the 2028 election
+secondary_headline: Ruling could reshape late voter-roll removals before the 2028
+  election
 publish_date: '2026-12-04'
-lede: The U.S. Supreme Court will hear oral arguments on Dec. 8 in RNC v. Mi Familia Vota, a case examining whether Arizona may search voter rolls for suspected noncitizens near elections and require proof of citizenship from some registrants. A decision expected next year could narrow the federal ban on systematic voter-roll removals and shape election rules for the 2028 presidential race.
-nut_graf: The case pits the Republican National Committee and the Trump administration's Justice Department against Mi Familia Vota, Democrats and other voting-rights groups over whether Arizona's 2022 laws comply with the National Voter Registration Act. The ruling matters because states could use the SAVE system for last-minute voter-roll removals if the 90-day quiet period is weakened, while opponents say database errors can cause eligible citizens to lose their registrations.
+lede: The U.S. Supreme Court will hear oral arguments on Dec. 8 in RNC v. Mi Familia
+  Vota, a case examining whether Arizona may search voter rolls for suspected noncitizens
+  near elections and require proof of citizenship from some registrants. A decision
+  expected next year could narrow the federal ban on systematic voter-roll removals
+  and shape election rules for the 2028 presidential race.
+nut_graf: The case pits the Republican National Committee and the Trump administration's
+  Justice Department against Mi Familia Vota, Democrats and other voting-rights groups
+  over whether Arizona's 2022 laws comply with the National Voter Registration Act.
+  The ruling matters because states could use the SAVE system for last-minute voter-roll
+  removals if the 90-day quiet period is weakened, while opponents say database errors
+  can cause eligible citizens to lose their registrations.
 primary_entities:
 - U.S. Supreme Court
 - Arizona
@@ -50,7 +60,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -157,108 +168,53 @@ related_stories:
   headline: DOJ takes California voter-roll dispute to Supreme Court
   publish_date: '2026-11-02'
   relation: related
-  strength: 0.7012
+  strength: 0.7008
 - slug: 2026-11-03-voters-decide-145-state-ballot-measures-in-a-midterm-election
   headline: Voters decide 145 state ballot measures in a midterm election
   publish_date: '2026-11-03'
   relation: related
-  strength: 0.6961
+  strength: 0.6955
 - slug: 2026-11-03-early-voting-advances-as-trump-administration-pressures-state-elections
   headline: Early voting advances as Trump administration pressures state elections
   publish_date: '2026-11-03'
   relation: related
-  strength: 0.6931
+  strength: 0.6928
 - slug: 2026-10-24-california-registrars-face-48-hour-doj-deadline-over-suspected-noncitizen-ballot
-  headline: California registrars face 48-hour DOJ deadline over suspected noncitizen ballots
+  headline: California registrars face 48-hour DOJ deadline over suspected noncitizen
+    ballots
   publish_date: '2026-10-24'
   relation: related
-  strength: 0.7179
+  strength: 0.718
 - slug: 2026-10-26-justice-department-asks-washington-to-hold-ballots-from-suspected-noncitizens
   headline: Justice Department asks Washington to hold ballots from suspected noncitizens
   publish_date: '2026-10-26'
   relation: related
-  strength: 0.7102
+  strength: 0.7105
 - slug: 2026-10-29-justice-department-appeals-ruling-on-california-s-disputed-ballots
   headline: Justice Department appeals ruling on California's disputed ballots
   publish_date: '2026-10-29'
   relation: related
-  strength: 0.696
+  strength: 0.6946
 - slug: 2026-10-30-judge-orders-trump-administration-to-turn-over-disputed-california-voter-list
-  headline: Judge orders Trump administration to turn over disputed California voter list
+  headline: Judge orders Trump administration to turn over disputed California voter
+    list
   publish_date: '2026-10-30'
   relation: related
-  strength: 0.6879
-- slug: 2026-10-29-ballot-disputes-span-three-states-as-midterms-near
-  headline: Ballot disputes span three states as midterms near
-  publish_date: '2026-10-29'
-  relation: related
-  strength: 0.6879
-- slug: 2026-10-28-federal-judge-says-doj-lost-all-26-voter-cases-cut-nevada-claim-to-185
-  headline: Federal judge says DOJ lost all 26 voter cases, cut Nevada claim to 185
-  publish_date: '2026-10-28'
-  relation: related
-  strength: 0.688
-- slug: 2026-07-01-supreme-court-to-weigh-gop-bid-to-shrink-voter-roll-purge-ban
-  headline: Supreme Court to weigh GOP bid to shrink voter roll purge ban
-  publish_date: '2026-07-01'
-  relation: related
-  strength: 0.8576
-- slug: 2026-10-05-supreme-court-opens-new-term-with-cases-on-climate-voting-guns-religion
-  headline: Supreme Court opens new term with cases on climate, voting, guns, religion
-  publish_date: '2026-10-05'
-  relation: related
-  strength: 0.7005
-- slug: 2026-06-29-arizona-proof-of-citizenship-voting-law-heads-to-supreme-court
-  headline: Arizona proof-of-citizenship voting law heads to Supreme Court
-  publish_date: '2026-06-29'
-  relation: related
-  strength: 0.8247
-- slug: 2026-09-26-supreme-court-allows-federal-database-to-check-voter-citizenship
-  headline: Supreme Court allows federal database to check voter citizenship
-  publish_date: '2026-09-26'
-  relation: related
-  strength: 0.7017
-- slug: 2026-09-25-supreme-court-lifts-restrictions-on-federal-voter-citizenship-database
-  headline: Supreme Court lifts restrictions on federal voter citizenship database
-  publish_date: '2026-09-25'
-  relation: related
-  strength: 0.699
-- slug: 2026-08-11-state-election-officials-tighten-voter-rolls-amid-trump-push
-  headline: State election officials tighten voter rolls amid Trump push
-  publish_date: '2026-08-11'
-  relation: related
-  strength: 0.6892
-- slug: 2026-04-18-arizona-judge-backs-recorder-s-expanded-authority-in-county-election-dispute
-  headline: Arizona judge backs recorder's expanded authority in county election dispute
-  publish_date: '2026-04-18'
-  relation: related
-  strength: 0.7217
-- slug: 2026-07-08-state-officials-push-back-after-doj-threatens-prosecution-over-noncitizen-voting
-  headline: State officials push back after DOJ threatens prosecution over noncitizen voting
-  publish_date: '2026-07-08'
-  relation: related
-  strength: 0.6952
-- slug: 2026-02-12-house-gop-advances-save-america-act-voter-id-push-ahead-of-midterms
-  headline: House GOP advances SAVE America Act voter ID push ahead of midterms
-  publish_date: '2026-02-12'
-  relation: related
-  strength: 0.7102
-- slug: 2026-03-07-states-advance-proof-of-citizenship-voting-laws-as-senate-filibuster-stalls-fede
-  headline: States advance proof-of-citizenship voting laws as Senate filibuster stalls federal bill
-  publish_date: '2026-03-07'
-  relation: related
-  strength: 0.698
+  strength: 0.6876
 image:
   url: /articles/2026-12-04-supreme-court-to-hear-case-on-arizona-voter-purges-and-citizenship-rules.png
-  alt: "Illustration accompanying article: Supreme Court to hear case on Arizona voter purges and citizenship rules"
+  alt: 'Illustration accompanying article: Supreme Court to hear case on Arizona voter
+    purges and citizenship rules'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Supreme Court to hear case on Arizona voter purges and citizenship rules
 
 **Subtype:** fact

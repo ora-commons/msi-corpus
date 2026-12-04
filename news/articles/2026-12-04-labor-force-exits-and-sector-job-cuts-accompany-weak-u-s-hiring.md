@@ -1,9 +1,20 @@
 ---
 headline: Labor-force exits and sector job cuts accompany weak U.S. hiring
-secondary_headline: Oxford Economics says most workers lack bargaining power in weak hiring
+secondary_headline: Oxford Economics says most workers lack bargaining power in weak
+  hiring
 publish_date: '2026-12-04'
-lede: NPR's Scott Horsley said a hundred seventy-eight thousand people dropped out of the U.S. labor force in November as restaurants, retailers and delivery companies cut jobs and healthcare hiring slowed. Oxford Economics' Matthew Martin said weaker hiring left unemployed people competing with many others for a limited number of jobs, while most workers felt they had little bargaining power to seek higher wages or leave jobs for better pay. Horsley said average wages rose 3% from a year earlier, almost certainly not enough to keep pace with inflation.
-nut_graf: NPR's reporting portrayed a labor market in which unemployed people face a limited number of openings and Oxford Economics' Matthew Martin said most workers lacked bargaining power to seek raises or switch employers. Horsley said more discouraged workers would make economic growth harder, while the Federal Reserve remained focused primarily on inflation above its 2% target.
+lede: NPR's Scott Horsley said a hundred seventy-eight thousand people dropped out
+  of the U.S. labor force in November as restaurants, retailers and delivery companies
+  cut jobs and healthcare hiring slowed. Oxford Economics' Matthew Martin said weaker
+  hiring left unemployed people competing with many others for a limited number of
+  jobs, while most workers felt they had little bargaining power to seek higher wages
+  or leave jobs for better pay. Horsley said average wages rose 3% from a year earlier,
+  almost certainly not enough to keep pace with inflation.
+nut_graf: NPR's reporting portrayed a labor market in which unemployed people face
+  a limited number of openings and Oxford Economics' Matthew Martin said most workers
+  lacked bargaining power to seek raises or switch employers. Horsley said more discouraged
+  workers would make economic growth harder, while the Federal Reserve remained focused
+  primarily on inflation above its 2% target.
 primary_entities:
 - United States
 - Labor Department
@@ -56,7 +67,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -77,12 +89,15 @@ figures:
   series_id: U6RATE
   transformation: raw
   as_of: '2026-12-04'
-  caption: FRED's broader U-6 underemployment rate stood at 7.5% as of December 4, 2026. It includes discouraged workers and people working part time involuntarily.
+  caption: FRED's broader U-6 underemployment rate stood at 7.5% as of December 4,
+    2026. It includes discouraged workers and people working part time involuntarily.
 - source: fred
   series_id: FRBATLWGT3MMAUMHWGO
   transformation: raw
   as_of: '2026-12-04'
-  caption: The Atlanta Fed's median wage-growth tracker stood at 3.9% as of December 4, 2026. Its three-month moving average measures composition-adjusted wage growth for continuously employed workers.
+  caption: The Atlanta Fed's median wage-growth tracker stood at 3.9% as of December
+    4, 2026. Its three-month moving average measures composition-adjusted wage growth
+    for continuously employed workers.
 figures_aggregate:
   count: 3
   series_ids:
@@ -178,104 +193,44 @@ related_stories:
   headline: Treasury yields fall after U.S. unemployment dips to 4%
   publish_date: '2026-12-04'
   relation: related
-  strength: 0.7682
+  strength: 0.7687
 - slug: 2026-12-04-us-hiring-diverges-by-sector-as-wage-growth-trails-inflation
   headline: US hiring diverges by sector as wage growth trails inflation
   publish_date: '2026-12-04'
   relation: related
-  strength: 0.7679
+  strength: 0.7678
 - slug: 2026-12-04-us-employment-falls-by-6-000-in-november-as-unemployment-rate-slips
   headline: US employment falls by 6,000 in November as unemployment rate slips
   publish_date: '2026-12-04'
   relation: related
-  strength: 0.7625
+  strength: 0.7636
 - slug: 2026-12-04-u-s-employers-expected-to-add-90-000-jobs-in-november
   headline: U.S. employers expected to add 90,000 jobs in November
   publish_date: '2026-12-04'
   relation: related
-  strength: 0.7185
+  strength: 0.7181
 - slug: 2026-12-03-u-s-jobless-claims-fall-to-181-000-in-a-low-hire-labor-market
   headline: U.S. jobless claims fall to 181,000 in a low-hire labor market
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.712
+  strength: 0.7124
 - slug: 2026-12-03-simons-questions-reliability-of-u-s-jobless-claims-amid-thanksgiving-noise
-  headline: Simons questions reliability of U.S. jobless claims amid Thanksgiving noise
+  headline: Simons questions reliability of U.S. jobless claims amid Thanksgiving
+    noise
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.7088
+  strength: 0.7093
 - slug: 2026-12-01-u-s-job-openings-climb-to-7-7-million-in-october
   headline: U.S. job openings climb to 7.7 million in October
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7177
+  strength: 0.7188
 - slug: 2026-11-28-u-s-jobs-industry-and-consumer-sentiment-reports-arrive-this-week
   headline: U.S. jobs, industry and consumer sentiment reports arrive this week
   publish_date: '2026-11-28'
   relation: related
-  strength: 0.7179
-- slug: 2026-11-19-labor-department-reports-203-000-weekly-u-s-unemployment-claims
-  headline: Labor Department reports 203,000 weekly U.S. unemployment claims
-  publish_date: '2026-11-19'
-  relation: related
-  strength: 0.7024
-- slug: 2026-11-06-us-employers-expected-to-add-65-000-jobs-in-october-as-inflation-erodes-pay
-  headline: US employers expected to add 65,000 jobs in October as inflation erodes pay
-  publish_date: '2026-11-06'
-  relation: related
-  strength: 0.7392
-- slug: 2026-11-06-us-employers-add-165-000-jobs-in-october-as-unemployment-dips-to-4-1
-  headline: US employers add 165,000 jobs in October as unemployment dips to 4.1%
-  publish_date: '2026-11-06'
-  relation: related
-  strength: 0.7296
-- slug: 2026-11-06-stocks-fall-at-least-3-in-post-election-sell-off-before-nasdaq-rebounds-friday
-  headline: Stocks fall at least 3% in post-election sell-off before NASDAQ rebounds Friday
-  publish_date: '2026-11-06'
-  relation: related
-  strength: 0.7285
-- slug: 2026-11-06-us-employers-add-165-000-jobs-in-october-as-unemployment-rate-slips-to-4-1
-  headline: US employers add 165,000 jobs in October as unemployment rate slips to 4.1%
-  publish_date: '2026-11-06'
-  relation: related
-  strength: 0.7248
-- slug: 2026-11-03-u-s-job-openings-reach-7-5-million-in-september
-  headline: U.S. job openings reach 7.5 million in September
-  publish_date: '2026-11-03'
-  relation: related
-  strength: 0.7182
-- slug: 2026-10-11-u-s-employers-add-29-000-jobs-as-job-searches-take-longer
-  headline: U.S. employers add 29,000 jobs as job searches take longer
-  publish_date: '2026-10-11'
-  relation: related
-  strength: 0.7241
-- slug: 2026-10-02-us-employers-add-29-000-jobs-in-september-as-labor-market-cools
-  headline: US employers add 29,000 jobs in September as labor market cools
-  publish_date: '2026-10-02'
-  relation: related
-  strength: 0.7123
-- slug: 2026-08-27-u-s-weekly-unemployment-claims-fall-by-4-000
-  headline: U.S. weekly unemployment claims fall by 4,000
-  publish_date: '2026-08-27'
-  relation: related
-  strength: 0.7256
-- slug: 2026-01-07-job-openings-near-5-year-low-in-november-as-low-hire-low-fire-market-persists
-  headline: Job openings near 5-year low in November as low-hire, low-fire market persists
-  publish_date: '2026-01-07'
-  relation: related
-  strength: 0.7642
-- slug: 2026-07-03-u-s-unemployment-holds-at-4-2-in-june-quits-and-wage-growth-signal-cooling
-  headline: U.S. unemployment holds at 4.2% in June; quits and wage growth signal cooling
-  publish_date: '2026-07-03T00:00:00Z'
-  relation: related
-  strength: 0.704
-- slug: 2026-02-06-u-s-job-openings-fall-to-lowest-level-in-over-5-years
-  headline: U.S. job openings fall to lowest level in over 5 years
-  publish_date: '2026-02-06'
-  relation: related
-  strength: 0.7314
+  strength: 0.7186
 ---
-
 ## Labor-force exits and sector job cuts accompany weak U.S. hiring
 
 **Subtype:** fact
