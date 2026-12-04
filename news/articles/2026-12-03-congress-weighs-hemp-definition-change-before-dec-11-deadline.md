@@ -186,6 +186,8 @@ related_stories:
   publish_date: '2026-04-09'
   relation: related
   strength: 0.7314
+analyses:
+- '2026-12-03-congress-weighing-hemp-changes-as-square-has-dropped-hemp-businesses'
 ---
 ## Congress weighs hemp definition change before Dec. 11 deadline
 
@@ -233,3 +235,8 @@ Hayes said: “Zooming out, the legal change of moving hemp back into a schedule
 **Publication date:** 2026-12-03
 **Title:** ‘Inching closer to deadline,’ Maine businesses grapple with new hemp regulations
 **URL:** https://www.newsfromthestates.com/article/inching-closer-deadline-maine-businesses-grapple-new-hemp-regulations
+
+---
+
+<!-- analysis-link:2026-12-03-congress-weighing-hemp-changes-as-square-has-dropped-hemp-businesses -->
+**Going deeper:** [Read MSI's analysis of the hemp deadline’s commercial effects →](/analyses/2026-12-03-congress-weighing-hemp-changes-as-square-has-dropped-hemp-businesses)

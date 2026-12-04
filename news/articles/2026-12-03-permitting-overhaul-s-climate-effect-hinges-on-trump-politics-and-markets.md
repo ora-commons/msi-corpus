@@ -209,6 +209,8 @@ related_stories:
   publish_date: '2026-11-28'
   relation: related
   strength: 0.8003
+analyses:
+- '2026-12-03-baaja-s-faster-permits-leave-emissions-to-project-mix'
 ---
 ## Permitting overhaul's climate effect hinges on Trump, politics and markets
 
@@ -259,3 +261,8 @@ What a Thursday signature sets in motion is a 150-day clock for challenges to pr
 **Publication date:** 2026-12-03
 **Title:** The big Baaja permit reform is coming, speeding up all sorts of projects – for climate good or ill
 **URL:** https://www.theguardian.com/environment/2026/dec/03/baaja-environment-permitting-bill-congress
+
+---
+
+<!-- analysis-link:2026-12-03-baaja-s-faster-permits-leave-emissions-to-project-mix -->
+**Going deeper:** [Read MSI's analysis of Baaja’s climate trade-offs →](/analyses/2026-12-03-baaja-s-faster-permits-leave-emissions-to-project-mix)
