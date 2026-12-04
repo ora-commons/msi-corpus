@@ -1,9 +1,17 @@
 ---
 headline: Trump says Warsh called to praise U.S. economy as Fed hike nears
-secondary_headline: Fed spokesperson declined comment as key inflation gauge rose 3.3%
+secondary_headline: Fed spokesperson declined comment as key inflation gauge rose
+  3.3%
 publish_date: '2026-12-03'
-lede: President Donald Trump said on December 3 that Federal Reserve chair Kevin Warsh called him that morning to praise the U.S. economy. Trump then joked that Warsh would next say the Fed had to raise interest rates, while a Fed spokesperson declined to comment on the reported call. Investors and economists expect a key-rate increase next week as prices excluding food and energy rose 3.3% from a year earlier.
-nut_graf: The reported contact places the central bank’s political independence in focus as Trump continues to press for rates to remain unchanged. Warsh, whom Trump appointed in January, chairs the Fed as another increase is expected and inflation remains above the 2% target, while the Fed has not confirmed the reported call.
+lede: President Donald Trump said on December 3 that Federal Reserve chair Kevin Warsh
+  called him that morning to praise the U.S. economy. Trump then joked that Warsh
+  would next say the Fed had to raise interest rates, while a Fed spokesperson declined
+  to comment on the reported call. Investors and economists expect a key-rate increase
+  next week as prices excluding food and energy rose 3.3% from a year earlier.
+nut_graf: The reported contact places the central bank’s political independence in
+  focus as Trump continues to press for rates to remain unchanged. Warsh, whom Trump
+  appointed in January, chairs the Fed as another increase is expected and inflation
+  remains above the 2% target, while the Fed has not confirmed the reported call.
 primary_entities:
 - Donald Trump
 - Kevin Warsh
@@ -46,7 +54,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -148,9 +157,10 @@ related_stories:
   headline: Federal Reserve likely to hold rates as inflation stays above target
   publish_date: '2026-10-27'
   relation: related
-  strength: 0.7833
+  strength: 0.7832
 - slug: 2026-09-18-warsh-raises-rates-for-the-first-time-in-three-years-as-trump-stands-by-fed-chai
-  headline: Warsh raises rates for the first time in three years as Trump stands by Fed chair
+  headline: Warsh raises rates for the first time in three years as Trump stands by
+    Fed chair
   publish_date: '2026-09-18'
   relation: related
   strength: 0.8821
@@ -163,89 +173,29 @@ related_stories:
   headline: Trump demands '1%, or less' as Bessent intervenes to lower yields
   publish_date: '2026-09-19'
   relation: related
-  strength: 0.8175
+  strength: 0.8176
 - slug: 2026-09-17-trump-accuses-fed-policymakers-of-acting-against-him-for-political-reasons
   headline: Trump accuses Fed policymakers of acting against him for political reasons
   publish_date: '2026-09-17'
   relation: related
-  strength: 0.7952
+  strength: 0.7954
 - slug: 2026-09-16-fed-raises-benchmark-rate-a-quarter-point-to-3-75--4-first-hike-since-2023
-  headline: Fed raises benchmark rate a quarter-point to 3.75%-4%, first hike since 2023
+  headline: Fed raises benchmark rate a quarter-point to 3.75%-4%, first hike since
+    2023
   publish_date: '2026-09-16'
   relation: related
-  strength: 0.7872
+  strength: 0.7873
 - slug: 2026-09-13-trump-again-calls-on-fed-to-cut-rates-as-hike-is-expected
   headline: Trump again calls on Fed to cut rates as hike is expected
   publish_date: '2026-09-13'
   relation: related
-  strength: 0.7829
+  strength: 0.7832
 - slug: 2026-08-27-warsh-faces-pressure-to-clarify-inflation-views-at-jackson-hole-speech
   headline: Warsh faces pressure to clarify inflation views at Jackson Hole speech
   publish_date: '2026-08-27'
   relation: related
-  strength: 0.7813
-- slug: 2026-07-28-fed-chair-warsh-faces-pressure-to-hike-rates-as-inflation-holds-above-target
-  headline: Fed Chair Warsh faces pressure to hike rates as inflation holds above target
-  publish_date: '2026-07-28'
-  relation: related
-  strength: 0.8074
-- slug: 2026-07-15-warsh-does-not-confirm-trump-communication-in-senate-testimony
-  headline: Warsh does not confirm Trump communication in Senate testimony
-  publish_date: '2026-07-15'
-  relation: related
-  strength: 0.8107
-- slug: 2026-08-04-warsh-points-to-market-tightening-as-fomc-holds-rates-despite-inflation
-  headline: Warsh points to market tightening as FOMC holds rates despite inflation
-  publish_date: '2026-08-04'
-  relation: related
-  strength: 0.7823
-- slug: 2026-05-21-trump-swears-in-kevin-warsh-as-fed-chair-in-white-house-ceremony-calls-for-econo
-  headline: Trump swears in Kevin Warsh as Fed chair in White House ceremony, calls for economic stimulus
-  publish_date: '2026-05-21'
-  relation: related
-  strength: 0.8227
-- slug: 2026-05-23-trump-swears-in-kevin-warsh-as-fed-chair-at-white-house-ceremony
-  headline: Trump swears in Kevin Warsh as Fed chair at White House ceremony
-  publish_date: '2026-05-23'
-  relation: related
-  strength: 0.8187
-- slug: 2026-06-17-warsh-leads-first-fed-meeting-as-inflation-holds-above-target
-  headline: Warsh leads first Fed meeting as inflation holds above target
-  publish_date: '2026-06-17'
-  relation: related
-  strength: 0.8028
-- slug: 2026-05-22-warsh-sworn-in-as-fed-chair-in-white-house-ceremony-trump-vows-independence
-  headline: Warsh sworn in as Fed chair in White House ceremony, Trump vows independence
-  publish_date: '2026-05-22'
-  relation: related
-  strength: 0.8103
-- slug: 2026-02-01-trump-nominates-kevin-warsh-to-chair-the-federal-reserve-replacing-powell
-  headline: Trump nominates Kevin Warsh to chair the Federal Reserve, replacing Powell
-  publish_date: '2026-02-01'
-  relation: related
-  strength: 0.8211
-- slug: 2026-05-14-senate-confirms-kevin-warsh-as-federal-reserve-chairman
-  headline: Senate confirms Kevin Warsh as Federal Reserve chairman
-  publish_date: '2026-05-14'
-  relation: related
-  strength: 0.8035
-- slug: 2026-04-26-warsh-edges-closer-to-becoming-fed-chair-but-rate-cut-may-still-wait
-  headline: Warsh edges closer to becoming Fed chair but rate cut may still wait
-  publish_date: '2026-04-26'
-  relation: related
-  strength: 0.8069
-- slug: 2026-01-29-trump-nominates-kevin-warsh-to-chair-the-federal-reserve-to-replace-powell
-  headline: Trump nominates Kevin Warsh to chair the Federal Reserve, to replace Powell
-  publish_date: '2026-01-29'
-  relation: related
-  strength: 0.8151
-- slug: 2026-05-14-senate-confirms-kevin-warsh-to-lead-federal-reserve-replacing-powell
-  headline: Senate Confirms Kevin Warsh to Lead Federal Reserve, Replacing Powell
-  publish_date: '2026-05-14'
-  relation: related
-  strength: 0.7912
+  strength: 0.7815
 ---
-
 ## Trump says Warsh called to praise U.S. economy as Fed hike nears
 
 **Subtype:** fact
