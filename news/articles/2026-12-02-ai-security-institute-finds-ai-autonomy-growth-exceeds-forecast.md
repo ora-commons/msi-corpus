@@ -208,6 +208,8 @@ related_stories:
   publish_date: '2026-09-19'
   relation: related
   strength: 0.7299
+analyses:
+- '2026-12-02-capability-evidence-cyber-incident-and-endorsement-converge-in-burnham-s-ai-poli'
 ---
 ## AI Security Institute finds AI autonomy growth exceeds forecast
 
@@ -256,3 +258,8 @@ Burnham hopes to become a global dealmaker when the UK takes over the G20 presid
 **Publication date:** 2026-12-02
 **Title:** ‘A line in the sand’: how Andy Burnham woke up to AI risks
 **URL:** https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards
+
+---
+
+<!-- analysis-link:2026-12-02-capability-evidence-cyber-incident-and-endorsement-converge-in-burnham-s-ai-poli -->
+**Going deeper:** [Read MSI's analysis of Burnham’s AI policy shift →](/analyses/2026-12-02-capability-evidence-cyber-incident-and-endorsement-converge-in-burnham-s-ai-poli)
