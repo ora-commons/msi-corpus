@@ -69,7 +69,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - The Wall Street Journal
   outlet_classes:
@@ -242,3 +242,10 @@ Importers and customs brokers warn that the changes will increase the compliance
 **Publication date:** 2026-12-03
 **Title:** Customs Cracks Down at the Border, Rattling U.S. Importers
 **URL:** https://www.wsj.com/logistics-report/customs-cracks-down-at-the-border-rattling-u-s-importers-6b4ba5be
+
+### src_late_343ad58859560797 — The Wall Street Journal, national_daily, Tier 1, originating
+**Author:** Paul Berger
+**Publication date:** 2026-12-04
+**Title:** Small Importers Worry About Customs Crackdown
+**URL:** https://www.wsj.com/logistics-report/small-importers-worry-about-customs-crackdown-d65a6771
+**Added after publication:** true

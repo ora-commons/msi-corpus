@@ -2,8 +2,18 @@
 headline: Four transgender women in men’s ICE facilities report abuse and isolation
 secondary_headline: Supreme Court prison-care ruling does not cover immigration detention
 publish_date: '2026-12-04'
-lede: A Guardian investigation based on interviews with four transgender women, court records and interviews with attorneys found that women in men’s ICE facilities reported alleged sexual harassment or assault, prolonged isolation and denial of gender-affirming care. The women were detained or recently detained in California, Mississippi and Michigan. ICE did not respond to a request for comment; DHS said ICE personnel follow the highest professional standard and takes allegations seriously, while CoreCivic denied that transgender detainees receive fewer rights.
-nut_graf: The findings follow a January 2025 executive order that removed federal custody protections for transgender people and required detention based on assigned gender at birth. A recent Supreme Court ruling requiring gender-affirming care in federal prisons does not cover immigration detention, where advocates say transgender women have been left without the protections applied in the criminal justice system.
+lede: A Guardian investigation based on interviews with four transgender women, court
+  records and interviews with attorneys found that women in men’s ICE facilities reported
+  alleged sexual harassment or assault, prolonged isolation and denial of gender-affirming
+  care. The women were detained or recently detained in California, Mississippi and
+  Michigan. ICE did not respond to a request for comment; DHS said ICE personnel follow
+  the highest professional standard and takes allegations seriously, while CoreCivic
+  denied that transgender detainees receive fewer rights.
+nut_graf: The findings follow a January 2025 executive order that removed federal
+  custody protections for transgender people and required detention based on assigned
+  gender at birth. A recent Supreme Court ruling requiring gender-affirming care in
+  federal prisons does not cover immigration detention, where advocates say transgender
+  women have been left without the protections applied in the criminal justice system.
 primary_entities:
 - Donald Trump
 - The Guardian
@@ -52,7 +62,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -154,104 +165,44 @@ related_stories:
   headline: Tennessee coalition joins lawsuit over treatment of pregnant detainees
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.7319
+  strength: 0.7305
 - slug: 2026-12-02-ice-records-show-more-than-800-pregnant-immigrants-held-at-least-43-days-on-aver
-  headline: ICE records show more than 800 pregnant immigrants held at least 43 days on average
+  headline: ICE records show more than 800 pregnant immigrants held at least 43 days
+    on average
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.6979
+  strength: 0.6974
 - slug: 2026-12-01-ice-says-new-detention-standards-deny-detainees-wage-protections
   headline: ICE says new detention standards deny detainees wage protections
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.6891
+  strength: 0.688
 - slug: 2026-11-24-rights-groups-sue-dhs-ice-over-detentions-allegedly-violating-2021-directive
   headline: Rights groups sue DHS, ICE over detentions allegedly violating 2021 directive
   publish_date: '2026-11-24'
   relation: related
-  strength: 0.7291
+  strength: 0.7282
 - slug: 2026-11-20-federal-judge-finds-officials-in-contempt-over-ice-s-immediate-re-detention
   headline: Federal judge finds officials in contempt over ICE’s immediate re-detention
   publish_date: '2026-11-20'
   relation: related
-  strength: 0.693
+  strength: 0.6915
 - slug: 2026-11-17-democrats-gain-oversight-power-over-ice-after-midterm-wins
   headline: Democrats gain oversight power over ICE after midterm wins
   publish_date: '2026-11-17'
   relation: related
-  strength: 0.6906
+  strength: 0.6893
 - slug: 2026-10-21-federal-prison-policy-would-bar-transition-related-treatment
   headline: Federal prison policy would bar transition-related treatment
   publish_date: '2026-10-21'
   relation: related
-  strength: 0.7544
-- slug: 2026-11-03-justice-department-funds-research-on-violence-and-gender-dysphoria
-  headline: Justice Department funds research on violence and gender dysphoria
-  publish_date: '2026-11-03'
-  relation: related
-  strength: 0.6874
+  strength: 0.7543
 - slug: 2026-10-30-democrats-demand-ice-explain-missing-miscarriage-data-for-pregnant-detainees
   headline: Democrats demand ICE explain missing miscarriage data for pregnant detainees
   publish_date: '2026-10-30'
   relation: related
-  strength: 0.6982
-- slug: 2026-10-21-federal-prisons-hold-about-2-000-transgender-people
-  headline: Federal prisons hold about 2,000 transgender people
-  publish_date: '2026-10-21'
-  relation: related
-  strength: 0.7226
-- slug: 2026-10-21-supreme-court-rejects-bid-to-end-gender-affirming-care-in-federal-prisons
-  headline: Supreme Court rejects bid to end gender-affirming care in federal prisons
-  publish_date: '2026-10-21'
-  relation: related
-  strength: 0.7088
-- slug: 2026-10-21-judge-blocks-prison-policy-bureau-cited-zero-evidence-from-health-professionals
-  headline: Judge blocks prison policy; Bureau cited zero evidence from health professionals
-  publish_date: '2026-10-21'
-  relation: related
-  strength: 0.6999
-- slug: 2026-09-28-trump-administration-appeals-transgender-inmate-care-ruling-to-supreme-court
-  headline: Trump administration appeals transgender inmate care ruling to Supreme Court
-  publish_date: '2026-09-28'
-  relation: related
-  strength: 0.7274
-- slug: 2026-09-15-ice-has-no-miscarriage-data-since-october-2025-documents-show
-  headline: ICE has no miscarriage data since October 2025, documents show
-  publish_date: '2026-09-15'
-  relation: related
-  strength: 0.7261
-- slug: 2026-09-21-ice-removes-detainees-with-final-removal-orders-from-online-locator
-  headline: ICE removes detainees with final removal orders from online locator
-  publish_date: '2026-09-21'
-  relation: related
-  strength: 0.7113
-- slug: 2026-09-19-ice-stopped-tracking-miscarriages-as-pregnant-detainee-arrests-rise
-  headline: ICE stopped tracking miscarriages as pregnant detainee arrests rise
-  publish_date: '2026-09-19'
-  relation: related
-  strength: 0.7054
-- slug: 2026-09-04-california-ice-facility-bans-contact-visits-as-detainees-organize
-  headline: California ICE facility bans contact visits as detainees organize
-  publish_date: '2026-09-04'
-  relation: related
-  strength: 0.6874
-- slug: 2026-07-28-california-ice-facility-fails-every-court-ordered-health-standard-monitor-finds
-  headline: California ICE facility fails every court-ordered health standard, monitor finds
-  publish_date: '2026-07-28'
-  relation: related
-  strength: 0.7143
-- slug: 2026-07-29-judge-says-trump-administration-violated-order-on-transgender-inmate-transfers
-  headline: Judge says Trump administration violated order on transgender inmate transfers
-  publish_date: '2026-07-29'
-  relation: related
-  strength: 0.7066
-- slug: 2026-06-26-un-demands-independent-investigations-into-deaths-in-us-immigration-custody
-  headline: UN demands independent investigations into deaths in US immigration custody
-  publish_date: '2026-06-26'
-  relation: related
-  strength: 0.6935
+  strength: 0.6981
 ---
-
 ## Four transgender women in men’s ICE facilities report abuse and isolation
 
 **Subtype:** fact

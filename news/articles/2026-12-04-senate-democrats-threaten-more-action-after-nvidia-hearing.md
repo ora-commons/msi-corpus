@@ -1,9 +1,17 @@
 ---
 headline: Senate Democrats threaten more action after Nvidia hearing
-secondary_headline: Bipartisan senators question Huang over China chips and personal conduct
+secondary_headline: Bipartisan senators question Huang over China chips and personal
+  conduct
 publish_date: '2026-12-04'
-lede: Nvidia president and CEO Jensen Huang faced a contentious Senate hearing over lawmakers' concerns that advanced chips were reaching China and over his admitted affair with Alice Huang. Democrats said they would take further action, while Elizabeth Warren accused Huang of prioritizing money over public safety and Pete Ricketts said he did not believe Huang's account.
-nut_graf: The testimony brought Huang's credibility and Nvidia's legal limits on China sales into the same national-security dispute. Democrats said they would continue pressing Huang and the Trump administration, but the hearing did not resolve the questions about chip diversion or Huang's relationship with Alice Huang.
+lede: Nvidia president and CEO Jensen Huang faced a contentious Senate hearing over
+  lawmakers' concerns that advanced chips were reaching China and over his admitted
+  affair with Alice Huang. Democrats said they would take further action, while Elizabeth
+  Warren accused Huang of prioritizing money over public safety and Pete Ricketts
+  said he did not believe Huang's account.
+nut_graf: The testimony brought Huang's credibility and Nvidia's legal limits on China
+  sales into the same national-security dispute. Democrats said they would continue
+  pressing Huang and the Trump administration, but the hearing did not resolve the
+  questions about chip diversion or Huang's relationship with Alice Huang.
 primary_entities:
 - Jensen Huang
 - Nvidia
@@ -49,7 +57,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -151,104 +160,43 @@ related_stories:
   headline: Senators grill Nvidia CEO Huang over China chip smuggling and his affair
   publish_date: '2026-12-04'
   relation: related
-  strength: 0.9
+  strength: 0.8999
 - slug: 2026-12-03-senate-democrats-escalate-scrutiny-of-nvidia-ceo-jensen-huang
   headline: Senate Democrats escalate scrutiny of Nvidia CEO Jensen Huang
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.8514
+  strength: 0.8509
 - slug: 2026-12-03-ricketts-challenges-huang-s-credibility-and-urges-nvidia-board-subpoena
   headline: Ricketts challenges Huang’s credibility and urges Nvidia board subpoena
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.8486
+  strength: 0.8487
 - slug: 2026-12-03-huang-tells-senate-he-believes-computers-with-nvidia-chips-are-being-smuggled
   headline: Huang tells Senate he believes computers with Nvidia chips are being smuggled
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.842
+  strength: 0.8421
 - slug: 2026-12-03-jensen-huang-to-tell-senate-nvidia-now-sees-china-chip-risks
   headline: Jensen Huang to tell Senate Nvidia now sees China chip risks
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.8411
+  strength: 0.8409
 - slug: 2026-12-02-warren-expects-senate-inquiry-into-nvidia-s-china-chip-sales
   headline: Warren expects Senate inquiry into Nvidia's China chip sales
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8424
+  strength: 0.8426
 - slug: 2026-12-04-nvidia-succession-questions-persist-after-huang-s-senate-testimony
   headline: Nvidia succession questions persist after Huang's Senate testimony
   publish_date: '2026-12-04'
   relation: related
-  strength: 0.8238
+  strength: 0.8233
 - slug: 2026-12-03-huang-tells-senators-he-never-reported-affair-to-federal-government
   headline: Huang tells senators he never reported affair to federal government
   publish_date: '2026-12-03'
   relation: related
   strength: 0.8286
-- slug: 2026-12-03-huang-admits-hiding-affair-as-senators-seek-clarity-on-security-clearance
-  headline: Huang admits hiding affair as senators seek clarity on security clearance
-  publish_date: '2026-12-03'
-  relation: related
-  strength: 0.8213
-- slug: 2026-12-03-nvidia-ceo-jensen-huang-acknowledges-chip-smuggling-into-china
-  headline: Nvidia CEO Jensen Huang acknowledges chip smuggling into China
-  publish_date: '2026-12-03'
-  relation: related
-  strength: 0.811
-- slug: 2026-12-01-house-hearing-examines-nvidia-s-china-chip-sales-and-jensen-huang-s-testimony
-  headline: House hearing examines Nvidia's China chip sales and Jensen Huang's testimony
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.8223
-- slug: 2026-12-03-huang-says-china-wants-access-to-the-most-sophisticated-ai-chips
-  headline: Huang says China wants access to the most sophisticated AI chips
-  publish_date: '2026-12-03'
-  relation: related
-  strength: 0.8067
-- slug: 2026-12-03-huang-says-megaspeed-blocked-some-nvidia-inspections-of-chip-boxes
-  headline: Huang says Megaspeed blocked some Nvidia inspections of chip boxes
-  publish_date: '2026-12-03'
-  relation: related
-  strength: 0.8055
-- slug: 2026-12-03-bessent-alleges-lutnick-stalled-megaspeed-trade-blacklist-effort
-  headline: Bessent alleges Lutnick stalled Megaspeed trade blacklist effort
-  publish_date: '2026-12-03'
-  relation: related
-  strength: 0.8049
-- slug: 2026-12-02-lawmakers-fault-nvidia-ceo-jensen-huang-after-closed-door-testimony
-  headline: Lawmakers fault Nvidia CEO Jensen Huang after closed-door testimony
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.8061
-- slug: 2026-12-03-nvidia-ceo-jensen-huang-tells-senate-ai-chips-likely-smuggled-into-china
-  headline: Nvidia CEO Jensen Huang tells Senate AI chips likely smuggled into China
-  publish_date: '2026-12-03'
-  relation: related
-  strength: 0.7982
-- slug: 2026-12-03-john-kennedy-prepares-export-control-questions-for-nvidia-ceo-jensen-huang
-  headline: John Kennedy prepares export-control questions for Nvidia CEO Jensen Huang
-  publish_date: '2026-12-03'
-  relation: related
-  strength: 0.7958
-- slug: 2026-12-02-wyden-and-warren-demand-nvidia-explain-revenue-reporting-change
-  headline: Wyden and Warren demand Nvidia explain revenue-reporting change
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.8023
-- slug: 2026-12-02-republican-lawmakers-fault-jensen-huang-s-answers-on-an-alleged-china-spy
-  headline: Republican lawmakers fault Jensen Huang's answers on an alleged China spy
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.8012
-- slug: 2026-11-29-jensen-huang-set-to-face-house-and-senate-scrutiny-over-alice-huang
-  headline: Jensen Huang set to face House and Senate scrutiny over Alice Huang
-  publish_date: '2026-11-29'
-  relation: related
-  strength: 0.8093
 ---
-
 ## Senate Democrats threaten more action after Nvidia hearing
 
 **Subtype:** fact
