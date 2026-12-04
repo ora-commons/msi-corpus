@@ -63,7 +63,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -208,3 +208,10 @@ The Supreme Court's action leaves the student's request for an exception from tw
 **Publication date:** 2026-12-04
 **Title:** Supreme court rejects emergency appeal for religious exemption to Maine school vaccine rules
 **URL:** https://apnews.com/article/supreme-court-vaccine-maine-6f86aa705fbbc0f919db0113cfc42b18
+
+### src_late_bac59a2690d70285 — Associated Press, wire, Tier 1, originating
+**Author:** Associated Press
+**Publication date:** 2026-12-04
+**Title:** Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements
+**URL:** https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements
+**Added after publication:** true
