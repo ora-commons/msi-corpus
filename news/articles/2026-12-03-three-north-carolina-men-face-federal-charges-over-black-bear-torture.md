@@ -57,10 +57,12 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
+  - The Guardian
   outlet_classes:
+  - national_daily
   - wire
   highest_reliability_tier: 1
   has_originating: true
@@ -191,3 +193,9 @@ In his statement, Ferguson said the conduct described in the indictment cuts aga
 **Publication date:** 2026-12-03
 **Title:** Father and sons are charged with fatally torturing bears
 **URL:** https://apnews.com/article/black-bear-torture-killing-north-carolina-02dfbfaa1979f504a5cfd721dbd14969
+
+### src_late_ffd66827436cb127 — The Guardian, national_daily, Tier 2, originating
+**Publication date:** 2026-12-04
+**Title:** Dozens of bears were tortured and killed by a father and his sons, US prosecutors say
+**URL:** https://www.theguardian.com/us-news/2026/dec/04/bear-torture-arrests-north-carolina
+**Added after publication:** true

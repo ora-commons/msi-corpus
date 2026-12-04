@@ -52,7 +52,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -241,3 +241,10 @@ The broader proposal still required approval in the House, where Republicans hol
 **Publication date:** 2026-12-04
 **Title:** House Republicans try again to curb stock trading by US lawmakers
 **URL:** https://apnews.com/article/congress-stock-trading-bill-ban-republicans-democrats-c26fc452f6e41dbc3e3ba2b400fff876
+
+### src_late_ca33ccc87dfa5420 — Associated Press, wire, Tier 1, originating
+**Author:** Kevin Freking, Associated Press
+**Publication date:** 2026-12-04
+**Title:** House GOP looks to extend stock trading restrictions to the president and Supreme Court
+**URL:** https://www.pbs.org/newshour/politics/house-gop-looks-to-extend-stock-trading-restrictions-to-the-president-and-supreme-court
+**Added after publication:** true
