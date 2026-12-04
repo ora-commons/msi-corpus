@@ -35,7 +35,8 @@ primary_themes:
 - Competing accounts of a jet-bridge confrontation
 topic_tags:
 - government
-storyline_nexus: []
+storyline_nexus:
+- ice-detentions-at-seattle-tacoma-international-airport
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -199,6 +200,7 @@ related_stories:
   relation: related
   strength: 0.7098
 ---
+
 ## Sunday airport protest follows ICE detentions
 
 **Subtype:** fact

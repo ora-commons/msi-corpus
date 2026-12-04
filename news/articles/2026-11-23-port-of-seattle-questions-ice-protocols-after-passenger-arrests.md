@@ -38,7 +38,7 @@ primary_themes:
 topic_tags:
 - law enforcement
 storyline_nexus:
-- us-immigration-enforcement
+- ice-detentions-at-seattle-tacoma-international-airport
 storyline_continuity:
   decision: direct
   selected_prior_ids:
@@ -208,8 +208,9 @@ related_stories:
   relation: related
   strength: 0.7157
 analyses:
-- '2026-11-23-seattle-protocol-inquiry-tests-ice-coordination-after-passenger-arrests'
+- 2026-11-23-seattle-protocol-inquiry-tests-ice-coordination-after-passenger-arrests
 ---
+
 ## Port of Seattle questions ICE protocols after passenger arrests
 
 **Subtype:** fact

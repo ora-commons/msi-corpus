@@ -36,7 +36,7 @@ primary_themes:
 topic_tags:
 - law enforcement
 storyline_nexus:
-- us-immigration-enforcement
+- ice-detentions-at-seattle-tacoma-international-airport
 storyline_continuity:
   decision: topical
   selected_prior_ids: []
@@ -185,8 +185,9 @@ related_stories:
   relation: related
   strength: 0.7173
 analyses:
-- '2026-11-22-ice-s-jet-bridge-detentions-separate-legal-authority-from-execution-questions'
+- 2026-11-22-ice-s-jet-bridge-detentions-separate-legal-authority-from-execution-questions
 ---
+
 ## ICE airport arrest in Seattle disrupted family's baptism trip, lawyer says
 
 **Subtype:** fact

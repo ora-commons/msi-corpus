@@ -31,7 +31,8 @@ primary_themes:
 - labor
 topic_tags:
 - law enforcement
-storyline_nexus: []
+storyline_nexus:
+- ice-detentions-at-seattle-tacoma-international-airport
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -194,6 +195,7 @@ related_stories:
   relation: related
   strength: 0.6755
 ---
+
 ## ICE arrests two on Seattle airport jet bridge, delaying Alaska flight
 
 **Subtype:** fact

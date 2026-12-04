@@ -30,7 +30,8 @@ primary_themes:
 - Election administration
 topic_tags:
 - politics
-storyline_nexus: []
+storyline_nexus:
+- 2026-midterm-elections
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -205,6 +206,7 @@ related_stories:
   relation: related
   strength: 0.6789
 ---
+
 ## Emmer raises ballot-harvesting speculation during Minnesota recount
 
 **Subtype:** fact

@@ -37,7 +37,8 @@ primary_themes:
 - accountability of federal enforcement
 topic_tags:
 - law enforcement
-storyline_nexus: []
+storyline_nexus:
+- ice-detentions-at-seattle-tacoma-international-airport
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -199,8 +200,9 @@ related_stories:
   relation: related
   strength: 0.7067
 analyses:
-- '2026-11-22-viral-airport-footage-widens-an-unresolved-dispute-over-ice-tactics'
+- 2026-11-22-viral-airport-footage-widens-an-unresolved-dispute-over-ice-tactics
 ---
+
 ## Lawyer says father, daughter detained at Seattle airport sought asylum
 
 **Subtype:** fact

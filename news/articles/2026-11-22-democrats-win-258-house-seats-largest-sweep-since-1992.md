@@ -35,6 +35,7 @@ topic_tags:
 - government
 storyline_nexus:
 - house-democratic-leadership
+- 2026-midterm-elections
 storyline_continuity:
   decision: direct
   selected_prior_ids:
@@ -180,6 +181,7 @@ related_stories:
   relation: related
   strength: 0.7461
 ---
+
 ## Democrats win 258 House seats, largest sweep since 1992
 
 **Subtype:** fact

@@ -30,7 +30,8 @@ primary_themes:
 - state response to federal enforcement
 topic_tags:
 - law enforcement
-storyline_nexus: []
+storyline_nexus:
+- ice-detentions-at-seattle-tacoma-international-airport
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -191,6 +192,7 @@ related_stories:
   relation: related
   strength: 0.7493
 ---
+
 ## ICE officers detain passenger on Seattle airport jet bridge during boarding
 
 **Subtype:** fact
