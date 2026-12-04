@@ -225,6 +225,8 @@ related_stories:
   publish_date: '2026-11-23'
   relation: related
   strength: 0.7194
+analyses:
+- '2026-12-03-cryptographic-warning-splits-crypto-losses-from-security-gains'
 ---
 
 ## Bitcoin falls sharply as U.S. stocks swing on Nvidia and encryption
@@ -272,3 +274,8 @@ European indexes were little changed after a mixed finish in Asia. Associated Pr
 **Publication date:** 2026-12-03
 **Title:** Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves
 **URL:** https://www.pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves
+
+---
+
+<!-- analysis-link:2026-12-03-cryptographic-warning-splits-crypto-losses-from-security-gains -->
+**Going deeper:** [Read MSI's analysis of encryption warning and market exposures →](/analyses/2026-12-03-cryptographic-warning-splits-crypto-losses-from-security-gains)
