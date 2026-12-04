@@ -1,9 +1,18 @@
 ---
 headline: Advocates report hunger strikes at seven ICE facilities across the U.S.
-secondary_headline: Dodge County sheriff disputes allegations about sanitation and food
+secondary_headline: Dodge County sheriff disputes allegations about sanitation and
+  food
 publish_date: '2026-12-04'
-lede: At least three immigrants in ICE custody at the Dodge County jail in Juneau, Wisconsin, were participating in a hunger strike by Wednesday, the county sheriff confirmed. Advocates reported hunger strikes at six other ICE facilities, bringing the total to seven in one week, while DHS and ICE denied current strikes at five of the six facilities then identified.
-nut_graf: The reports place hunger strikes at seven ICE facilities within one week, with detainees and advocates citing prolonged confinement, delayed immigration cases and harsh conditions. DHS and ICE denied current strikes at five of the six facilities then identified, while the scale and current status of the Wisconsin action remain uncertain.
+lede: At least three immigrants in ICE custody at the Dodge County jail in Juneau,
+  Wisconsin, were participating in a hunger strike by Wednesday, the county sheriff
+  confirmed. Advocates reported hunger strikes at six other ICE facilities, bringing
+  the total to seven in one week, while DHS and ICE denied current strikes at five
+  of the six facilities then identified.
+nut_graf: The reports place hunger strikes at seven ICE facilities within one week,
+  with detainees and advocates citing prolonged confinement, delayed immigration cases
+  and harsh conditions. DHS and ICE denied current strikes at five of the six facilities
+  then identified, while the scale and current status of the Wisconsin action remain
+  uncertain.
 primary_entities:
 - Immigration and Customs Enforcement
 - Department of Homeland Security
@@ -50,7 +59,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -152,104 +162,45 @@ related_stories:
   headline: Tennessee coalition joins lawsuit over treatment of pregnant detainees
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.6773
+  strength: 0.6771
 - slug: 2026-12-01-ice-says-new-detention-standards-deny-detainees-wage-protections
   headline: ICE says new detention standards deny detainees wage protections
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.664
+  strength: 0.6644
 - slug: 2026-11-24-rights-groups-sue-dhs-ice-over-detentions-allegedly-violating-2021-directive
   headline: Rights groups sue DHS, ICE over detentions allegedly violating 2021 directive
   publish_date: '2026-11-24'
   relation: related
-  strength: 0.6899
+  strength: 0.6898
 - slug: 2026-10-29-three-ice-detainees-sue-indiana-facility-over-conditions
   headline: Three ICE detainees sue Indiana facility over conditions
   publish_date: '2026-10-29'
   relation: related
-  strength: 0.6839
+  strength: 0.6842
 - slug: 2026-10-07-folkston-ice-detainees-launch-hunger-strike-over-prolonged-confinement-condition
-  headline: Folkston ICE detainees launch hunger strike over prolonged confinement, conditions
+  headline: Folkston ICE detainees launch hunger strike over prolonged confinement,
+    conditions
   publish_date: '2026-10-07'
   relation: related
-  strength: 0.7106
+  strength: 0.7107
 - slug: 2026-10-16-lawsuit-alleges-texas-ice-camp-conditions-threaten-detainee-safety-health
   headline: Lawsuit alleges Texas ICE camp conditions threaten detainee safety, health
   publish_date: '2026-10-16'
   relation: related
-  strength: 0.674
+  strength: 0.6737
 - slug: 2026-10-05-nurse-thrown-to-ground-by-ice-outside-delaney-hall-files-federal-tort-claim
-  headline: Nurse thrown to ground by ICE outside Delaney Hall files federal tort claim
+  headline: Nurse thrown to ground by ICE outside Delaney Hall files federal tort
+    claim
   publish_date: '2026-10-05'
   relation: related
-  strength: 0.6663
+  strength: 0.6669
 - slug: 2026-06-12-nearly-40-women-join-hunger-strike-at-new-jersey-ice-detention-facility
   headline: Nearly 40 women join hunger strike at New Jersey ICE detention facility
   publish_date: '2026-06-12'
   relation: related
-  strength: 0.7844
-- slug: 2026-06-02-newark-ice-detainees-allege-spoiled-food-beatings-as-hunger-strike-continues
-  headline: Newark ICE detainees allege spoiled food, beatings as hunger strike continues
-  publish_date: '2026-06-02'
-  relation: related
-  strength: 0.7588
-- slug: 2026-05-28-protesters-ice-officers-clash-outside-newark-detention-center-amid-hunger-strike
-  headline: Protesters, ICE officers clash outside Newark detention center amid hunger strike
-  publish_date: '2026-05-28'
-  relation: related
-  strength: 0.7222
-- slug: 2026-05-27-democratic-lawmakers-visit-newark-detention-center-allege-hunger-strike-and-poor
-  headline: Democratic lawmakers visit Newark detention center, allege hunger strike and poor conditions
-  publish_date: '2026-05-27'
-  relation: related
-  strength: 0.7116
-- slug: 2026-06-06-families-describe-distress-over-inhumane-conditions-at-new-jersey-ice-jail
-  headline: Families describe distress over 'inhumane' conditions at New Jersey ICE jail
-  publish_date: '2026-06-06'
-  relation: related
-  strength: 0.7055
-- slug: 2026-06-01-several-arrested-at-nj-ice-facility-as-protesters-defy-curfew-amid-ongoing-clash
-  headline: Several arrested at NJ ICE facility as protesters defy curfew amid ongoing clashes
-  publish_date: '2026-06-01'
-  relation: related
-  strength: 0.699
-- slug: 2026-05-31-family-visitation-partly-restored-at-new-jersey-ice-facility-after-week-of-prote
-  headline: Family visitation partly restored at New Jersey ICE facility after week of protests
-  publish_date: '2026-05-31'
-  relation: related
-  strength: 0.6856
-- slug: 2026-05-27-lawmakers-say-nj-detention-center-conditions-dire-amid-hunger-strike-reports
-  headline: Lawmakers say NJ detention center conditions dire amid hunger strike reports
-  publish_date: '2026-05-27'
-  relation: related
-  strength: 0.6753
-- slug: 2026-06-06-over-80-arrested-at-newark-immigration-detention-center-protests-in-recent-days
-  headline: Over 80 arrested at Newark immigration detention center protests in recent days
-  publish_date: '2026-06-06'
-  relation: related
-  strength: 0.6681
-- slug: 2026-06-03-police-block-press-from-delaney-hall-protests-arrest-three-journalists
-  headline: Police block press from Delaney Hall protests, arrest three journalists
-  publish_date: '2026-06-03'
-  relation: related
-  strength: 0.6641
-- slug: 2026-04-10-us-communities-push-back-on-plans-for-immigration-detention-centers
-  headline: US communities push back on plans for immigration detention centers
-  publish_date: '2026-04-10'
-  relation: related
-  strength: 0.6738
-- slug: 2026-04-03-inspection-finds-dozens-of-violations-at-major-ice-camp-in-texas
-  headline: Inspection finds dozens of violations at major ICE camp in Texas
-  publish_date: '2026-04-03'
-  relation: related
-  strength: 0.6742
-- slug: 2026-04-11-us-communities-push-back-on-plans-to-convert-warehouses-into-detention-centers
-  headline: US communities push back on plans to convert warehouses into detention centers
-  publish_date: '2026-04-11'
-  relation: related
-  strength: 0.6711
+  strength: 0.7852
 ---
-
 ## Advocates report hunger strikes at seven ICE facilities across the U.S.
 
 **Subtype:** fact

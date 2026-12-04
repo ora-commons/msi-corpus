@@ -2,16 +2,8 @@
 headline: Hasan's lawyers say execution would bypass habeas review
 secondary_headline: Prosecutors say Hasan had nearly two years to appeal
 publish_date: '2026-12-03'
-lede: Lawyers for former Army Maj. Nidal Hasan told the Supreme Court that executing
-  him would make him the only person in modern U.S. death-penalty history to face
-  death without habeas review. Justice Department lawyers responded that Hasan had
-  nearly two years to appeal and that his reasons for seeking to stop the execution
-  abused the judicial process. His execution is set for 1 p.m. CST Saturday at Fort
-  Hood, Texas, but the Supreme Court still must clear the way.
-nut_graf: The arguments concern whether Hasan can obtain habeas review before execution,
-  which his lawyers defined as judicial review of an entire case after appeal. About
-  70 witnesses traveled to Texas for the execution, while victims’ families said flights,
-  hotel rooms and other arrangements were postponed after the lower court’s pause.
+lede: Lawyers for former Army Maj. Nidal Hasan told the Supreme Court that executing him would make him the only person in modern U.S. death-penalty history to face death without habeas review. Justice Department lawyers responded that Hasan had nearly two years to appeal and that his reasons for seeking to stop the execution abused the judicial process. His execution is set for 1 p.m. CST Saturday at Fort Hood, Texas, but the Supreme Court still must clear the way.
+nut_graf: The arguments concern whether Hasan can obtain habeas review before execution, which his lawyers defined as judicial review of an entire case after appeal. About 70 witnesses traveled to Texas for the execution, while victims’ families said flights, hotel rooms and other arrangements were postponed after the lower court’s pause.
 primary_entities:
 - Nidal Hasan
 - U.S. Army
@@ -59,8 +51,7 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent
-  from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -158,47 +149,115 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories:
+- slug: 2026-12-04-supreme-court-denies-stay-of-execution-for-fort-hood-attacker-nidal-hasan
+  headline: Supreme Court denies stay of execution for Fort Hood attacker Nidal Hasan
+  publish_date: '2026-12-04'
+  relation: related
+  strength: 0.8305
 - slug: 2026-12-03-nidal-hasan-s-lawyers-will-appeal-firing-squad-ruling-to-us-supreme-court
   headline: Nidal Hasan's lawyers will appeal firing-squad ruling to US Supreme Court
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.8301
+  strength: 0.8289
 - slug: 2026-12-02-aclu-lawyers-plan-supreme-court-appeal-over-hasan-execution-ruling
   headline: ACLU lawyers plan Supreme Court appeal over Hasan execution ruling
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.831
+  strength: 0.8316
 - slug: 2026-11-30-federal-judge-weighs-hasan-request-to-halt-fort-hood-execution
   headline: Federal judge weighs Hasan request to halt Fort Hood execution
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.8387
+  strength: 0.8385
 - slug: 2026-12-02-department-of-justice-says-71-victims-are-traveling-to-or-in-texas-for-hasan-s-e
-  headline: Department of Justice says 71 victims are traveling to or in Texas for
-    Hasan's execution
+  headline: Department of Justice says 71 victims are traveling to or in Texas for Hasan's execution
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.815
+  strength: 0.8147
 - slug: 2026-12-02-appeals-panel-finds-hasan-failed-to-show-his-legal-bid-could-win
   headline: Appeals panel finds Hasan failed to show his legal bid could win
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8104
+  strength: 0.8101
 - slug: 2026-12-02-federal-appeals-court-clears-way-for-nidal-hasan-s-firing-squad-execution
   headline: Federal appeals court clears way for Nidal Hasan's firing-squad execution
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8083
+  strength: 0.8079
 - slug: 2026-11-30-nidal-hasan-asks-federal-court-to-halt-fort-hood-firing-squad-execution
   headline: Nidal Hasan asks federal court to halt Fort Hood firing squad execution
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.8197
+  strength: 0.82
 - slug: 2026-11-30-federal-judge-pauses-nidal-hasan-s-military-execution
   headline: Federal judge pauses Nidal Hasan's military execution
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.8115
+  strength: 0.8123
+- slug: 2026-11-30-federal-judge-temporarily-halts-hasan-s-planned-military-execution
+  headline: Federal judge temporarily halts Hasan's planned military execution
+  publish_date: '2026-11-30'
+  relation: related
+  strength: 0.8027
+- slug: 2026-12-03-army-withholds-execution-details-ahead-of-hasan-s-fort-hood-firing-squad
+  headline: Army withholds execution details ahead of Hasan's Fort Hood firing squad
+  publish_date: '2026-12-03'
+  relation: related
+  strength: 0.776
+- slug: 2026-11-30-hasan-s-firing-squad-plan-would-have-been-the-u-s-military-s-first-since-1945
+  headline: Hasan's firing squad plan would have been the U.S. military's first since 1945
+  publish_date: '2026-11-30'
+  relation: related
+  strength: 0.787
+- slug: 2026-12-04-dayna-lopez-says-hasan-s-execution-could-bring-closure-for-everyone
+  headline: Dayna Lopez says Hasan's execution could bring closure for everyone
+  publish_date: '2026-12-04'
+  relation: related
+  strength: 0.7653
+- slug: 2026-11-24-army-bars-three-fort-hood-survivors-from-hasan-execution
+  headline: Army bars three Fort Hood survivors from Hasan execution
+  publish_date: '2026-11-24'
+  relation: related
+  strength: 0.7788
+- slug: 2026-11-24-army-rejects-fort-hood-survivors-request-to-witness-nidal-hasan-execution
+  headline: Army rejects Fort Hood survivors’ request to witness Nidal Hasan execution
+  publish_date: '2026-11-24'
+  relation: related
+  strength: 0.748
+- slug: 2026-10-05-hasan-to-be-executed-by-firing-squad-first-u-s-military-execution-since-1961
+  headline: Hasan to be executed by firing squad, first U.S. military execution since 1961
+  publish_date: '2026-10-05'
+  relation: related
+  strength: 0.7899
+- slug: 2026-10-08-hegseth-says-hasan-execution-to-be-livestreamed-december-3
+  headline: Hegseth says Hasan execution to be livestreamed December 3
+  publish_date: '2026-10-08'
+  relation: related
+  strength: 0.7706
+- slug: 2026-10-06-army-sets-december-3-firing-squad-execution-for-nidal-hasan
+  headline: Army sets December 3 firing squad execution for Nidal Hasan
+  publish_date: '2026-10-06'
+  relation: related
+  strength: 0.7703
+- slug: 2026-10-09-bipartisan-backlash-meets-pentagon-plan-to-livestream-hasan-execution
+  headline: Bipartisan backlash meets Pentagon plan to livestream Hasan execution
+  publish_date: '2026-10-09'
+  relation: related
+  strength: 0.7578
+- slug: 2026-10-06-pentagon-doesn-t-answer-why-fort-hood-shooter-faces-firing-squad
+  headline: Pentagon doesn't answer why Fort Hood shooter faces firing squad
+  publish_date: '2026-10-06'
+  relation: related
+  strength: 0.7598
+image:
+  url: /articles/2026-12-03-hasan-s-lawyers-say-execution-would-bypass-habeas-review.png
+  alt: "Illustration accompanying article: Hasan's lawyers say execution would bypass habeas review"
+  credit: Main Street Independent (algorithmic)
+  source: ai_generated
+  license: "https://creativecommons.org/publicdomain/zero/1.0/"
+  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
+  ai_model: "openrouter:meta/muse-image"
+  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
 ---
 
 ## Hasan's lawyers say execution would bypass habeas review

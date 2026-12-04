@@ -2,8 +2,19 @@
 headline: Trump calls ruling a “BIG WIN” and ties Kennedy Center construction to recognition
 secondary_headline: Cooper says a hard two-year reset may well be the better medicine
 publish_date: '2026-12-04'
-lede: Donald Trump called Friday's Kennedy Center closure ruling a “BIG WIN on The Kennedy Center,” said U.S. District Judge Christopher Cooper “did the right thing,” and tied the start of construction to recognition of the administration and everyone who worked on the development. In his order, Cooper wrote that the board reasonably concluded the center needed to “stanch the bleeding” and that a full closure would best accomplish that goal. The closure followed the Kennedy Center board's September vote to shut the performing arts building, citing safety concerns.
-nut_graf: Trump's response tied the start of construction to recognition of the administration and everyone who worked on the development, while Cooper said the closure decision appeared to serve the public interest if carried out in a manner befitting the institution and the president it honors. The order leaves the renaming ban in place as the intact portion of the same May injunction, allowing the planned two-year closure while keeping the prohibition on adding Donald Trump's name in force.
+lede: Donald Trump called Friday's Kennedy Center closure ruling a “BIG WIN on The
+  Kennedy Center,” said U.S. District Judge Christopher Cooper “did the right thing,”
+  and tied the start of construction to recognition of the administration and everyone
+  who worked on the development. In his order, Cooper wrote that the board reasonably
+  concluded the center needed to “stanch the bleeding” and that a full closure would
+  best accomplish that goal. The closure followed the Kennedy Center board's September
+  vote to shut the performing arts building, citing safety concerns.
+nut_graf: Trump's response tied the start of construction to recognition of the administration
+  and everyone who worked on the development, while Cooper said the closure decision
+  appeared to serve the public interest if carried out in a manner befitting the institution
+  and the president it honors. The order leaves the renaming ban in place as the intact
+  portion of the same May injunction, allowing the planned two-year closure while
+  keeping the prohibition on adding Donald Trump's name in force.
 primary_entities:
 - Donald Trump
 - Kennedy Center
@@ -50,7 +61,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -152,104 +164,45 @@ related_stories:
   headline: Federal judge partially lifts order blocking Kennedy Center closure
   publish_date: '2026-12-04'
   relation: related
-  strength: 0.8112
+  strength: 0.8155
 - slug: 2026-12-04-cooper-cites-new-votes-and-reopening-plan-in-kennedy-center-closure-ruling
   headline: Cooper cites new votes and reopening plan in Kennedy Center closure ruling
   publish_date: '2026-12-04'
   relation: related
-  strength: 0.809
+  strength: 0.8134
 - slug: 2026-11-19-trump-administration-asks-judge-to-allow-kennedy-center-closure
   headline: Trump administration asks judge to allow Kennedy Center closure
   publish_date: '2026-11-19'
   relation: related
-  strength: 0.7662
+  strength: 0.7731
 - slug: 2026-09-19-trump-threatens-kennedy-center-demolition-after-court-blocks-renaming-bid
-  headline: Trump threatens Kennedy Center demolition after court blocks renaming bid
+  headline: Trump threatens Kennedy Center demolition after court blocks renaming
+    bid
   publish_date: '2026-09-19'
   relation: related
-  strength: 0.7937
+  strength: 0.8007
 - slug: 2026-10-02-board-seeks-renovation-adding-trump-name-to-kennedy-center-facade
   headline: Board seeks renovation adding Trump name to Kennedy Center facade
   publish_date: '2026-10-02'
   relation: related
-  strength: 0.752
+  strength: 0.7546
 - slug: 2026-09-15-kennedy-center-board-votes-to-close-main-building-after-judge-blocks-trump-name
-  headline: Kennedy Center board votes to close main building after judge blocks Trump name
+  headline: Kennedy Center board votes to close main building after judge blocks Trump
+    name
   publish_date: '2026-09-15'
   relation: related
-  strength: 0.7815
+  strength: 0.7884
 - slug: 2026-09-15-kennedy-center-board-to-vote-on-closure-shelving-trump-renaming-vote
   headline: Kennedy Center board to vote on closure, shelving Trump-renaming vote
   publish_date: '2026-09-15'
   relation: related
-  strength: 0.7731
+  strength: 0.779
 - slug: 2026-09-19-thousands-rally-at-kennedy-center-over-closure-demolition-fears
   headline: Thousands rally at Kennedy Center over closure, demolition fears
   publish_date: '2026-09-19'
   relation: related
-  strength: 0.762
-- slug: 2026-09-15-trump-calls-kennedy-center-in-virtual-state-of-collapse-amid-fiscal-warning
-  headline: Trump calls Kennedy Center 'in virtual state of collapse' amid fiscal warning
-  publish_date: '2026-09-15'
-  relation: related
-  strength: 0.7648
-- slug: 2026-09-15-judge-blocks-second-attempt-to-add-trump-s-name-to-kennedy-center-facade
-  headline: Judge blocks second attempt to add Trump's name to Kennedy Center facade
-  publish_date: '2026-09-15'
-  relation: related
-  strength: 0.7598
-- slug: 2026-09-18-photo-shows-trump-aboard-air-force-one-with-kennedy-center-demolished-placard
-  headline: Photo shows Trump aboard Air Force One with 'Kennedy Center DEMOLISHED' placard
-  publish_date: '2026-09-18'
-  relation: related
-  strength: 0.7498
-- slug: 2026-09-17-judge-orders-kennedy-center-board-to-give-30-days-notice-on-building-changes
-  headline: Judge orders Kennedy Center board to give 30 days' notice on building changes
-  publish_date: '2026-09-17'
-  relation: related
-  strength: 0.7494
-- slug: 2026-09-14-court-filings-detail-10-options-to-add-trump-s-name-to-kennedy-center-facade
-  headline: Court filings detail 10 options to add Trump's name to Kennedy Center facade
-  publish_date: '2026-09-14'
-  relation: related
-  strength: 0.7498
-- slug: 2026-09-16-beatty-requests-emergency-hearing-on-kennedy-center-closure
-  headline: Beatty requests emergency hearing on Kennedy Center closure
-  publish_date: '2026-09-16'
-  relation: related
-  strength: 0.7435
-- slug: 2026-08-27-kennedy-center-board-votes-to-add-trump-name-to-building-s-plaza
-  headline: Kennedy Center board votes to add Trump name to building's plaza
-  publish_date: '2026-08-27'
-  relation: related
   strength: 0.7657
-- slug: 2026-08-13-kennedy-center-board-to-weigh-three-renovation-options-after-court-block
-  headline: Kennedy Center board to weigh three renovation options after court block
-  publish_date: '2026-08-13'
-  relation: related
-  strength: 0.7695
-- slug: 2026-06-01-trump-abandons-kennedy-center-renovation-plans-after-judge-blocks-project
-  headline: Trump abandons Kennedy Center renovation plans after judge blocks project
-  publish_date: '2026-06-01'
-  relation: related
-  strength: 0.806
-- slug: 2026-06-20-kennedy-center-likely-to-remain-closed-for-renovations-board-tells-judge
-  headline: Kennedy Center likely to remain closed for renovations, board tells judge
-  publish_date: '2026-06-20'
-  relation: related
-  strength: 0.7637
-- slug: 2026-06-12-kennedy-center-board-votes-to-seek-stay-of-order-to-remove-trump-s-name
-  headline: Kennedy Center board votes to seek stay of order to remove Trump's name
-  publish_date: '2026-06-12'
-  relation: related
-  strength: 0.765
-- slug: 2026-02-02-trump-says-kennedy-center-will-close-two-years-for-renovations
-  headline: Trump says Kennedy Center will close two years for renovations
-  publish_date: '2026-02-02'
-  relation: related
-  strength: 0.7791
 ---
-
 ## Trump calls ruling a “BIG WIN” and ties Kennedy Center construction to recognition
 
 **Subtype:** fact

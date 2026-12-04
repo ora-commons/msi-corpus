@@ -32,7 +32,8 @@ topic_tags:
 - crime
 - terrorism
 - crime, law and justice
-storyline_nexus: []
+storyline_nexus:
+- nidal-hasan-s-execution-appeal-and-scheduling
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -208,8 +209,9 @@ image:
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
 analyses:
-- '2026-12-02-army-nondisclosure-leaves-hasan-execution-date-unresolved-after-appeals-court-ru'
+- 2026-12-02-army-nondisclosure-leaves-hasan-execution-date-unresolved-after-appeals-court-ru
 ---
+
 ## Federal appeals court clears way for Nidal Hasan's firing-squad execution
 
 **Subtype:** fact

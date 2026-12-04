@@ -1,9 +1,19 @@
 ---
 headline: Supreme Court denies stay of execution for Fort Hood attacker Nidal Hasan
-secondary_headline: Execution will be first US military firing squad since World War Two
+secondary_headline: Execution will be first US military firing squad since World War
+  Two
 publish_date: '2026-12-04'
-lede: The US Supreme Court has declined to pause the execution of Nidal Hasan, the Fort Hood attacker, clearing the way for him to be put to death by firing squad on Saturday. The justices denied Hasan's application for a stay of execution in an unsigned order issued Friday, and the decision is expected to be final. It will be the first execution by firing squad in the US military since World War Two.
-nut_graf: The decision is expected to be the final word in a legal fight that delayed an execution President Donald Trump approved in October. Hasan, who killed 13 unarmed soldiers and injured dozens more at Fort Hood in 2009, would be the first person put to death by firing squad in the US military since World War Two. The American Civil Liberties Union, which represents him, argued that he had a right to a federal habeas review before his execution.
+lede: The US Supreme Court has declined to pause the execution of Nidal Hasan, the
+  Fort Hood attacker, clearing the way for him to be put to death by firing squad
+  on Saturday. The justices denied Hasan's application for a stay of execution in
+  an unsigned order issued Friday, and the decision is expected to be final. It will
+  be the first execution by firing squad in the US military since World War Two.
+nut_graf: The decision is expected to be the final word in a legal fight that delayed
+  an execution President Donald Trump approved in October. Hasan, who killed 13 unarmed
+  soldiers and injured dozens more at Fort Hood in 2009, would be the first person
+  put to death by firing squad in the US military since World War Two. The American
+  Civil Liberties Union, which represents him, argued that he had a right to a federal
+  habeas review before his execution.
 primary_entities:
 - US Supreme Court
 - Nidal Hasan
@@ -46,7 +56,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -148,7 +159,7 @@ related_stories:
   headline: Nidal Hasan's lawyers will appeal firing-squad ruling to US Supreme Court
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.8684
+  strength: 0.8687
 - slug: 2026-11-30-federal-judge-weighs-hasan-request-to-halt-fort-hood-execution
   headline: Federal judge weighs Hasan request to halt Fort Hood execution
   publish_date: '2026-11-30'
@@ -158,103 +169,47 @@ related_stories:
   headline: Federal appeals court clears way for Nidal Hasan's firing-squad execution
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8685
+  strength: 0.8681
 - slug: 2026-12-02-aclu-lawyers-plan-supreme-court-appeal-over-hasan-execution-ruling
   headline: ACLU lawyers plan Supreme Court appeal over Hasan execution ruling
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.847
+  strength: 0.8466
 - slug: 2026-12-03-hasan-s-lawyers-say-execution-would-bypass-habeas-review
   headline: Hasan's lawyers say execution would bypass habeas review
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.8377
+  strength: 0.8385
 - slug: 2026-11-30-nidal-hasan-asks-federal-court-to-halt-fort-hood-firing-squad-execution
   headline: Nidal Hasan asks federal court to halt Fort Hood firing squad execution
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.8552
+  strength: 0.8566
 - slug: 2026-11-30-federal-judge-pauses-nidal-hasan-s-military-execution
   headline: Federal judge pauses Nidal Hasan's military execution
   publish_date: '2026-11-30'
   relation: related
   strength: 0.8527
 - slug: 2026-11-30-hasan-s-firing-squad-plan-would-have-been-the-u-s-military-s-first-since-1945
-  headline: Hasan's firing squad plan would have been the U.S. military's first since 1945
+  headline: Hasan's firing squad plan would have been the U.S. military's first since
+    1945
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.8489
-- slug: 2026-12-02-department-of-justice-says-71-victims-are-traveling-to-or-in-texas-for-hasan-s-e
-  headline: Department of Justice says 71 victims are traveling to or in Texas for Hasan's execution
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.8306
-- slug: 2026-12-02-appeals-panel-finds-hasan-failed-to-show-his-legal-bid-could-win
-  headline: Appeals panel finds Hasan failed to show his legal bid could win
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.8292
-- slug: 2026-11-30-federal-judge-temporarily-halts-hasan-s-planned-military-execution
-  headline: Federal judge temporarily halts Hasan's planned military execution
-  publish_date: '2026-11-30'
-  relation: related
-  strength: 0.8371
-- slug: 2026-12-03-army-withholds-execution-details-ahead-of-hasan-s-fort-hood-firing-squad
-  headline: Army withholds execution details ahead of Hasan's Fort Hood firing squad
-  publish_date: '2026-12-03'
-  relation: related
-  strength: 0.7869
-- slug: 2026-11-24-army-bars-three-fort-hood-survivors-from-hasan-execution
-  headline: Army bars three Fort Hood survivors from Hasan execution
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.801
-- slug: 2026-10-15-trump-reverses-pentagon-plan-to-livestream-hasan-execution
-  headline: Trump reverses Pentagon plan to livestream Hasan execution
-  publish_date: '2026-10-15'
-  relation: related
-  strength: 0.8173
-- slug: 2026-10-08-hegseth-says-hasan-execution-to-be-livestreamed-december-3
-  headline: Hegseth says Hasan execution to be livestreamed December 3
-  publish_date: '2026-10-08'
-  relation: related
-  strength: 0.8364
-- slug: 2026-10-05-hasan-to-be-executed-by-firing-squad-first-u-s-military-execution-since-1961
-  headline: Hasan to be executed by firing squad, first U.S. military execution since 1961
-  publish_date: '2026-10-05'
-  relation: related
-  strength: 0.8388
-- slug: 2026-10-06-pentagon-doesn-t-answer-why-fort-hood-shooter-faces-firing-squad
-  headline: Pentagon doesn't answer why Fort Hood shooter faces firing squad
-  publish_date: '2026-10-06'
-  relation: related
-  strength: 0.8341
-- slug: 2026-10-08-hasan-fired-on-deploying-soldiers-in-fort-hood-medical-building
-  headline: Hasan fired on deploying soldiers in Fort Hood medical building
-  publish_date: '2026-10-08'
-  relation: related
-  strength: 0.808
-- slug: 2026-10-08-hegseth-says-hasan-execution-at-1-p-m-around-2009-attack-time
-  headline: Hegseth says Hasan execution at 1 p.m., around 2009 attack time
-  publish_date: '2026-10-08'
-  relation: related
-  strength: 0.8036
-- slug: 2026-10-09-bipartisan-backlash-meets-pentagon-plan-to-livestream-hasan-execution
-  headline: Bipartisan backlash meets Pentagon plan to livestream Hasan execution
-  publish_date: '2026-10-09'
-  relation: related
-  strength: 0.797
+  strength: 0.849
 image:
   url: /articles/2026-12-04-supreme-court-denies-stay-of-execution-for-fort-hood-attacker-nidal-hasan.png
-  alt: "Illustration accompanying article: Supreme Court denies stay of execution for Fort Hood attacker Nidal Hasan"
+  alt: 'Illustration accompanying article: Supreme Court denies stay of execution
+    for Fort Hood attacker Nidal Hasan'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Supreme Court denies stay of execution for Fort Hood attacker Nidal Hasan
 
 **Subtype:** fact

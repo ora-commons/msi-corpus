@@ -1,9 +1,17 @@
 ---
 headline: Judge orders release of Princeton researcher Eva Yi Xie from ICE custody
-secondary_headline: Judge bars ICE from re-detaining Xie while her asylum case is pending
+secondary_headline: Judge bars ICE from re-detaining Xie while her asylum case is
+  pending
 publish_date: '2026-12-04'
-lede: Eva Yi Xie, a Chinese neuroscience researcher at Princeton University, was released from an immigrant detention facility in Virginia around midnight on Thursday after a federal judge ordered her freed, her attorney said. The release came two weeks after immigration officers detained her at Ronald Reagan Washington National Airport as she tried to catch a flight following a conference in Washington.
-nut_graf: The ruling by U.S. district judge Anthony Trenga ended a custody that had drawn in Princeton administrators, her PhD adviser and two New Jersey senators, and it places a court restriction on immigration officials at a time when federal authorities have stepped up enforcement at airports.
+lede: Eva Yi Xie, a Chinese neuroscience researcher at Princeton University, was released
+  from an immigrant detention facility in Virginia around midnight on Thursday after
+  a federal judge ordered her freed, her attorney said. The release came two weeks
+  after immigration officers detained her at Ronald Reagan Washington National Airport
+  as she tried to catch a flight following a conference in Washington.
+nut_graf: The ruling by U.S. district judge Anthony Trenga ended a custody that had
+  drawn in Princeton administrators, her PhD adviser and two New Jersey senators,
+  and it places a court restriction on immigration officials at a time when federal
+  authorities have stepped up enforcement at airports.
 primary_entities:
 - Eva Yi Xie
 - Princeton University
@@ -55,7 +63,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -157,104 +166,44 @@ related_stories:
   headline: Federal judge frees Princeton researcher from Virginia immigration detention
   publish_date: '2026-12-04'
   relation: related
-  strength: 0.9253
+  strength: 0.9261
 - slug: 2026-11-24-judge-bars-ice-from-removing-princeton-researcher-from-virginia
   headline: Judge bars ICE from removing Princeton researcher from Virginia
   publish_date: '2026-11-24'
   relation: related
-  strength: 0.8647
+  strength: 0.8652
 - slug: 2026-11-23-ice-detains-princeton-student-at-washington-airport-dhs-cites-visa-overstay
   headline: ICE detains Princeton student at Washington airport; DHS cites visa overstay
   publish_date: '2026-11-23'
   relation: related
-  strength: 0.8551
+  strength: 0.8541
 - slug: 2026-11-24-cory-booker-and-mikie-sherrill-seek-answers-after-ice-detains-princeton-research
-  headline: Cory Booker and Mikie Sherrill seek answers after ICE detains Princeton researcher
+  headline: Cory Booker and Mikie Sherrill seek answers after ICE detains Princeton
+    researcher
   publish_date: '2026-11-24'
   relation: related
-  strength: 0.7926
+  strength: 0.7923
 - slug: 2026-11-20-ice-reportedly-detains-princeton-doctoral-student-eva-yi-xie
   headline: ICE reportedly detains Princeton doctoral student Eva Yi Xie
   publish_date: '2026-11-20'
   relation: related
-  strength: 0.8155
+  strength: 0.8148
 - slug: 2026-11-20-federal-judge-finds-officials-in-contempt-over-ice-s-immediate-re-detention
   headline: Federal judge finds officials in contempt over ICE’s immediate re-detention
   publish_date: '2026-11-20'
   relation: related
-  strength: 0.6643
+  strength: 0.6648
 - slug: 2026-11-10-federal-judge-rules-detained-uc-berkeley-student-must-be-released
   headline: Federal judge rules detained UC Berkeley student must be released
   publish_date: '2026-11-10'
   relation: related
-  strength: 0.6915
+  strength: 0.6918
 - slug: 2026-11-13-university-of-san-francisco-presses-ice-to-release-detained-nursing-professor
   headline: University of San Francisco presses ICE to release detained nursing professor
   publish_date: '2026-11-13'
   relation: related
-  strength: 0.6545
-- slug: 2026-11-07-ice-releases-wisconsin-state-patrol-trooper-after-airport-detention
-  headline: ICE releases Wisconsin state patrol trooper after airport detention
-  publish_date: '2026-11-07'
-  relation: related
-  strength: 0.6443
-- slug: 2026-11-05-ice-arrests-uc-berkeley-student-with-pending-asylum-application-at-sfo
-  headline: ICE arrests UC Berkeley student with pending asylum application at SFO
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.6405
-- slug: 2026-09-13-trump-to-raise-detained-american-min-zin-s-case-at-xi-summit
-  headline: Trump to raise detained American Min Zin's case at Xi summit
-  publish_date: '2026-09-13'
-  relation: related
-  strength: 0.6569
-- slug: 2026-09-21-ice-removes-detainees-with-final-removal-orders-from-online-locator
-  headline: ICE removes detainees with final removal orders from online locator
-  publish_date: '2026-09-21'
-  relation: related
-  strength: 0.6322
-- slug: 2026-09-17-wife-of-jailed-us-scholar-min-zin-asks-trump-to-raise-case-at-xi-summit
-  headline: Wife of jailed US scholar Min Zin asks Trump to raise case at Xi summit
-  publish_date: '2026-09-17'
-  relation: related
-  strength: 0.6306
-- slug: 2026-09-02-chinese-immigrant-dies-hours-after-booking-into-ice-detention-in-saipan
-  headline: Chinese immigrant dies hours after booking into ICE detention in Saipan
-  publish_date: '2026-09-02'
-  relation: related
-  strength: 0.6379
-- slug: 2026-07-17-ice-arrests-chinese-human-rights-lawyer-wu-shaoping-in-pennsylvania
-  headline: ICE arrests Chinese human rights lawyer Wu Shaoping in Pennsylvania
-  publish_date: '2026-07-17'
-  relation: related
-  strength: 0.6421
-- slug: 2026-02-27-trump-agreed-to-release-columbia-student-detained-by-ice-mamdani-says
-  headline: Trump agreed to release Columbia student detained by ICE, Mamdani says
-  publish_date: '2026-02-27'
-  relation: related
-  strength: 0.6754
-- slug: 2026-05-16-ice-releases-wife-of-us-army-sergeant-from-federal-custody-in-texas
-  headline: ICE releases wife of US Army sergeant from federal custody in Texas
-  publish_date: '2026-05-16'
-  relation: related
-  strength: 0.6467
-- slug: 2026-05-19-man-arrested-day-after-judge-bans-ice-arrests-at-nyc-immigration-courts
-  headline: Man arrested day after judge bans ICE arrests at NYC immigration courts
-  publish_date: '2026-05-19'
-  relation: related
-  strength: 0.6348
-- slug: 2026-05-16-wife-of-us-army-sergeant-released-from-ice-custody-after-senator-s-plea
-  headline: Wife of US Army sergeant released from ICE custody after senator's plea
-  publish_date: '2026-05-16'
-  relation: related
-  strength: 0.6328
-- slug: 2026-03-15-palestinian-protester-leqaa-kordia-released-from-u-s-immigration-detention
-  headline: Palestinian protester Leqaa Kordia released from U.S. immigration detention
-  publish_date: '2026-03-15'
-  relation: related
-  strength: 0.6416
+  strength: 0.6547
 ---
-
 ## Judge orders release of Princeton researcher Eva Yi Xie from ICE custody
 
 **Subtype:** fact
