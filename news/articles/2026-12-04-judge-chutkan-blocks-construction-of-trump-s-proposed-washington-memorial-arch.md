@@ -72,7 +72,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -270,3 +270,9 @@ Chutkan’s preliminary injunction grants the longer relief that [MSI previously
 **Publication date:** 2026-12-04
 **Title:** Second judge blocks Trump's proposed arch, adding new legal barrier
 **URL:** https://apnews.com/article/trump-arch-lawsuit-washington-judge-b73eed213761e2a0d1eebf7b19f70d4c
+
+### src_late_2b05c9a0275e6f71 — Associated Press, wire, Tier 1, originating
+**Publication date:** 2026-12-04
+**Title:** How big would Trump's proposed arch be? See how it compares with iconic landmarks
+**URL:** https://apnews.com/article/how-big-would-trumps-proposed-arch-be-see-how-it-compares-with-iconic-landmarks-000001a1b2a0dd7ca1a1f7aa1f790000
+**Added after publication:** true

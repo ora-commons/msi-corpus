@@ -159,6 +159,11 @@ related_stories:
   publish_date: '2026-12-03'
   relation: related
   strength: 0.8289
+- slug: 2026-12-04-supreme-court-clears-way-for-nidal-hasan-s-firing-squad-execution
+  headline: Supreme Court clears way for Nidal Hasan's firing-squad execution
+  publish_date: '2026-12-04'
+  relation: related
+  strength: 0.8282
 - slug: 2026-12-02-aclu-lawyers-plan-supreme-court-appeal-over-hasan-execution-ruling
   headline: ACLU lawyers plan Supreme Court appeal over Hasan execution ruling
   publish_date: '2026-12-02'
@@ -194,6 +199,11 @@ related_stories:
   publish_date: '2026-11-30'
   relation: related
   strength: 0.8123
+- slug: 2026-12-04-trump-says-representatives-will-be-present-at-nidal-hasan-s-execution
+  headline: Trump says representatives will be present at Nidal Hasan's execution
+  publish_date: '2026-12-04'
+  relation: related
+  strength: 0.7841
 - slug: 2026-11-30-federal-judge-temporarily-halts-hasan-s-planned-military-execution
   headline: Federal judge temporarily halts Hasan's planned military execution
   publish_date: '2026-11-30'
@@ -219,11 +229,6 @@ related_stories:
   publish_date: '2026-11-24'
   relation: related
   strength: 0.7788
-- slug: 2026-11-24-army-rejects-fort-hood-survivors-request-to-witness-nidal-hasan-execution
-  headline: Army rejects Fort Hood survivors’ request to witness Nidal Hasan execution
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.748
 - slug: 2026-10-05-hasan-to-be-executed-by-firing-squad-first-u-s-military-execution-since-1961
   headline: Hasan to be executed by firing squad, first U.S. military execution since 1961
   publish_date: '2026-10-05'
@@ -244,20 +249,15 @@ related_stories:
   publish_date: '2026-10-09'
   relation: related
   strength: 0.7578
-- slug: 2026-10-06-pentagon-doesn-t-answer-why-fort-hood-shooter-faces-firing-squad
-  headline: Pentagon doesn't answer why Fort Hood shooter faces firing squad
-  publish_date: '2026-10-06'
-  relation: related
-  strength: 0.7598
 image:
   url: /articles/2026-12-03-hasan-s-lawyers-say-execution-would-bypass-habeas-review.png
-  alt: "Illustration accompanying article: Hasan's lawyers say execution would bypass habeas review"
+  alt: 'Illustration accompanying article: Hasan''s lawyers say execution would bypass habeas review'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
   disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg
 ---
 
 ## Hasan's lawyers say execution would bypass habeas review
