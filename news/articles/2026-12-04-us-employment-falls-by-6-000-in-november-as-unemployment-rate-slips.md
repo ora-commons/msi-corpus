@@ -1,9 +1,16 @@
 ---
 headline: US employment falls by 6,000 in November as unemployment rate slips
-secondary_headline: Labor Department lowers September and October job gains by a combined 78,000
+secondary_headline: Labor Department lowers September and October job gains by a combined
+  78,000
 publish_date: '2026-12-04'
-lede: The Labor Department reported that the country lost 6,000 jobs in November, while the unemployment rate edged down slightly to 4.0%. The release came as economists expected 86,000 new jobs and revised September and October employment down by a combined 78,000 jobs.
-nut_graf: The mixed labor-market report comes less than a week before the Federal Reserve's last rate-setting meeting of the year, with officials largely expected to raise rates as October inflation reached 3.8%, nearly double the central bank's 2% target.
+lede: The Labor Department reported that the country lost 6,000 jobs in November,
+  while the unemployment rate edged down slightly to 4.0%. The release came as economists
+  expected 86,000 new jobs and revised September and October employment down by a
+  combined 78,000 jobs.
+nut_graf: The mixed labor-market report comes less than a week before the Federal
+  Reserve's last rate-setting meeting of the year, with officials largely expected
+  to raise rates as October inflation reached 3.8%, nearly double the central bank's
+  2% target.
 primary_entities:
 - United States
 - Labor Department
@@ -45,7 +52,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -61,12 +69,14 @@ figures:
   series_id: UNRATE
   transformation: raw
   as_of: '2026-12-04'
-  caption: FRED's raw UNRATE series records the U-3 unemployment rate at 4.1% as of 2026-12-04.
+  caption: FRED's raw UNRATE series records the U-3 unemployment rate at 4.1% as of
+    2026-12-04.
 - source: fred
   series_id: U6RATE
   transformation: raw
   as_of: '2026-12-04'
-  caption: FRED's raw U6RATE series records broader underemployment at 7.9% as of 2026-12-04, including discouraged and involuntary part-time workers.
+  caption: FRED's raw U6RATE series records broader underemployment at 7.9% as of
+    2026-12-04, including discouraged and involuntary part-time workers.
 figures_aggregate:
   count: 2
   series_ids:
@@ -161,104 +171,46 @@ related_stories:
   headline: U.S. job openings climb to 7.7 million in October
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.8291
+  strength: 0.8293
 - slug: 2026-12-04-u-s-employers-expected-to-add-90-000-jobs-in-november
   headline: U.S. employers expected to add 90,000 jobs in November
   publish_date: '2026-12-04'
   relation: related
-  strength: 0.7906
+  strength: 0.7912
 - slug: 2026-12-03-u-s-jobless-claims-fall-to-181-000-in-a-low-hire-labor-market
   headline: U.S. jobless claims fall to 181,000 in a low-hire labor market
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.7965
+  strength: 0.7956
 - slug: 2026-12-03-simons-questions-reliability-of-u-s-jobless-claims-amid-thanksgiving-noise
-  headline: Simons questions reliability of U.S. jobless claims amid Thanksgiving noise
+  headline: Simons questions reliability of U.S. jobless claims amid Thanksgiving
+    noise
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.7562
+  strength: 0.7559
 - slug: 2026-11-19-labor-department-reports-203-000-weekly-u-s-unemployment-claims
   headline: Labor Department reports 203,000 weekly U.S. unemployment claims
   publish_date: '2026-11-19'
   relation: related
-  strength: 0.771
+  strength: 0.7704
 - slug: 2026-11-06-us-employers-add-165-000-jobs-in-october-as-unemployment-rate-slips-to-4-1
-  headline: US employers add 165,000 jobs in October as unemployment rate slips to 4.1%
+  headline: US employers add 165,000 jobs in October as unemployment rate slips to
+    4.1%
   publish_date: '2026-11-06'
   relation: related
-  strength: 0.8283
+  strength: 0.8292
 - slug: 2026-11-06-us-employers-add-165-000-jobs-in-october-as-unemployment-dips-to-4-1
   headline: US employers add 165,000 jobs in October as unemployment dips to 4.1%
   publish_date: '2026-11-06'
   relation: related
-  strength: 0.8153
+  strength: 0.8155
 - slug: 2026-11-06-us-employers-expected-to-add-65-000-jobs-in-october-as-inflation-erodes-pay
-  headline: US employers expected to add 65,000 jobs in October as inflation erodes pay
+  headline: US employers expected to add 65,000 jobs in October as inflation erodes
+    pay
   publish_date: '2026-11-06'
   relation: related
-  strength: 0.8027
-- slug: 2026-11-03-u-s-job-openings-reach-7-5-million-in-september
-  headline: U.S. job openings reach 7.5 million in September
-  publish_date: '2026-11-03'
-  relation: related
-  strength: 0.7794
-- slug: 2026-11-05-jobless-claims-fall-to-189-000-fewest-since-mid-july
-  headline: Jobless claims fall to 189,000, fewest since mid-July
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.7425
-- slug: 2026-10-02-us-employers-add-29-000-jobs-in-september-as-labor-market-cools
-  headline: US employers add 29,000 jobs in September as labor market cools
-  publish_date: '2026-10-02'
-  relation: related
-  strength: 0.7676
-- slug: 2026-09-04-u-s-employers-are-expected-to-add-65-000-jobs-in-august
-  headline: U.S. employers are expected to add 65,000 jobs in August
-  publish_date: '2026-09-04'
-  relation: related
-  strength: 0.7613
-- slug: 2026-01-07-job-openings-near-5-year-low-in-november-as-low-hire-low-fire-market-persists
-  headline: Job openings near 5-year low in November as low-hire, low-fire market persists
-  publish_date: '2026-01-07'
-  relation: related
-  strength: 0.8507
-- slug: 2026-02-06-u-s-job-openings-fall-to-lowest-level-in-over-5-years
-  headline: U.S. job openings fall to lowest level in over 5 years
-  publish_date: '2026-02-06'
-  relation: related
-  strength: 0.832
-- slug: 2026-08-07-us-employment-falls-by-23-000-in-july-spring-totals-revised-down
-  headline: US employment falls by 23,000 in July; spring totals revised down
-  publish_date: '2026-08-07'
-  relation: related
-  strength: 0.7741
-- slug: 2026-08-04-us-job-openings-slip-to-7-36-million-in-june-near-forecasts
-  headline: US job openings slip to 7.36 million in June, near forecasts
-  publish_date: '2026-08-04'
-  relation: related
-  strength: 0.7615
-- slug: 2026-08-06-jobless-benefit-filings-edge-higher-while-layoffs-stay-low
-  headline: Jobless-benefit filings edge higher while layoffs stay low
-  publish_date: '2026-08-06'
-  relation: related
-  strength: 0.7584
-- slug: 2026-01-15-jobless-claims-fall-to-198-000-beating-forecasts-as-low-hire-trend-holds
-  headline: Jobless claims fall to 198,000, beating forecasts as low-hire trend holds
-  publish_date: '2026-01-15'
-  relation: related
-  strength: 0.7883
-- slug: 2026-01-09-u-s-adds-50-000-jobs-in-december-2025-posts-weakest-hiring-since-pandemic
-  headline: U.S. adds 50,000 jobs in December; 2025 posts weakest hiring since pandemic
-  publish_date: '2026-01-09'
-  relation: related
-  strength: 0.7736
-- slug: 2026-01-21-us-jobless-claims-rise-slightly-while-layoffs-stay-historically-low
-  headline: US jobless claims rise slightly while layoffs stay historically low
-  publish_date: '2026-01-21'
-  relation: related
-  strength: 0.773
+  strength: 0.8023
 ---
-
 ## US employment falls by 6,000 in November as unemployment rate slips
 
 **Subtype:** fact

@@ -67,7 +67,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -249,3 +249,10 @@ MSI earlier reported [the detentions and their lawyer's account of the family's 
 **Publication date:** 2026-12-04
 **Title:** Woman details ICE arrest at Seattle airport in court filing
 **URL:** https://apnews.com/article/ice-immigration-enforcement-seattle-airport-92c042f87a5ee1b367d30fd858dd78da
+
+### src_late_97a0b339d05beb4d — Associated Press, wire, Tier 1, originating
+**Author:** Gene Johnson
+**Publication date:** 2026-12-04
+**Title:** Mujer detenida por el ICE en aeropuerto de Seattle junto con su padre relata la confrontación
+**URL:** https://apnews.com/article/eeuu-ice-migrantes-arrestos-aeropuerto-seattle-20d0915f4f9b65b9675f70ee85f52bd4
+**Added after publication:** true
