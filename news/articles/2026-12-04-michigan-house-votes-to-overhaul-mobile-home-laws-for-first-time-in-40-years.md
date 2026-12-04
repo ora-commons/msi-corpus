@@ -1,9 +1,23 @@
 ---
 headline: Michigan House votes to overhaul mobile home laws for first time in 40 years
-secondary_headline: Whitmer-backed zoning reform likely dies for the year as House adjourns
+secondary_headline: Whitmer-backed zoning reform likely dies for the year as House
+  adjourns
 publish_date: '2026-12-04'
-lede: The Michigan House voted Thursday to approve a bipartisan six-bill package that would strengthen legal protections for mobile home park residents facing potential eviction, leaving the state poised to change its mobile home laws for the first time in 40 years. The effort has been more than a year in the making and was one of a handful of bipartisan priorities lawmakers expected to finalize in the remaining days of the lame-duck legislative term. The Senate, which previously approved the package, must sign off on minor House changes before the bills can reach Gov. Gretchen Whitmer's desk.
-nut_graf: The proposed overhaul comes amid growing complaints over private-equity firms buying parks and raising rates on Michiganders who typically own their homes but rent the land they sit on. Private-equity firms own 199 mobile home parks in Michigan, with nearly 52,000 home sites, the second-highest number in the country, according to a recent report from the Private Equity Stakeholder Project. The package now returns to the Senate in the closing days of Michigan's 2025-26 legislative term.
+lede: The Michigan House voted Thursday to approve a bipartisan six-bill package that
+  would strengthen legal protections for mobile home park residents facing potential
+  eviction, leaving the state poised to change its mobile home laws for the first
+  time in 40 years. The effort has been more than a year in the making and was one
+  of a handful of bipartisan priorities lawmakers expected to finalize in the remaining
+  days of the lame-duck legislative term. The Senate, which previously approved the
+  package, must sign off on minor House changes before the bills can reach Gov. Gretchen
+  Whitmer's desk.
+nut_graf: The proposed overhaul comes amid growing complaints over private-equity
+  firms buying parks and raising rates on Michiganders who typically own their homes
+  but rent the land they sit on. Private-equity firms own 199 mobile home parks in
+  Michigan, with nearly 52,000 home sites, the second-highest number in the country,
+  according to a recent report from the Private Equity Stakeholder Project. The package
+  now returns to the Senate in the closing days of Michigan's 2025-26 legislative
+  term.
 primary_entities:
 - Michigan
 - Michigan House of Representatives
@@ -57,7 +71,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -159,104 +174,45 @@ related_stories:
   headline: Michigan lawmakers send dam safety package to Gov. Whitmer
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.6818
-- slug: 2026-12-03-burgum-calls-energy-permitting-overhaul-a-major-domestic-policy-achievement
-  headline: Burgum calls energy permitting overhaul a major domestic policy achievement
-  publish_date: '2026-12-03'
-  relation: related
-  strength: 0.6464
-- slug: 2026-12-01-westerman-urges-house-to-back-permitting-bill-on-affordability
-  headline: Westerman urges House to back permitting bill on affordability
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.6288
-- slug: 2026-11-30-permitting-bill-heads-to-the-house-with-environmental-safeguards-contested
-  headline: Permitting bill heads to the House with environmental safeguards contested
-  publish_date: '2026-11-30'
-  relation: related
-  strength: 0.6326
-- slug: 2026-11-20-senate-passes-permitting-overhaul-bill-moves-to-house
-  headline: Senate passes permitting overhaul; bill moves to House
-  publish_date: '2026-11-20'
-  relation: related
-  strength: 0.6426
-- slug: 2026-11-10-senate-takes-up-infrastructure-permitting-overhaul
-  headline: Senate takes up infrastructure permitting overhaul
-  publish_date: '2026-11-10'
-  relation: related
-  strength: 0.6465
+  strength: 0.6819
 - slug: 2026-11-03-michigan-voters-weigh-utility-donation-ban-and-ann-arbor-public-power
   headline: Michigan voters weigh utility donation ban and Ann Arbor public power
   publish_date: '2026-11-03'
   relation: related
-  strength: 0.6496
-- slug: 2026-11-05-missouri-voters-approve-amendment-6-curbing-repeal-of-citizen-approved-laws
-  headline: Missouri voters approve Amendment 6, curbing repeal of citizen-approved laws
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.6383
+  strength: 0.6501
 - slug: 2026-08-14-mpsc-recommends-ending-return-on-build-rate-model-to-michigan-lawmakers
   headline: MPSC recommends ending return-on-build rate model to Michigan lawmakers
   publish_date: '2026-08-14'
   relation: related
-  strength: 0.6738
+  strength: 0.6745
 - slug: 2026-07-31-maine-dissolves-manufactured-housing-board-shifts-oversight-to-state-office
-  headline: Maine dissolves manufactured housing board, shifts oversight to state office
+  headline: Maine dissolves manufactured housing board, shifts oversight to state
+    office
   publish_date: '2026-07-31'
   relation: related
-  strength: 0.6601
-- slug: 2026-08-14-michigan-psc-chair-asks-legislature-to-change-how-utilities-earn-profit
-  headline: Michigan PSC chair asks legislature to change how utilities earn profit
-  publish_date: '2026-08-14'
-  relation: related
-  strength: 0.642
+  strength: 0.6599
 - slug: 2026-03-13-senate-passes-bipartisan-housing-bill-to-improve-access-and-affordability
   headline: Senate passes bipartisan housing bill to improve access and affordability
   publish_date: '2026-03-13'
   relation: related
-  strength: 0.686
+  strength: 0.6865
 - slug: 2026-04-08-arizona-lawmakers-consider-bills-to-curb-mobile-home-utility-markups
   headline: Arizona lawmakers consider bills to curb mobile-home utility markups
   publish_date: '2026-04-08'
   relation: related
-  strength: 0.6733
-- slug: 2026-05-22-michigan-house-oks-bill-giving-mackinac-island-control-of-ferry-parking-rates
-  headline: Michigan House OKs bill giving Mackinac Island control of ferry, parking rates
-  publish_date: '2026-05-22'
-  relation: related
-  strength: 0.6634
+  strength: 0.6736
 - slug: 2026-04-04-mississippi-home-mitigation-bill-heads-to-gov-tate-reeves-after-approvals
   headline: Mississippi home mitigation bill heads to Gov. Tate Reeves after approvals
   publish_date: '2026-04-04'
   relation: related
-  strength: 0.6723
-- slug: 2026-06-22-senate-passes-bipartisan-bill-to-lower-housing-costs-with-broad-85-5-vote
-  headline: Senate passes bipartisan bill to lower housing costs with broad 85-5 vote
-  publish_date: '2026-06-22'
-  relation: related
-  strength: 0.6449
-- slug: 2026-05-23-michigan-house-oks-bill-giving-mackinac-island-control-of-ferry-rates
-  headline: Michigan House OKs bill giving Mackinac Island control of ferry rates
-  publish_date: '2026-05-23'
-  relation: related
-  strength: 0.6515
-- slug: 2026-05-22-michigan-house-oks-bill-giving-mackinac-island-control-of-ferry-rates
-  headline: Michigan House OKs bill giving Mackinac Island control of ferry rates
+  strength: 0.6722
+- slug: 2026-05-22-michigan-house-oks-bill-giving-mackinac-island-control-of-ferry-parking-rates
+  headline: Michigan House OKs bill giving Mackinac Island control of ferry, parking
+    rates
   publish_date: '2026-05-22'
   relation: related
-  strength: 0.637
-- slug: 2026-01-09-michigan-employer-housing-fund-runs-dry-after-detroit-kalamazoo-approvals
-  headline: Michigan employer-housing fund runs dry after Detroit, Kalamazoo approvals
-  publish_date: '2026-01-09'
-  relation: related
-  strength: 0.6504
-- slug: 2026-05-13-michigan-s-35m-loan-call-threatens-key-autonomous-vehicle-test-center
-  headline: Michigan's $35M loan call threatens key autonomous vehicle test center
-  publish_date: '2026-05-13'
-  relation: related
-  strength: 0.6373
+  strength: 0.6626
 ---
-
 ## Michigan House votes to overhaul mobile home laws for first time in 40 years
 
 **Subtype:** fact
