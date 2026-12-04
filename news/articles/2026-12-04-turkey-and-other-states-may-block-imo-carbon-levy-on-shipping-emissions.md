@@ -201,6 +201,8 @@ related_stories:
   publish_date: '2026-11-21'
   relation: related
   strength: 0.6656
+analyses:
+- '2026-12-04-unresolved-shipping-levy-costs-widen-the-imo-consensus-gap'
 ---
 ## Turkey and other states may block IMO carbon levy on shipping emissions
 
@@ -251,3 +253,8 @@ An IMO spokesperson said: “The role of the IMO secretary general and secretari
 **Publication date:** 2026-12-04
 **Title:** Cop31 host Turkey leads push to sink shipping carbon levy
 **URL:** https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy
+
+---
+
+<!-- analysis-link:2026-12-04-unresolved-shipping-levy-costs-widen-the-imo-consensus-gap -->
+**Going deeper:** [Read MSI's analysis of the IMO shipping-levy negotiations →](/analyses/2026-12-04-unresolved-shipping-levy-costs-widen-the-imo-consensus-gap)

@@ -229,6 +229,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-02-hhs-proposal-separates-research-classification-from-school-meal-standards'
 ---
 ## Proposed research-only ultraprocessed-food definition draws criticism
 
@@ -288,3 +290,8 @@ MSI [previously reported](/articles/2026-06-05-affordability-crisis-jams-up-rfk-
 **Title:** Trump administration proposes new school lunch rules and a definition of ultraprocessed food
 **URL:** https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food
 **Added after publication:** true
+
+---
+
+<!-- analysis-link:2026-12-02-hhs-proposal-separates-research-classification-from-school-meal-standards -->
+**Going deeper:** [Read MSI's analysis of federal ultraprocessed-food policy →](/analyses/2026-12-02-hhs-proposal-separates-research-classification-from-school-meal-standards)
