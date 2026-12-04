@@ -2,8 +2,18 @@
 headline: Edmundo González returns to Venezuela amid calls for a 2027 election
 secondary_headline: Hundreds met the former diplomat at Simón Bolívar airport
 publish_date: '2026-12-04'
-lede: Edmundo González returned to Venezuela on Thursday night after more than two years in exile in Spain, arriving at Simón Bolívar international airport outside Caracas to a welcome from hundreds of supporters. The 77-year-old former diplomat had fled to Europe in September 2024 to avoid arrest as Nicolás Maduro moved to jail opponents and quell protests demanding that he accept defeat and step down. González was not returning to claim the presidency, while the opposition demanded a fresh presidential election for July 24, 2027.
-nut_graf: González's return came amid a wider easing for Venezuela's opposition, with political prisoners released, foreign journalists allowed back and exiled activists returning. Hundreds of prisoners remain jailed, however, and International Crisis Group analyst Phil Gunson said the country was in a “pre-transition,” with 2028 the earliest an election could be hoped for from the U.S. point of view.
+lede: Edmundo González returned to Venezuela on Thursday night after more than two
+  years in exile in Spain, arriving at Simón Bolívar international airport outside
+  Caracas to a welcome from hundreds of supporters. The 77-year-old former diplomat
+  had fled to Europe in September 2024 to avoid arrest as Nicolás Maduro moved to
+  jail opponents and quell protests demanding that he accept defeat and step down.
+  González was not returning to claim the presidency, while the opposition demanded
+  a fresh presidential election for July 24, 2027.
+nut_graf: González's return came amid a wider easing for Venezuela's opposition, with
+  political prisoners released, foreign journalists allowed back and exiled activists
+  returning. Hundreds of prisoners remain jailed, however, and International Crisis
+  Group analyst Phil Gunson said the country was in a “pre-transition,” with 2028
+  the earliest an election could be hoped for from the U.S. point of view.
 primary_entities:
 - Edmundo González
 - Venezuela
@@ -45,7 +55,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -147,104 +158,44 @@ related_stories:
   headline: Edmundo González returns to Venezuela after more than two years in exile
   publish_date: '2026-12-04'
   relation: related
-  strength: 0.8733
+  strength: 0.8706
 - slug: 2026-10-29-machado-pushes-for-elections-as-rodr-guez-offers-no-vote-date
   headline: Machado pushes for elections as Rodríguez offers no vote date
   publish_date: '2026-10-29'
   relation: related
-  strength: 0.7556
+  strength: 0.753
 - slug: 2026-10-26-machado-s-return-revives-venezuela-s-push-for-2027-elections
   headline: Machado’s return revives Venezuela’s push for 2027 elections
   publish_date: '2026-10-26'
   relation: related
-  strength: 0.7597
+  strength: 0.7579
 - slug: 2026-10-25-trump-says-he-hopes-venezuelan-opposition-leader-mar-a-corina-machado-is-safe
-  headline: Trump says he hopes Venezuelan opposition leader María Corina Machado is safe
+  headline: Trump says he hopes Venezuelan opposition leader María Corina Machado
+    is safe
   publish_date: '2026-10-25'
   relation: related
-  strength: 0.7557
+  strength: 0.7517
 - slug: 2026-11-03-rubio-and-blanco-discuss-political-detainees-and-election-reform-in-venezuela
   headline: Rubio and Blanco discuss political detainees and election reform in Venezuela
   publish_date: '2026-11-03'
   relation: related
-  strength: 0.7191
-- slug: 2026-10-25-venezuela-s-machado-returns-home-after-nearly-11-months-abroad
-  headline: Venezuela's Machado returns home after nearly 11 months abroad
-  publish_date: '2026-10-25'
-  relation: related
-  strength: 0.7324
+  strength: 0.7152
 - slug: 2026-10-25-trump-says-machado-lacks-the-support-or-respect-to-lead-venezuela
   headline: Trump says Machado lacks the support or respect to lead Venezuela
   publish_date: '2026-10-25'
   relation: related
-  strength: 0.7322
+  strength: 0.7313
+- slug: 2026-10-25-venezuela-s-machado-returns-home-after-nearly-11-months-abroad
+  headline: Venezuela's Machado returns home after nearly 11 months abroad
+  publish_date: '2026-10-25'
+  relation: related
+  strength: 0.7278
 - slug: 2026-10-26-venezuela-says-machado-was-free-to-enter-after-u-s-request
   headline: Venezuela says Machado was free to enter after U.S. request
   publish_date: '2026-10-26'
   relation: related
-  strength: 0.7223
-- slug: 2026-10-25-u-s-recruits-exiled-opposition-leader-for-venezuela-transition-talks
-  headline: U.S. recruits exiled opposition leader for Venezuela transition talks
-  publish_date: '2026-10-25'
-  relation: related
-  strength: 0.6873
-- slug: 2026-09-19-machado-readies-return-to-venezuela-to-press-for-elections
-  headline: Machado readies return to Venezuela to press for elections
-  publish_date: '2026-09-19'
-  relation: related
-  strength: 0.7362
-- slug: 2026-09-23-trump-advances-three-front-latin-america-push-machado-s-reported-returns-fail
-  headline: Trump advances three-front Latin America push; Machado's reported returns fail
-  publish_date: '2026-09-23'
-  relation: related
-  strength: 0.7206
-- slug: 2026-09-23-machado-remains-blocked-from-venezuela-after-seven-failed-return-attempts
-  headline: Machado remains blocked from Venezuela after seven failed return attempts
-  publish_date: '2026-09-23'
-  relation: related
-  strength: 0.7129
-- slug: 2026-09-23-venezuela-s-rodr-guez-pledges-elections-in-un-speech-sets-no-date
-  headline: Venezuela's Rodríguez pledges elections in UN speech, sets no date
-  publish_date: '2026-09-23'
-  relation: related
-  strength: 0.7116
-- slug: 2026-09-24-venezuela-s-interim-president-meets-trump-addresses-un-in-new-york
-  headline: Venezuela's interim president meets Trump, addresses UN in New York
-  publish_date: '2026-09-24'
-  relation: related
-  strength: 0.6974
-- slug: 2026-06-29-venezuela-blocks-machado-return-after-deadly-earthquakes
-  headline: Venezuela blocks Machado return after deadly earthquakes
-  publish_date: '2026-06-29'
-  relation: related
-  strength: 0.7492
-- slug: 2026-08-01-u-s--backed-venezuela-democracy-talks-begin-without-opposition-leader-machado
-  headline: U.S.-backed Venezuela democracy talks begin without opposition leader Machado
-  publish_date: '2026-08-01'
-  relation: related
-  strength: 0.6982
-- slug: 2026-03-02-venezuela-opposition-leader-machado-says-she-will-return-in-coming-weeks
-  headline: Venezuela opposition leader Machado says she will return in coming weeks
-  publish_date: '2026-03-02'
-  relation: related
-  strength: 0.7288
-- slug: 2026-01-07-venezuela-s-opposition-sidelined-as-maduro-s-party-holds-power-after-u-s-seizure
-  headline: Venezuela's opposition sidelined as Maduro's party holds power after U.S. seizure
-  publish_date: '2026-01-07'
-  relation: related
-  strength: 0.7292
-- slug: 2026-07-02-machado-flight-turned-back-after-u-s-officials-intervene
-  headline: Machado flight turned back after U.S. officials intervene
-  publish_date: '2026-07-02'
-  relation: related
-  strength: 0.6913
-- slug: 2026-01-09-venezuela-frees-opposition-leaders-foreign-nationals-after-maduro-capture
-  headline: Venezuela frees opposition leaders, foreign nationals after Maduro's capture
-  publish_date: '2026-01-09'
-  relation: related
-  strength: 0.7218
+  strength: 0.7175
 ---
-
 ## Edmundo González returns to Venezuela amid calls for a 2027 election
 
 **Subtype:** fact
