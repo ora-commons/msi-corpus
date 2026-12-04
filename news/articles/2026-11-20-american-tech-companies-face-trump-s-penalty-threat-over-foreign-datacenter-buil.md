@@ -28,7 +28,8 @@ primary_themes:
 - Local opposition to datacenters
 topic_tags:
 - politics
-storyline_nexus: []
+storyline_nexus:
+- growth-of-large-scale-data-centers
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -191,6 +192,7 @@ related_stories:
   relation: related
   strength: 0.705
 ---
+
 ## American tech companies face Trump's penalty threat over foreign datacenter builds
 
 **Subtype:** fact

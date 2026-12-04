@@ -60,7 +60,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -253,3 +253,10 @@ The speech is expected to be an opportunity to pressure Republicans to unite beh
 **Publication date:** 2026-12-04
 **Title:** Trump will talk about 'peace through strength' at Reagan Library
 **URL:** https://apnews.com/article/trump-reagan-library-defense-forum-fec8f7c7a918f096a7d0c0c3c1af95be
+
+### src_late_b6c269d8a1d31794 — Associated Press, wire, Tier 1, originating
+**Author:** Collin Binkley, Associated Press
+**Publication date:** 2026-12-04
+**Title:** WATCH LIVE: Trump defends his foreign policy legacy at Reagan National Defense Forum
+**URL:** https://www.pbs.org/newshour/politics/watch-live-trump-defends-his-foreign-policy-legacy-at-reagan-national-defense-forum
+**Added after publication:** true

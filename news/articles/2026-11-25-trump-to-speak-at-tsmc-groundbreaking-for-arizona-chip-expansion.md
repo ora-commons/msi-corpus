@@ -37,7 +37,8 @@ topic_tags:
 - computing and information technology
 - politics
 - international relations
-storyline_nexus: []
+storyline_nexus:
+- growth-of-large-scale-data-centers
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -199,6 +200,7 @@ related_stories:
   relation: related
   strength: 0.8206
 ---
+
 ## Trump to speak at TSMC groundbreaking for Arizona chip expansion
 
 **Subtype:** fact

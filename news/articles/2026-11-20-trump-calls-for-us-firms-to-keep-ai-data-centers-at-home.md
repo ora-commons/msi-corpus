@@ -27,7 +27,8 @@ primary_themes:
 - AI competition with China
 topic_tags:
 - artificial intelligence
-storyline_nexus: []
+storyline_nexus:
+- growth-of-large-scale-data-centers
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -190,6 +191,7 @@ related_stories:
   relation: related
   strength: 0.7085
 ---
+
 ## Trump calls for US firms to keep AI data centers at home
 
 **Subtype:** fact
