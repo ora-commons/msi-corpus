@@ -34,7 +34,8 @@ topic_tags:
 - judiciary
 - terrorism
 - trial
-storyline_nexus: []
+storyline_nexus:
+- nidal-hasan-s-execution-appeal-and-scheduling
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -210,6 +211,7 @@ image:
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
 ---
+
 ## Nidal Hasan's lawyers will appeal firing-squad ruling to US Supreme Court
 
 **Subtype:** fact

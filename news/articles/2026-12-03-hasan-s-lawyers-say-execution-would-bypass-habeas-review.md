@@ -37,7 +37,8 @@ topic_tags:
 - prosecution
 - crime
 - terrorism
-storyline_nexus: []
+storyline_nexus:
+- nidal-hasan-s-execution-appeal-and-scheduling
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -199,6 +200,7 @@ related_stories:
   relation: related
   strength: 0.8115
 ---
+
 ## Hasan's lawyers say execution would bypass habeas review
 
 **Subtype:** fact

@@ -54,7 +54,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -211,3 +211,10 @@ Friday’s decisions complete a process in which each church’s bishops sought 
 **Publication date:** 2026-12-04
 **Title:** Pope Leo XIV approves ouster of 2 Eastern Rite patriarchs
 **URL:** https://apnews.com/article/vatican-pope-leo-eastern-rite-patriarchs-ousted-d5ae1d1914cef40e1c497f44ed10a47a
+
+### src_late_ec609cb9d846bafb — Associated Press, wire, Tier 1, originating
+**Author:** Nicole Winfield
+**Publication date:** 2026-12-04
+**Title:** El papa León XIV aprueba la destitución de dos patriarcas católicos del rito oriental
+**URL:** https://apnews.com/article/vaticano-papa-patriarcas-destitucion-rito-oriental-baa67bcf911890d2898a69c59a28f0bb
+**Added after publication:** true
