@@ -1,9 +1,21 @@
 ---
 headline: Most Asian shares fall as bitcoin drops below $52,000
-secondary_headline: Cybersecurity and quantum-computing shares rose after the NSA encryption warning
+secondary_headline: Cybersecurity and quantum-computing shares rose after the NSA
+  encryption warning
 publish_date: '2026-12-04'
-lede: Asian stock indexes fell and bitcoin dropped below $52,000 on Friday. U.S. futures also declined after an unsettled Wall Street session in which Nvidia's stock zigzagged during Jensen Huang's Senate testimony. South Korea's Kospi led the regional declines, down 3.1% to 5,348.38, while Australia's S&P/ASX 200 gained 0.5%. Bitcoin traded near $51,600 early Friday, down about 9%, after extending losses following a U.S. government warning about a significant threat to some encryption systems.
-nut_graf: Bitcoin had hit a two-year low before its losses continued into Friday. Separately, Nvidia faced a Senate inquiry over export controls, and the National Security Agency said AI companies told it of "a significant threat to cryptographic systems protecting sensitive information" when combined with advances in quantum computing. The three agencies that issued the warning said the advances "do not present an immediate and widespread threat to that cryptography," while The Associated Press said the warning could ultimately make the internet riskier.
+lede: Asian stock indexes fell and bitcoin dropped below $52,000 on Friday. U.S. futures
+  also declined after an unsettled Wall Street session in which Nvidia's stock zigzagged
+  during Jensen Huang's Senate testimony. South Korea's Kospi led the regional declines,
+  down 3.1% to 5,348.38, while Australia's S&P/ASX 200 gained 0.5%. Bitcoin traded
+  near $51,600 early Friday, down about 9%, after extending losses following a U.S.
+  government warning about a significant threat to some encryption systems.
+nut_graf: Bitcoin had hit a two-year low before its losses continued into Friday.
+  Separately, Nvidia faced a Senate inquiry over export controls, and the National
+  Security Agency said AI companies told it of "a significant threat to cryptographic
+  systems protecting sensitive information" when combined with advances in quantum
+  computing. The three agencies that issued the warning said the advances "do not
+  present an immediate and widespread threat to that cryptography," while The Associated
+  Press said the warning could ultimately make the internet riskier.
 primary_entities:
 - Nvidia
 - Jensen Huang
@@ -60,7 +72,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -162,104 +175,43 @@ related_stories:
   headline: Bitcoin falls sharply as U.S. stocks swing on Nvidia and encryption
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.8574
+  strength: 0.8554
 - slug: 2026-12-03-bitcoin-falls-after-technology-firms-urge-stronger-encryption
   headline: Bitcoin falls after technology firms urge stronger encryption
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.7838
+  strength: 0.7805
 - slug: 2026-12-03-ai-stock-buying-lifts-most-asian-indexes-despite-nvidia-inquiry
   headline: AI-stock buying lifts most Asian indexes despite Nvidia inquiry
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.7644
+  strength: 0.7648
 - slug: 2026-11-25-ai-linked-losses-pull-most-asian-stock-markets-lower
   headline: AI-linked losses pull most Asian stock markets lower
   publish_date: '2026-11-25'
   relation: related
-  strength: 0.7673
+  strength: 0.7678
 - slug: 2026-11-17-asian-stocks-fall-as-ai-pressure-weighs-on-nvidia-ahead-of-earnings
   headline: Asian stocks fall as AI pressure weighs on Nvidia ahead of earnings
   publish_date: '2026-11-17'
   relation: related
-  strength: 0.8121
+  strength: 0.8126
 - slug: 2026-11-26-asian-stocks-rebound-as-nvidia-falls-and-ai-concerns-persist
   headline: Asian stocks rebound as Nvidia falls and AI concerns persist
   publish_date: '2026-11-26'
   relation: related
-  strength: 0.7557
+  strength: 0.7561
 - slug: 2026-12-01-asian-stocks-diverge-after-wall-street-technology-rally
   headline: Asian stocks diverge after Wall Street technology rally
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7151
+  strength: 0.7138
 - slug: 2026-11-20-nikkei-and-kospi-each-fall-4-5-in-early-friday-trading
   headline: Nikkei and Kospi each fall 4.5% in early Friday trading
   publish_date: '2026-11-20'
   relation: related
-  strength: 0.7752
-- slug: 2026-11-30-asian-stocks-rise-as-semiconductor-shares-lead-a-regional-rebound
-  headline: Asian stocks rise as semiconductor shares lead a regional rebound
-  publish_date: '2026-11-30'
-  relation: related
-  strength: 0.7098
-- slug: 2026-11-27-asian-stock-indexes-advance-as-u-s-futures-rise-and-ai-sentiment-steadies
-  headline: Asian stock indexes advance as U.S. futures rise and AI sentiment steadies
-  publish_date: '2026-11-27'
-  relation: related
-  strength: 0.7115
-- slug: 2026-11-16-kospi-nikkei-and-taiex-slide-as-chip-led-selloff-extends-into-another-week
-  headline: Kospi, Nikkei and Taiex slide as chip-led selloff extends into another week
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.7725
-- slug: 2026-11-24-kospi-remains-45-below-its-june-high-amid-export-controls-ai-financing-concerns
-  headline: Kospi remains 45% below its June high amid export controls, AI financing concerns
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.7262
-- slug: 2026-11-24-asian-chip-stocks-surge-as-jensen-huang-returns-to-nvidia-ceo
-  headline: Asian chip stocks surge as Jensen Huang returns to Nvidia CEO
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.7226
-- slug: 2026-11-13-asian-shares-mixed-after-jensen-huang-resigns-as-nvidia-chief
-  headline: Asian shares mixed after Jensen Huang resigns as Nvidia chief
-  publish_date: '2026-11-13'
-  relation: related
-  strength: 0.7492
-- slug: 2026-11-10-asian-indexes-fall-as-data-center-concerns-weigh-on-chip-shares
-  headline: Asian indexes fall as data-center concerns weigh on chip shares
-  publish_date: '2026-11-10'
-  relation: related
-  strength: 0.7314
-- slug: 2026-11-10-oil-prices-decline-as-asian-stocks-rise-after-wall-street-gains
-  headline: Oil prices decline as Asian stocks rise after Wall Street gains
-  publish_date: '2026-11-10'
-  relation: related
-  strength: 0.7309
-- slug: 2026-10-27-nvidia-advances-2-4-as-asian-indexes-diverge
-  headline: Nvidia advances 2.4% as Asian indexes diverge
-  publish_date: '2026-10-27'
-  relation: related
-  strength: 0.7615
-- slug: 2026-10-27-most-asian-stocks-close-higher-after-nvidia-s-2-4-gain
-  headline: Most Asian stocks close higher after Nvidia's 2.4% gain
-  publish_date: '2026-10-27'
-  relation: related
-  strength: 0.7485
-- slug: 2026-10-16-asian-stocks-rebound-after-tech-selloff-oil-slips
-  headline: Asian stocks rebound after tech selloff, oil slips
-  publish_date: '2026-10-16'
-  relation: related
-  strength: 0.7474
-- slug: 2026-09-02-asian-shares-tumble-as-global-bond-sell-off-deepens
-  headline: Asian shares tumble as global bond sell-off deepens
-  publish_date: '2026-09-02'
-  relation: related
-  strength: 0.7265
+  strength: 0.7763
 ---
-
 ## Most Asian shares fall as bitcoin drops below $52,000
 
 **Subtype:** fact
