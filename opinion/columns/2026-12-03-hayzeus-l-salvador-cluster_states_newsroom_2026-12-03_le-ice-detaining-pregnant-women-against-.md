@@ -32,7 +32,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -53,7 +54,29 @@ cross_article_links:
   strength: 0.8336
   confidence: high
 draft: false
+image:
+  url: /cartoons/donald-trump-is-jailing-pregnant-women-to-force-them-out.png
+  alt: 'Editorial cartoon by Hector Rentier: Donald Trump Is Jailing Pregnant Women
+    to Force Them Out'
+  caption: ICE's directive said generally no detention. Its detention records said
+    otherwise.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-12-03T22:04:44-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: Square 1:1 single panel in heavy Nast-style cross-hatch, with black masses
+    and carved-out whites; the single sepia accent (#6B4226) falls only on the +1,320%
+    figure. Donald Trump stands at center behi
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-03-hector-paired-with-2026-12-03-hayzeus-l-salvador-cluster_states_newsroom_2026-12-03_le-ice-detaining-pregnant
 ---
+
+![Editorial cartoon by Hector Rentier: Donald Trump Is Jailing Pregnant Women to Force Them Out](/cartoons/donald-trump-is-jailing-pregnant-women-to-force-them-out.png)
+*ICE's directive said generally no detention. Its detention records said otherwise.*
 
 Donald Trump is jailing pregnant women to force them out of the country.
 

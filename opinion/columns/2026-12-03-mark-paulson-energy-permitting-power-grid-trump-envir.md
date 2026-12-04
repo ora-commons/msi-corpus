@@ -40,7 +40,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -62,7 +63,28 @@ cross_article_links:
   confidence: high
 draft: false
 backlog_release: true
+image:
+  url: /cartoons/congress-is-sacrificing-rural-communities-to-energy.png
+  alt: 'Editorial cartoon by Hector Rentier: Congress Is Sacrificing Rural Communities
+    to Energy Developers'
+  caption: He called it energy dominance. Rural counties got the shorter notice.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-12-03T22:06:47-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: 'Render a single square 1:1 panel in the Nast–Daumier tradition: dense
+    black wood-engraving cross-hatch, heavy outlines, deep black masses balanced with
+    carved-out whites, and exactly one restrained se'
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-03-hector-paired-with-2026-12-03-mark-paulson-energy-permitting-power-grid-trump-envir
 ---
+
+![Editorial cartoon by Hector Rentier: Congress Is Sacrificing Rural Communities to Energy Developers](/cartoons/congress-is-sacrificing-rural-communities-to-energy.png)
+*He called it energy dominance. Rural counties got the shorter notice.*
 
 Congress is sacrificing rural communities to energy developers.
 

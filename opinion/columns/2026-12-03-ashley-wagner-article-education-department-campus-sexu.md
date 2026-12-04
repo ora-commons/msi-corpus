@@ -1,7 +1,8 @@
 ---
 headline: Trump and McMahon Walked Away From Students Who Report Rape
 publish_date: '2026-12-03'
-lede: Trump and McMahon are stripping survivors of campus sexual assault of federal protection.
+lede: Trump and McMahon are stripping survivors of campus sexual assault of federal
+  protection.
 pen_name: ashley-wagner
 primary_entities: []
 primary_themes: []
@@ -15,7 +16,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -37,7 +39,28 @@ cross_article_links:
   confidence: high
 draft: false
 backlog_release: true
+image:
+  url: /cartoons/trump-and-mcmahon-walked-away-from-students-who-report-rape.png
+  alt: 'Editorial cartoon by Hector Rentier: Trump and McMahon Walked Away From Students
+    Who Report Rape'
+  caption: They cut the investigators, then handed survivors the work.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-12-03T22:09:21-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: Render a square 1:1 single panel in heavy black-and-white wood engraving,
+    with Nast/Daumier-style cross-hatching, carved-out whites, and firm black masses.
+    At center, in a tight allegorical pairing, D
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-03-hector-paired-with-2026-12-03-ashley-wagner-article-education-department-campus-sexu
 ---
+
+![Editorial cartoon by Hector Rentier: Trump and McMahon Walked Away From Students Who Report Rape](/cartoons/trump-and-mcmahon-walked-away-from-students-who-report-rape.png)
+*They cut the investigators, then handed survivors the work.*
 
 Trump and McMahon are stripping survivors of campus sexual assault of federal protection.
 

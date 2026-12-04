@@ -36,7 +36,8 @@ primary_themes:
 - AI-assisted threats to encryption
 topic_tags:
 - artificial intelligence
-storyline_nexus: []
+storyline_nexus:
+- encryption-threats-to-cryptocurrency
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -198,6 +199,7 @@ related_stories:
   relation: related
   strength: 0.6755
 ---
+
 ## Bitcoin falls after technology firms urge stronger encryption
 
 **Subtype:** fact

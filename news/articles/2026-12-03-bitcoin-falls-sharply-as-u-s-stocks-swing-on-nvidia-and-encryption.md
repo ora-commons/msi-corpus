@@ -42,8 +42,8 @@ topic_tags:
 - artificial intelligence
 - monetary policy
 storyline_nexus:
-- the-tech-led-stock-market-slump
 - nvidia-leadership-transition-and-congressional-testimony
+- encryption-threats-to-cryptocurrency
 storyline_continuity:
   decision: direct
   selected_prior_ids:
@@ -226,6 +226,7 @@ related_stories:
   relation: related
   strength: 0.7194
 ---
+
 ## Bitcoin falls sharply as U.S. stocks swing on Nvidia and encryption
 
 **Subtype:** fact
