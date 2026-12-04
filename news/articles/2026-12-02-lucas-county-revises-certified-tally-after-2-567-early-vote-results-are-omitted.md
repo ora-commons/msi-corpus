@@ -36,7 +36,7 @@ topic_tags:
 - politics
 - government
 storyline_nexus:
-- 2026-midterm-elections
+- uncounted-early-ballots-in-ohio-s-44th-house-district-race
 storyline_continuity:
   decision: topical
   selected_prior_ids: []
@@ -163,6 +163,7 @@ cross_article_links:
 draft: false
 related_stories: []
 ---
+
 ## Lucas County revises certified tally after 2,567 early-vote results are omitted
 
 **Subtype:** fact

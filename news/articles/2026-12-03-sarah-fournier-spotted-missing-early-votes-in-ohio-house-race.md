@@ -35,7 +35,8 @@ topic_tags:
 - election
 - government
 - politics
-storyline_nexus: []
+storyline_nexus:
+- uncounted-early-ballots-in-ohio-s-44th-house-district-race
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -167,6 +168,7 @@ related_stories:
   relation: related
   strength: 0.8445
 ---
+
 ## Sarah Fournier spotted missing early votes in Ohio House race
 
 **Subtype:** fact

@@ -2,8 +2,16 @@
 headline: CFTC sets public-interest test for prediction market event contracts
 secondary_headline: California sues Kalshi as House Democrats target officials’ bets
 publish_date: '2026-12-04'
-lede: The Commodity Futures Trading Commission announced a new rule on December 4 for evaluating prediction-market event contracts, establishing grounds to intervene when a contract runs contrary to the “public interest.” The move opens a federal oversight route for platforms including Kalshi and Polymarket as state lawsuits target the platforms and House Democrats’ new bill seeks limits on officials’ wagers.
-nut_graf: The announcement places a federal framework alongside a growing set of state lawsuits and legislative proposals aimed at prediction markets. The CFTC also has only one of its usual five positions filled. Politico reported that the rule was likely to draw ire from Democrats on Capitol Hill because it was pushed through without additional input from CFTC members.
+lede: The Commodity Futures Trading Commission announced a new rule on December 4
+  for evaluating prediction-market event contracts, establishing grounds to intervene
+  when a contract runs contrary to the “public interest.” The move opens a federal
+  oversight route for platforms including Kalshi and Polymarket as state lawsuits
+  target the platforms and House Democrats’ new bill seeks limits on officials’ wagers.
+nut_graf: The announcement places a federal framework alongside a growing set of state
+  lawsuits and legislative proposals aimed at prediction markets. The CFTC also has
+  only one of its usual five positions filled. Politico reported that the rule was
+  likely to draw ire from Democrats on Capitol Hill because it was pushed through
+  without additional input from CFTC members.
 primary_entities:
 - Commodity Futures Trading Commission
 - Kalshi
@@ -49,7 +57,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -151,104 +160,44 @@ related_stories:
   headline: Lawmakers propose 50 prediction-market bills across 14 states
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.7445
+  strength: 0.744
 - slug: 2026-11-17-kalshi-halts-bets-on-trump-s-remarks-after-cftc-orders-a-temporary-pause
   headline: Kalshi halts bets on Trump's remarks after CFTC orders a temporary pause
   publish_date: '2026-11-17'
   relation: related
-  strength: 0.7809
-- slug: 2026-11-14-prediction-markets-add-bets-on-measles-vaccine-guidance-and-fda-decisions
-  headline: Prediction markets add bets on measles, vaccine guidance and FDA decisions
-  publish_date: '2026-11-14'
-  relation: related
-  strength: 0.7355
+  strength: 0.7804
 - slug: 2026-10-27-polymarket-election-betting-probes-reportedly-yield-at-least-two-cftc-referrals
-  headline: Polymarket election-betting probes reportedly yield at least two CFTC referrals
+  headline: Polymarket election-betting probes reportedly yield at least two CFTC
+    referrals
   publish_date: '2026-10-27'
   relation: related
-  strength: 0.7768
+  strength: 0.7764
 - slug: 2026-09-02-split-appeals-rulings-put-kalshi-oversight-before-supreme-court
   headline: Split appeals rulings put Kalshi oversight before Supreme Court
   publish_date: '2026-09-02'
   relation: related
-  strength: 0.7922
+  strength: 0.7923
 - slug: 2026-09-24-new-york-ag-james-sues-polymarket-u-s-alleging-illegal-gambling
   headline: New York AG James sues Polymarket U.S., alleging illegal gambling
   publish_date: '2026-09-24'
   relation: related
-  strength: 0.7472
+  strength: 0.7466
 - slug: 2026-06-10-cftc-to-propose-new-rules-for-prediction-markets-allow-most-sports-bets
   headline: CFTC to propose new rules for prediction markets, allow most sports bets
   publish_date: '2026-06-10'
   relation: related
-  strength: 0.8359
+  strength: 0.8365
 - slug: 2026-09-08-states-push-to-ban-prediction-markets-as-election-betting-expands
   headline: States push to ban prediction markets as election betting expands
   publish_date: '2026-09-08'
   relation: related
-  strength: 0.7572
+  strength: 0.7561
 - slug: 2026-08-13-cftc-probes-kalshi-mention-markets-after-white-house-teleprompter-bets
   headline: CFTC probes Kalshi 'mention markets' after White House teleprompter bets
   publish_date: '2026-08-13'
   relation: related
-  strength: 0.7516
-- slug: 2026-08-12-nyc-council-investigates-polymarket-kalshi-coinbase-gemini-titan
-  headline: NYC Council investigates Polymarket, Kalshi, Coinbase, Gemini Titan
-  publish_date: '2026-08-12'
-  relation: related
-  strength: 0.7458
-- slug: 2026-02-18-trump-cftc-chair-backs-kalshi-and-polymarket-as-states-sue
-  headline: Trump CFTC chair backs Kalshi and Polymarket as states sue
-  publish_date: '2026-02-18'
-  relation: related
-  strength: 0.805
-- slug: 2026-08-06-federal-judge-lets-utah-enforce-gambling-laws-against-prediction-markets
-  headline: Federal judge lets Utah enforce gambling laws against prediction markets
-  publish_date: '2026-08-06'
-  relation: related
-  strength: 0.7497
-- slug: 2026-04-17-washington-tightens-scrutiny-of-prediction-markets-over-geopolitical-betting
-  headline: Washington tightens scrutiny of prediction markets over geopolitical betting
-  publish_date: '2026-04-17'
-  relation: related
-  strength: 0.7979
-- slug: 2026-04-03-u-s-sues-states-over-efforts-to-regulate-prediction-markets
-  headline: U.S. sues states over efforts to regulate prediction markets
-  publish_date: '2026-04-03'
-  relation: related
-  strength: 0.7956
-- slug: 2026-07-26-wisconsin-warns-election-bets-could-cost-voters-their-ballot
-  headline: Wisconsin warns election bets could cost voters their ballot
-  publish_date: '2026-07-26'
-  relation: related
-  strength: 0.7517
-- slug: 2026-03-24-kalshi-and-polymarket-ban-insider-trading-by-politicians-and-athletes
-  headline: Kalshi and Polymarket ban insider trading by politicians and athletes
-  publish_date: '2026-03-24'
-  relation: related
-  strength: 0.788
-- slug: 2026-06-26-lawmakers-call-for-federal-probe-of-polymarket-over-deceptive-advertising
-  headline: Lawmakers call for federal probe of Polymarket over deceptive advertising
-  publish_date: '2026-06-26'
-  relation: related
-  strength: 0.7641
-- slug: 2026-07-28-judge-finds-prediction-market-operators-likely-to-prevail-over-minnesota-ban
-  headline: Judge finds prediction market operators likely to prevail over Minnesota ban
-  publish_date: '2026-07-28'
-  relation: related
-  strength: 0.7395
-- slug: 2026-03-11-utah-plans-law-to-curb-prediction-markets-kalshi-and-polymarket-set-for-court
-  headline: Utah plans law to curb prediction markets Kalshi and Polymarket, set for court
-  publish_date: '2026-03-11'
-  relation: related
-  strength: 0.7755
-- slug: 2026-04-27-prediction-markets-face-tighter-scrutiny-as-officials-target-insider-trading
-  headline: Prediction markets face tighter scrutiny as officials target insider trading
-  publish_date: '2026-04-27'
-  relation: related
-  strength: 0.7667
+  strength: 0.7514
 ---
-
 ## CFTC sets public-interest test for prediction market event contracts
 
 **Subtype:** fact

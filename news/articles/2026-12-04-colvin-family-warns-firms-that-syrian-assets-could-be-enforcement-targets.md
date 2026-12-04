@@ -2,8 +2,20 @@
 headline: Colvin family warns firms that Syrian assets could be enforcement targets
 secondary_headline: Foreign investment in Syria faces risk from U.S. judgments
 publish_date: '2026-12-04'
-lede: Relatives of Marie Colvin have warned Chevron, ConocoPhillips and other companies that Syrian assets linked to the companies' operations could be targeted to recover at least $302.5m that a U.S. judge ruled Syria owed for the journalist's 2012 death in Homs. Letters sent last month and reviewed by Reuters were also sent to Visa, Mastercard and five other companies, advising them to preserve transaction records ahead of possible enforcement proceedings. The action comes as Syrian president Ahmed al-Sharaa seeks foreign investment to rebuild the war-ravaged country.
-nut_graf: The notices turn a long-running U.S. judgment over Colvin's death into a potential constraint on Syria's effort to attract foreign capital. U.S. courts have entered billions of dollars in judgments against Syria for crimes committed under Bashar al-Assad, and plaintiffs could seek to enforce those judgments through money flows tied to new foreign business deals. Companies operating or planning to operate in Syria face document-preservation duties and uncertainty over whether their assets may be exposed to enforcement.
+lede: Relatives of Marie Colvin have warned Chevron, ConocoPhillips and other companies
+  that Syrian assets linked to the companies' operations could be targeted to recover
+  at least $302.5m that a U.S. judge ruled Syria owed for the journalist's 2012 death
+  in Homs. Letters sent last month and reviewed by Reuters were also sent to Visa,
+  Mastercard and five other companies, advising them to preserve transaction records
+  ahead of possible enforcement proceedings. The action comes as Syrian president
+  Ahmed al-Sharaa seeks foreign investment to rebuild the war-ravaged country.
+nut_graf: The notices turn a long-running U.S. judgment over Colvin's death into a
+  potential constraint on Syria's effort to attract foreign capital. U.S. courts have
+  entered billions of dollars in judgments against Syria for crimes committed under
+  Bashar al-Assad, and plaintiffs could seek to enforce those judgments through money
+  flows tied to new foreign business deals. Companies operating or planning to operate
+  in Syria face document-preservation duties and uncertainty over whether their assets
+  may be exposed to enforcement.
 primary_entities:
 - Marie Colvin
 - Scott Gilmore
@@ -50,7 +62,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -147,109 +160,8 @@ cross_article_links:
   strength: 0.6002
   confidence: medium
 draft: false
-related_stories:
-- slug: 2026-11-24-iran-strikes-deepen-bahrain-s-economic-strain
-  headline: Iran strikes deepen Bahrain's economic strain
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.6203
-- slug: 2026-11-13-imf-says-gulf-arab-states-are-in-recession-from-iran-war
-  headline: IMF says Gulf Arab states are in recession from Iran war
-  publish_date: '2026-11-13'
-  relation: related
-  strength: 0.6262
-- slug: 2026-11-03-u-s-reportedly-strikes-iran-s-qeshm-targeting-missiles-used-against-u-s-assets
-  headline: U.S. reportedly strikes Iran's Qeshm, targeting missiles used against U.S. assets
-  publish_date: '2026-11-03'
-  relation: related
-  strength: 0.6057
-- slug: 2026-08-31-us-says-it-will-cut-off-banque-misr-uae-arm-under-operation-economic-outcast
-  headline: US says it will cut off Banque Misr UAE arm under Operation Economic Outcast
-  publish_date: '2026-08-31'
-  relation: related
-  strength: 0.6252
-- slug: 2026-09-03-trump-s-iran-sanctions-compared-to-cuba-north-korea-venezuela-syria
-  headline: Trump's Iran sanctions compared to Cuba, North Korea, Venezuela, Syria
-  publish_date: '2026-09-03'
-  relation: related
-  strength: 0.6174
-- slug: 2026-08-02-military-families-seek-15-million-each-from-778-million-lafarge-penalty
-  headline: Military families seek $15 million each from $778 million Lafarge penalty
-  publish_date: '2026-08-02'
-  relation: related
-  strength: 0.6424
-- slug: 2026-08-20-treasury-sanctions-yunus-alper-yilmaz-at-center-of-hezbollah-courier-network
-  headline: Treasury sanctions Yunus Alper Yilmaz at center of Hezbollah courier network
-  publish_date: '2026-08-20'
-  relation: related
-  strength: 0.6048
-- slug: 2026-07-16-iraq-syria-us-back-pipeline-to-bypass-strait-of-hormuz
-  headline: Iraq, Syria, US back pipeline to bypass Strait of Hormuz
-  publish_date: '2026-07-16'
-  relation: related
-  strength: 0.6306
-- slug: 2026-08-04-companies-report-higher-costs-and-weaker-demand-amid-iran-conflict
-  headline: Companies report higher costs and weaker demand amid Iran conflict
-  publish_date: '2026-08-04'
-  relation: related
-  strength: 0.6117
-- slug: 2026-07-22-cuban-american-property-claims-gain-legal-traction-amid-trump-pressure
-  headline: Cuban-American property claims gain legal traction amid Trump pressure
-  publish_date: '2026-07-22'
-  relation: related
-  strength: 0.6217
-- slug: 2026-06-01-russia-resupplies-syria-air-base-signaling-intent-to-maintain-foothold
-  headline: Russia resupplies Syria air base, signaling intent to maintain foothold
-  publish_date: '2026-06-01'
-  relation: related
-  strength: 0.6338
-- slug: 2026-07-23-trump-leak-probe-subpoenas-seek-records-of-reporters-relatives
-  headline: Trump leak probe subpoenas seek records of reporters' relatives
-  publish_date: '2026-07-23'
-  relation: related
-  strength: 0.6042
-- slug: 2026-02-03-syria-signs-offshore-oil-deal-with-chevron-and-qatar-investor
-  headline: Syria signs offshore oil deal with Chevron and Qatar investor
-  publish_date: '2026-02-03'
-  relation: related
-  strength: 0.6435
-- slug: 2026-05-10-treasury-tells-us-banks-to-flag-suspected-iranian-money-laundering-networks
-  headline: Treasury tells US banks to flag suspected Iranian money laundering networks
-  publish_date: '2026-05-10'
-  relation: related
-  strength: 0.6322
-- slug: 2026-06-06-foreign-businesses-abandon-cuba-as-economy-collapses-under-us-sanctions
-  headline: Foreign Businesses Abandon Cuba as Economy Collapses Under US Sanctions
-  publish_date: '2026-06-06'
-  relation: related
-  strength: 0.6174
-- slug: 2026-06-26-iran-strikes-inflicted-400m-damage-on-u-s-navy-base-in-bahrain
-  headline: Iran strikes inflicted $400M damage on U.S. Navy base in Bahrain
-  publish_date: '2026-06-26'
-  relation: related
-  strength: 0.6049
-- slug: 2026-06-06-iran-demands-36-billion-in-frozen-cash-during-peace-negotiations
-  headline: Iran demands $36 billion in frozen cash during peace negotiations
-  publish_date: '2026-06-06'
-  relation: related
-  strength: 0.606
-- slug: 2026-06-04-california-tech-executive-arrested-for-allegedly-smuggling-us-equipment-to-iran
-  headline: California tech executive arrested for allegedly smuggling US equipment to Iran
-  publish_date: '2026-06-04'
-  relation: related
-  strength: 0.6059
-- slug: 2026-04-01-sheinbaum-dice-que-fondos-venezolanos-pueden-pagar-abogados-de-maduro
-  headline: Sheinbaum dice que fondos venezolanos pueden pagar abogados de Maduro
-  publish_date: '2026-04-01'
-  relation: related
-  strength: 0.6191
-- slug: 2026-04-14-trump-family-business-deals-raise-fresh-conflict-of-interest-questions
-  headline: Trump family business deals raise fresh conflict-of-interest questions
-  publish_date: '2026-04-14'
-  relation: related
-  strength: 0.6133
+related_stories: []
 ---
-
 ## Colvin family warns firms that Syrian assets could be enforcement targets
 
 **Subtype:** fact

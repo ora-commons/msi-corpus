@@ -26,7 +26,8 @@ primary_themes:
 - voter confidence
 topic_tags:
 - election
-storyline_nexus: []
+storyline_nexus:
+- uncounted-early-ballots-in-ohio-s-44th-house-district-race
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -153,6 +154,7 @@ related_stories:
   relation: related
   strength: 0.9116
 ---
+
 ## Lucas County recount begins after 2,567 early-vote results were omitted
 
 **Subtype:** fact
