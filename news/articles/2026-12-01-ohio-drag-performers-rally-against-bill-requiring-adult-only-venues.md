@@ -170,6 +170,8 @@ related_stories:
   publish_date: '2026-02-27'
   relation: related
   strength: 0.677
+analyses:
+- '2026-12-01-hb-249-pairs-performer-classification-with-adult-only-venues'
 ---
 ## Ohio drag performers rally against bill requiring adult-only venues
 
@@ -215,3 +217,8 @@ Love said the purpose of drag was to exist, create art and provide a moment of j
 **Publication date:** 2026-12-01
 **Title:** Drag queens dressed as Dolly Parton fight Ohio drag ban: ‘She was part of this community’
 **URL:** https://www.theguardian.com/us-news/2026/dec/01/ohio-drag-ban-dolly-parton
+
+---
+
+<!-- analysis-link:2026-12-01-hb-249-pairs-performer-classification-with-adult-only-venues -->
+**Going deeper:** [Read MSI's analysis of identity rules behind Ohio's drag bill →](/analyses/2026-12-01-hb-249-pairs-performer-classification-with-adult-only-venues)

@@ -180,6 +180,8 @@ related_stories:
   publish_date: '2026-05-21'
   relation: related
   strength: 0.6627
+analyses:
+- '2026-12-01-consensus-preference-guides-imo-shipping-emissions-negotiations'
 ---
 ## U.N. maritime panel cancels shipping emissions vote after U.S. opposition
 
@@ -226,3 +228,8 @@ Shipping accounts for roughly 3% of global carbon-dioxide emissions, and the sec
 **Title:** Plan to Curb Emissions From Shipping Is Delayed, Again
 **URL:** https://www.wsj.com/logistics-report/plan-to-curb-emissions-from-shipping-is-delayed-again-5445387c
 **Added after publication:** true
+
+---
+
+<!-- analysis-link:2026-12-01-consensus-preference-guides-imo-shipping-emissions-negotiations -->
+**Going deeper:** [Read MSI's analysis of shipping emissions consensus delay →](/analyses/2026-12-01-consensus-preference-guides-imo-shipping-emissions-negotiations)

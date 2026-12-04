@@ -185,6 +185,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-04-labour-s-unexplained-nobel-chair-decision-tests-committee-independence'
 ---
 ## Labour’s unexplained Nobel Peace Prize chair move breaks a pattern, NRK reports
 
@@ -226,3 +228,8 @@ The 2026 peace prize is set to be awarded Dec. 10 in Oslo, Norway, to Navi Pilla
 **Publication date:** 2026-12-04
 **Title:** Head of Nobel Peace Prize committee won't get second term in rare move
 **URL:** https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted
+
+---
+
+<!-- analysis-link:2026-12-04-labour-s-unexplained-nobel-chair-decision-tests-committee-independence -->
+**Going deeper:** [Read MSI's analysis of Labour's unexplained Nobel chair decision →](/analyses/2026-12-04-labour-s-unexplained-nobel-chair-decision-tests-committee-independence)

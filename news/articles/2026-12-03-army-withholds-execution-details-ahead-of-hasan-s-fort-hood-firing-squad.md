@@ -204,6 +204,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-03-army-withholds-firing-squad-protocol-limiting-public-review-of-hasan-s-execution'
 ---
 ## Army withholds execution details ahead of Hasan's Fort Hood firing squad
 
@@ -247,3 +249,8 @@ Army regulations do not describe the specific procedures for different methods o
 **Publication date:** 2026-12-03
 **Title:** Army has revealed little about execution plan for Nidal Hasan at Fort Hood
 **URL:** https://apnews.com/article/fort-hood-hasan-firing-squad-army-execution-a2833880b0b21fd2b894d9abda6fefff
+
+---
+
+<!-- analysis-link:2026-12-03-army-withholds-firing-squad-protocol-limiting-public-review-of-hasan-s-execution -->
+**Going deeper:** [Read MSI's analysis of Fort Hood protocol disclosure →](/analyses/2026-12-03-army-withholds-firing-squad-protocol-limiting-public-review-of-hasan-s-execution)

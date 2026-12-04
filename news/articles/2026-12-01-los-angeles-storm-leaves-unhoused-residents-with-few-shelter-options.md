@@ -193,6 +193,8 @@ related_stories:
   publish_date: '2026-08-28'
   relation: related
   strength: 0.6648
+analyses:
+- '2026-12-01-los-angeles-storm-report-makes-shelter-access-the-measure-of-protection'
 ---
 ## Los Angeles storm leaves unhoused residents with few shelter options
 
@@ -236,3 +238,8 @@ Earlier MSI reporting documented [mandatory burn-scar evacuations](/articles/202
 **Publication date:** 2026-12-01
 **Title:** Storm battering Los Angeles threatens tens of thousands of unhoused people
 **URL:** https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused
+
+---
+
+<!-- analysis-link:2026-12-01-los-angeles-storm-report-makes-shelter-access-the-measure-of-protection -->
+**Going deeper:** [Read MSI's analysis of Los Angeles storm shelter access →](/analyses/2026-12-01-los-angeles-storm-report-makes-shelter-access-the-measure-of-protection)
