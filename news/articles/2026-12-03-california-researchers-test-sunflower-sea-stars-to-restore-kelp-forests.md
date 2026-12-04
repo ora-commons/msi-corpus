@@ -2,8 +2,19 @@
 headline: California researchers test sunflower sea stars to restore kelp forests
 secondary_headline: Lab pursues tank breeding ahead of permanent Monterey Bay reintroduction
 publish_date: '2026-12-03'
-lede: Researchers from the Sunflower Star Laboratory have begun California's first field experiments with sunflower sea stars off the coast of Monterey, according to a PBS News report by Ben Tracy for Climate Central. Divers placed the animals in cages with open doors so they could roam the ocean floor briefly while researchers observed the sea stars and nearby purple urchins. The nonprofit is also developing tank-based breeding techniques and hopes to permanently reintroduce the species to Monterey Bay in the next few years.
-nut_graf: The experiments are intended to show how sunflower sea stars affect purple sea urchin grazing and whether their return can help rebuild kelp forests along the Pacific Coast. PBS News says kelp forests provide habitat for marine life, help protect coastlines and sequester carbon dioxide, while the sunflower sea star is a critically endangered species. Permanent reintroduction to Monterey Bay remains a goal rather than a completed restoration.
+lede: Researchers from the Sunflower Star Laboratory have begun California's first
+  field experiments with sunflower sea stars off the coast of Monterey, according
+  to a PBS News report by Ben Tracy for Climate Central. Divers placed the animals
+  in cages with open doors so they could roam the ocean floor briefly while researchers
+  observed the sea stars and nearby purple urchins. The nonprofit is also developing
+  tank-based breeding techniques and hopes to permanently reintroduce the species
+  to Monterey Bay in the next few years.
+nut_graf: The experiments are intended to show how sunflower sea stars affect purple
+  sea urchin grazing and whether their return can help rebuild kelp forests along
+  the Pacific Coast. PBS News says kelp forests provide habitat for marine life, help
+  protect coastlines and sequester carbon dioxide, while the sunflower sea star is
+  a critically endangered species. Permanent reintroduction to Monterey Bay remains
+  a goal rather than a completed restoration.
 primary_entities:
 - Sunflower Star Laboratory
 - Monterey Bay
@@ -41,7 +52,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -139,108 +151,12 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories:
-- slug: 2026-12-02-el-ni-o-storm-floods-southern-california-communities
-  headline: El Niño storm floods Southern California communities
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.619
-- slug: 2026-11-27-researchers-gather-health-samples-from-endangered-southern-resident-killer-whale
-  headline: Researchers gather health samples from endangered Southern Resident killer whales
-  publish_date: '2026-11-27'
-  relation: related
-  strength: 0.6416
-- slug: 2026-11-27-drone-seeks-breath-samples-from-killer-whale-k33-tika-on-puget-sound
-  headline: Drone seeks breath samples from killer whale K33 'Tika' on Puget Sound
-  publish_date: '2026-11-27'
-  relation: related
-  strength: 0.6161
-- slug: 2026-11-28-divers-report-what-could-be-oil-bubbling-from-the-ss-united-states
-  headline: Divers report what could be oil bubbling from the SS United States
-  publish_date: '2026-11-28'
-  relation: related
-  strength: 0.6033
-- slug: 2026-11-23-massachusetts-researchers-begin-the-state-s-first-large-scale-oyster-reef-restor
-  headline: Massachusetts researchers begin the state's first large-scale oyster reef restoration
-  publish_date: '2026-11-23'
-  relation: related
-  strength: 0.6118
-- slug: 2026-11-20-zoo-reared-san-francisco-garter-snakes-reach-the-wild-for-the-first-time
-  headline: Zoo-reared San Francisco garter snakes reach the wild for the first time
-  publish_date: '2026-11-20'
-  relation: related
-  strength: 0.6034
-- slug: 2026-11-16-california-s-first-olive-ridley-hatchlings-released-into-the-pacific
-  headline: California's first olive ridley hatchlings released into the Pacific
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.6187
-- slug: 2026-11-03-researchers-use-radio-tags-to-study-monarch-stopovers
-  headline: Researchers use radio tags to study monarch stopovers
-  publish_date: '2026-11-03'
-  relation: related
-  strength: 0.6078
-- slug: 2026-09-28-kelvin-wave-could-raise-california-sea-levels-by-up-to-a-foot-for-months
-  headline: Kelvin wave could raise California sea levels by up to a foot for months
-  publish_date: '2026-09-28'
-  relation: related
-  strength: 0.6352
-- slug: 2026-09-23-noaa-documents-first-olive-ridley-sea-turtle-nestings-on-california-coast
-  headline: NOAA documents first olive ridley sea turtle nestings on California coast
-  publish_date: '2026-09-23'
-  relation: related
-  strength: 0.6408
-- slug: 2026-09-30-california-prepares-for-kelvin-wave-set-to-raise-sea-levels-a-foot
-  headline: California prepares for Kelvin wave set to raise sea levels a foot
-  publish_date: '2026-09-30'
-  relation: related
-  strength: 0.611
-- slug: 2026-09-23-palmyra-atoll-s-near-pristine-reefs-offer-coral-restoration-lessons
-  headline: Palmyra Atoll's near-pristine reefs offer coral restoration lessons
-  publish_date: '2026-09-23'
-  relation: related
-  strength: 0.6265
-- slug: 2026-09-23-scientists-study-pristine-reefs-for-clues-to-heal-damaged-ones
-  headline: Scientists study pristine reefs for clues to heal damaged ones
-  publish_date: '2026-09-23'
-  relation: related
-  strength: 0.6189
-- slug: 2026-09-14-noaa-documents-nine-new-deep-sea-sponge-species-off-alaska
-  headline: NOAA documents nine new deep-sea sponge species off Alaska
-  publish_date: '2026-09-14'
-  relation: related
-  strength: 0.6294
-- slug: 2026-09-15-researchers-document-antarctic-krill-at-deep-sea-hydrothermal-vents
-  headline: Researchers document Antarctic krill at deep-sea hydrothermal vents
-  publish_date: '2026-09-15'
-  relation: related
-  strength: 0.6107
 - slug: 2026-07-01-scientists-fear-el-ni-o-will-worsen-california-seabird-die-off
   headline: Scientists fear El Niño will worsen California seabird die-off
   publish_date: '2026-07-01'
   relation: related
-  strength: 0.667
-- slug: 2026-08-15-volunteer-network-rescues-hundreds-of-cold-stunned-turtles-on-cape-cod
-  headline: Volunteer network rescues hundreds of cold-stunned turtles on Cape Cod
-  publish_date: '2026-08-15'
-  relation: related
-  strength: 0.6262
-- slug: 2026-08-13-divers-collect-zostera-marina-from-casco-bay-meadow
-  headline: Divers collect Zostera marina from Casco Bay meadow
-  publish_date: '2026-08-13'
-  relation: related
-  strength: 0.6086
-- slug: 2026-06-08-gray-whales-shift-into-san-francisco-bay-new-detection-system-warns-ships
-  headline: Gray whales shift into San Francisco Bay; new detection system warns ships
-  publish_date: '2026-06-08'
-  relation: related
-  strength: 0.6435
-- slug: 2026-05-08-kelp-could-someday-fuel-ships-and-planes-but-hurdles-remain
-  headline: Kelp could someday fuel ships and planes, but hurdles remain
-  publish_date: '2026-05-08'
-  relation: related
-  strength: 0.6471
+  strength: 0.6688
 ---
-
 ## California researchers test sunflower sea stars to restore kelp forests
 
 **Subtype:** fact

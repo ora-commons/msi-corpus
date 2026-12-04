@@ -1,9 +1,17 @@
 ---
 headline: Jake Johnson defeats Brad Finstad after Minnesota House recount
-secondary_headline: Recount leaves Johnson 317 votes ahead and Democrats at 260 House seats
+secondary_headline: Recount leaves Johnson 317 votes ahead and Democrats at 260 House
+  seats
 publish_date: '2026-12-04'
-lede: Democrat Jake Johnson was declared the winner of Minnesota’s 1st District on Thursday, narrowly defeating Republican Rep. Brad Finstad after Finstad requested a recount. Johnson led by 317 votes among about 325,000 votes cast, lifting Democrats to 260 House seats ahead of two Louisiana runoffs on Dec. 12. The Minnesota Canvassing Board is scheduled to meet Tuesday to review challenged ballots and certify the results.
-nut_graf: Johnson’s victory resolves the last uncalled contest from the Nov. 3 election and leaves Democrats with their largest House majority since 1992, while the state board still must review challenged ballots and certify the result.
+lede: Democrat Jake Johnson was declared the winner of Minnesota’s 1st District on
+  Thursday, narrowly defeating Republican Rep. Brad Finstad after Finstad requested
+  a recount. Johnson led by 317 votes among about 325,000 votes cast, lifting Democrats
+  to 260 House seats ahead of two Louisiana runoffs on Dec. 12. The Minnesota Canvassing
+  Board is scheduled to meet Tuesday to review challenged ballots and certify the
+  results.
+nut_graf: Johnson’s victory resolves the last uncalled contest from the Nov. 3 election
+  and leaves Democrats with their largest House majority since 1992, while the state
+  board still must review challenged ballots and certify the result.
 primary_entities:
 - Jake Johnson
 - Brad Finstad
@@ -42,7 +50,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -144,104 +153,43 @@ related_stories:
   headline: Emmer raises ballot-harvesting speculation during Minnesota recount
   publish_date: '2026-11-30'
   relation: related
-  strength: 0.7224
+  strength: 0.7226
 - slug: 2026-11-24-victoria-broderick-wins-tennessee-house-seat-by-fewer-than-400-votes
   headline: Victoria Broderick wins Tennessee House seat by fewer than 400 votes
   publish_date: '2026-11-24'
   relation: related
-  strength: 0.6893
+  strength: 0.6878
 - slug: 2026-11-24-house-democrats-reach-259-seats-largest-majority-since-1990
   headline: House Democrats reach 259 seats, largest majority since 1990
   publish_date: '2026-11-24'
   relation: related
-  strength: 0.6646
+  strength: 0.6639
 - slug: 2026-11-22-democrats-win-258-house-seats-largest-sweep-since-1992
   headline: Democrats win 258 House seats, largest sweep since 1992
   publish_date: '2026-11-22'
   relation: related
-  strength: 0.6544
+  strength: 0.6536
 - slug: 2026-11-11-democrat-scott-colom-wins-mississippi-senate-race-over-cindy-hyde-smith
   headline: Democrat Scott Colom wins Mississippi Senate race over Cindy Hyde-Smith
   publish_date: '2026-11-11'
   relation: related
-  strength: 0.7081
-- slug: 2026-11-22-democrats-clinch-258-seat-house-majority-largest-since-1992
-  headline: Democrats clinch 258-seat House majority, largest since 1992
-  publish_date: '2026-11-22'
-  relation: related
-  strength: 0.6409
-- slug: 2026-11-22-democrats-win-at-least-258-house-seats-largest-majority-since-1992
-  headline: Democrats win at least 258 House seats, largest majority since 1992
-  publish_date: '2026-11-22'
-  relation: related
-  strength: 0.6408
+  strength: 0.708
 - slug: 2026-11-10-senate-vote-counts-continue-as-house-and-governor-contests-remain-uncalled
   headline: Senate vote counts continue as House and governor contests remain uncalled
   publish_date: '2026-11-10'
   relation: related
-  strength: 0.6744
-- slug: 2026-11-14-mike-johnson-says-midterm-losses-prompted-his-house-leadership-exit
-  headline: Mike Johnson says midterm losses prompted his House leadership exit
-  publish_date: '2026-11-14'
-  relation: related
-  strength: 0.6484
+  strength: 0.6763
 - slug: 2026-11-11-scott-colom-leads-cindy-hyde-smith-as-mississippi-votes-remain-uncounted
   headline: Scott Colom leads Cindy Hyde-Smith as Mississippi votes remain uncounted
   publish_date: '2026-11-11'
   relation: related
-  strength: 0.6622
+  strength: 0.6637
 - slug: 2026-11-10-house-republicans-elect-jim-jordan-as-their-leader-after-midterm-losses
   headline: House Republicans elect Jim Jordan as their leader after midterm losses
   publish_date: '2026-11-10'
   relation: related
-  strength: 0.6599
-- slug: 2026-11-04-scott-colom-leads-tight-mississippi-senate-race-alaska-uncalled
-  headline: Scott Colom leads tight Mississippi Senate race; Alaska uncalled
-  publish_date: '2026-11-04'
-  relation: related
-  strength: 0.6793
-- slug: 2026-11-12-adam-hamilton-gives-kansas-democrats-their-first-senate-win-since-1932
-  headline: Adam Hamilton gives Kansas Democrats their first Senate win since 1932
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.6397
-- slug: 2026-11-05-mike-johnson-plans-to-step-down-as-top-house-republican-after-midterms
-  headline: Mike Johnson plans to step down as top House Republican after midterms
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.6719
-- slug: 2026-11-05-democrats-sweep-congress-with-mississippi-senate-race-still-counting
-  headline: Democrats sweep Congress with Mississippi Senate race still counting
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.6702
-- slug: 2026-11-05-scott-colom-leads-cindy-hyde-smith-in-tight-mississippi-senate-race
-  headline: Scott Colom leads Cindy Hyde-Smith in tight Mississippi Senate race
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.6637
-- slug: 2026-11-06-scott-colom-holds-narrow-mississippi-senate-lead-amid-ballot-counting-dispute
-  headline: Scott Colom holds narrow Mississippi Senate lead amid ballot-counting dispute
-  publish_date: '2026-11-06'
-  relation: related
-  strength: 0.6494
-- slug: 2026-10-30-minnesota-voters-pick-governor-senator-as-legislature-hangs-in-balance
-  headline: Minnesota voters pick governor, senator as Legislature hangs in balance
-  publish_date: '2026-10-30'
-  relation: related
-  strength: 0.6703
-- slug: 2026-11-04-mike-johnson-steps-aside-from-house-republican-leadership-after-midterm-losses
-  headline: Mike Johnson steps aside from House Republican leadership after midterm losses
-  publish_date: '2026-11-04'
-  relation: related
-  strength: 0.6488
-- slug: 2026-11-05-tight-midterm-races-remain-uncalled-as-democrats-take-control-of-congress
-  headline: Tight midterm races remain uncalled as Democrats take control of Congress
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.638
+  strength: 0.659
 ---
-
 ## Jake Johnson defeats Brad Finstad after Minnesota House recount
 
 **Subtype:** fact
