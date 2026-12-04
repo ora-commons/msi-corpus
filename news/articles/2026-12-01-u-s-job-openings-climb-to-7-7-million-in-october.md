@@ -31,7 +31,7 @@ topic_tags:
 - unemployment
 - macroeconomics
 storyline_nexus:
-- us-economic-volatility
+- us-labor-market-conditions
 storyline_continuity:
   decision: direct
   selected_prior_ids:
@@ -212,6 +212,7 @@ related_stories:
   relation: related
   strength: 0.7659
 ---
+
 ## U.S. job openings climb to 7.7 million in October
 
 **Subtype:** fact

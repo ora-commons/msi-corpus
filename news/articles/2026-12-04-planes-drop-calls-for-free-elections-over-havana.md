@@ -2,8 +2,15 @@
 headline: Planes drop calls for free elections over Havana
 secondary_headline: Díaz-Canel denounces the Havana leaflets as a security provocation
 publish_date: '2026-12-04'
-lede: An Associated Press report published by NPR said two small planes dropped leaflets over Havana on Friday, demanding rights including free elections and free speech. Cuban President Miguel Díaz-Canel denounced the operation as an anti-government provocation, and the report said it was not immediately clear who had organized it.
-nut_graf: The leaflet flight came as the Trump administration pushed Cuba's socialist government to open its economy while Havana described the operation as part of an escalating campaign of aggression. Cuba remained in a deep economic crisis, with fuel, food, medicine and other basic goods dwindling.
+lede: An Associated Press report published by NPR said two small planes dropped leaflets
+  over Havana on Friday, demanding rights including free elections and free speech.
+  Cuban President Miguel Díaz-Canel denounced the operation as an anti-government
+  provocation, and the report said it was not immediately clear who had organized
+  it.
+nut_graf: The leaflet flight came as the Trump administration pushed Cuba's socialist
+  government to open its economy while Havana described the operation as part of an
+  escalating campaign of aggression. Cuba remained in a deep economic crisis, with
+  fuel, food, medicine and other basic goods dwindling.
 primary_entities:
 - Havana
 - Cuba
@@ -52,7 +59,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -151,107 +159,47 @@ cross_article_links:
 draft: false
 related_stories:
 - slug: 2026-08-10-d-az-canel-calls-cia-report-leaks-a-deliberate-u-s-psychological-warfare-plan
-  headline: Díaz-Canel calls CIA report leaks a deliberate U.S. psychological-warfare plan
+  headline: Díaz-Canel calls CIA report leaks a deliberate U.S. psychological-warfare
+    plan
   publish_date: '2026-08-10'
   relation: related
-  strength: 0.7406
+  strength: 0.741
 - slug: 2026-05-20-u-s-indicts-ra-l-castro-over-1996-plane-shootdown-as-cuba-tensions-rise
   headline: U.S. indicts Raúl Castro over 1996 plane shootdown as Cuba tensions rise
   publish_date: '2026-05-20'
   relation: related
-  strength: 0.7639
+  strength: 0.7629
 - slug: 2026-05-21-u-s-indicts-ra-l-castro-over-1996-plane-shootdown-as-cuba-condemns
   headline: U.S. indicts Raúl Castro over 1996 plane shootdown as Cuba condemns
   publish_date: '2026-05-21'
   relation: related
-  strength: 0.7593
+  strength: 0.7584
 - slug: 2026-05-20-u-s-indicts-ra-l-castro-over-1996-shootdown-of-exile-planes
   headline: U.S. indicts Raúl Castro over 1996 shootdown of exile planes
   publish_date: '2026-05-20'
   relation: related
-  strength: 0.7491
+  strength: 0.7475
 - slug: 2026-05-21-ap-revisits-1996-account-of-cuban-jets-shooting-down-exile-planes
   headline: AP revisits 1996 account of Cuban jets shooting down exile planes
   publish_date: '2026-05-21'
   relation: related
-  strength: 0.7429
+  strength: 0.7434
 - slug: 2026-05-21-u-s-indicts-former-cuban-president-ra-l-castro-over-1996-plane-shootdown
   headline: U.S. indicts former Cuban President Raúl Castro over 1996 plane shootdown
   publish_date: '2026-05-21'
   relation: related
-  strength: 0.7397
+  strength: 0.7383
 - slug: 2026-05-18-trump-administration-escalates-cuba-pressure-after-ra-l-castro-indictment
   headline: Trump administration escalates Cuba pressure after Raúl Castro indictment
   publish_date: '2026-05-18'
   relation: related
-  strength: 0.7378
+  strength: 0.7368
 - slug: 2026-05-21-us-indicts-ra-l-castro-over-1996-brothers-to-the-rescue-shootdown
   headline: US indicts Raúl Castro over 1996 Brothers to the Rescue shootdown
   publish_date: '2026-05-21'
   relation: related
-  strength: 0.7354
-- slug: 2026-05-20-u-s-indicts-ra-l-castro-over-1996-plane-shootdown-as-cuba-tensions-mount
-  headline: U.S. indicts Raúl Castro over 1996 plane shootdown as Cuba tensions mount
-  publish_date: '2026-05-20'
-  relation: related
-  strength: 0.7302
-- slug: 2026-05-16-u-s-eyes-indictment-against-ra-l-castro-as-trump-pressures-cuba
-  headline: U.S. eyes indictment against Raúl Castro as Trump pressures Cuba
-  publish_date: '2026-05-16'
-  relation: related
-  strength: 0.7273
-- slug: 2026-05-20-us-indicts-former-cuban-president-ra-l-castro-over-1996-aircraft-downing
-  headline: US indicts former Cuban President Raúl Castro over 1996 aircraft downing
-  publish_date: '2026-05-20'
-  relation: related
-  strength: 0.7261
-- slug: 2026-05-18-u-s-indicts-former-cuban-president-ra-l-castro-over-1996-plane-shootdown
-  headline: U.S. indicts former Cuban President Raúl Castro over 1996 plane shootdown
-  publish_date: '2026-05-18'
-  relation: related
-  strength: 0.7266
-- slug: 2026-05-21-ra-l-castro-indictment-centers-on-exiles-brothers-to-the-rescue
-  headline: Raúl Castro indictment centers on exiles’ Brothers to the Rescue
-  publish_date: '2026-05-21'
-  relation: related
-  strength: 0.7246
-- slug: 2026-04-16-d-az-canel-says-cuba-will-fight-if-attacked-as-trump-signals-post-iran-focus-on-
-  headline: Díaz-Canel says Cuba will fight if attacked as Trump signals post-Iran focus on island
-  publish_date: '2026-04-16'
-  relation: related
-  strength: 0.7184
-- slug: 2026-03-19-cuba-s-d-az-canel-slams-trump-imminent-action-threat-amid-crisis
-  headline: Cuba’s Díaz-Canel slams Trump “imminent action” threat amid crisis
-  publish_date: '2026-03-19'
-  relation: related
-  strength: 0.7215
-- slug: 2026-01-12-cuba-s-d-az-canel-denies-us-talks-after-trump-issues-deal-or-else-threat
-  headline: Cuba's Díaz-Canel denies US talks after Trump issues deal-or-else threat
-  publish_date: '2026-01-12'
-  relation: related
-  strength: 0.7232
-- slug: 2026-05-16-justice-department-prepares-indictment-against-ra-l-castro-over-1996-shootdown
-  headline: Justice Department prepares indictment against Raúl Castro over 1996 shootdown
-  publish_date: '2026-05-16'
-  relation: related
-  strength: 0.7096
-- slug: 2026-03-27-cuba-s-d-az-canel-says-ra-l-castro-is-in-early-stage-u-s-talks
-  headline: Cuba’s Díaz-Canel says Raúl Castro is in early-stage U.S. talks
-  publish_date: '2026-03-27'
-  relation: related
-  strength: 0.7156
-- slug: 2026-05-22-us-indicts-former-cuban-president-ra-l-castro-over-1996-plane-shootdown
-  headline: US indicts former Cuban president Raúl Castro over 1996 plane shootdown
-  publish_date: '2026-05-22'
-  relation: related
-  strength: 0.7054
-- slug: 2026-05-20-u-s-to-indict-former-cuban-leader-raul-castro-over-1996-exile-plane-shootdown
-  headline: U.S. to indict former Cuban leader Raul Castro over 1996 exile plane shootdown
-  publish_date: '2026-05-20'
-  relation: related
-  strength: 0.7043
+  strength: 0.7344
 ---
-
 ## Planes drop calls for free elections over Havana
 
 **Subtype:** fact

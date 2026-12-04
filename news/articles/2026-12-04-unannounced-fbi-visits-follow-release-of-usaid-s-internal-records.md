@@ -2,8 +2,16 @@
 headline: Unannounced FBI visits follow release of USAID's internal records
 secondary_headline: Unredacted names raise safety concerns for staff and foreign partners
 publish_date: '2026-12-04'
-lede: FBI agents visited the homes of at least four former USAID officials without advance notice this week, according to four people familiar with the matter. The interviews took place in California, Massachusetts and the Washington, D.C., area after the defunct agency's website posted batches of internal records. The FBI declined to comment, and the exact purpose of the bureau's outreach was unclear.
-nut_graf: The interviews bring federal law enforcement into the administration's release of records that it says show USAID was weaponized, an allegation former employees and contractors reject. The unredacted files also identify staff and foreign partners, raising privacy and safety concerns, while former officials say the surviving records remain important for future fact-finding investigations.
+lede: FBI agents visited the homes of at least four former USAID officials without
+  advance notice this week, according to four people familiar with the matter. The
+  interviews took place in California, Massachusetts and the Washington, D.C., area
+  after the defunct agency's website posted batches of internal records. The FBI declined
+  to comment, and the exact purpose of the bureau's outreach was unclear.
+nut_graf: The interviews bring federal law enforcement into the administration's release
+  of records that it says show USAID was weaponized, an allegation former employees
+  and contractors reject. The unredacted files also identify staff and foreign partners,
+  raising privacy and safety concerns, while former officials say the surviving records
+  remain important for future fact-finding investigations.
 primary_entities:
 - FBI
 - USAID
@@ -50,7 +58,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -152,104 +161,43 @@ related_stories:
   headline: FBI investigates apparent breach of its criminal information database
   publish_date: '2026-11-21'
   relation: related
-  strength: 0.686
+  strength: 0.6908
 - slug: 2026-11-21-fbi-investigates-apparent-hack-of-national-criminal-justice-database
   headline: FBI investigates apparent hack of national criminal justice database
   publish_date: '2026-11-21'
   relation: related
-  strength: 0.6761
+  strength: 0.6807
 - slug: 2026-11-21-fbi-investigates-apparent-hack-of-national-law-enforcement-database
   headline: FBI investigates apparent hack of national law enforcement database
   publish_date: '2026-11-21'
   relation: related
-  strength: 0.6666
+  strength: 0.6714
 - slug: 2026-11-21-fbi-investigating-apparent-hack-of-national-crime-database
   headline: FBI investigating apparent hack of national crime database
   publish_date: '2026-11-21'
   relation: related
-  strength: 0.66
+  strength: 0.6662
 - slug: 2026-10-29-dhs-tells-bbc-it-is-addressing-possible-personnel-data-breach
   headline: DHS tells BBC it is addressing possible personnel data breach
   publish_date: '2026-10-29'
   relation: related
-  strength: 0.6942
-- slug: 2026-11-05-us-held-secret-talks-with-iran-on-deporting-iranians-amid-war-records-show
-  headline: US held secret talks with Iran on deporting Iranians amid war, records show
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.6468
-- slug: 2026-11-05-secret-u-s--iran-talks-on-deportations-continued-during-the-war
-  headline: Secret U.S.-Iran talks on deportations continued during the war
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.6453
+  strength: 0.6979
 - slug: 2026-10-22-omar-says-federal-raid-may-have-exposed-her-washington-address
   headline: Omar says federal raid may have exposed her Washington address
   publish_date: '2026-10-22'
   relation: related
-  strength: 0.6645
+  strength: 0.6599
 - slug: 2026-10-06-fbi-counterintelligence-squads-face-deep-cuts-as-espionage-threats-grow
   headline: FBI counterintelligence squads face deep cuts as espionage threats grow
   publish_date: '2026-10-06'
   relation: related
-  strength: 0.6806
+  strength: 0.6792
 - slug: 2026-09-23-shiny-hunters-claims-breach-of-fbi-personnel-data-on-38-000
   headline: Shiny Hunters claims breach of FBI personnel data on 38,000
   publish_date: '2026-09-23'
   relation: related
-  strength: 0.6743
-- slug: 2026-09-23-fbi-investigates-breach-of-jobs-website-claimed-by-hacking-group
-  headline: FBI investigates breach of jobs website claimed by hacking group
-  publish_date: '2026-09-23'
-  relation: related
-  strength: 0.6743
-- slug: 2026-09-23-times-review-finds-shinyhunters-fbi-data-most-likely-legitimate
-  headline: Times review finds ShinyHunters FBI data 'most likely legitimate'
-  publish_date: '2026-09-23'
-  relation: related
-  strength: 0.6462
-- slug: 2026-09-18-dhs-shared-non-english-voting-jurisdictions-alongside-doj-prosecution-checklist
-  headline: DHS shared non-English voting jurisdictions alongside DOJ prosecution checklist
-  publish_date: '2026-09-18'
-  relation: related
-  strength: 0.6476
-- slug: 2026-09-14-whistleblower-alleges-federal-agents-misled-states-to-access-voter-records
-  headline: Whistleblower alleges federal agents misled states to access voter records
-  publish_date: '2026-09-14'
-  relation: related
-  strength: 0.6552
-- slug: 2026-06-11-former-fbi-agents-form-support-network-amid-trump-era-exodus
-  headline: Former FBI agents form support network amid Trump-era exodus
-  publish_date: '2026-06-11'
-  relation: related
-  strength: 0.6529
-- slug: 2026-05-10-pentagon-begins-releasing-ufo-files-as-trump-urges-public-to-interpret
-  headline: Pentagon begins releasing UFO files as Trump urges public to interpret
-  publish_date: '2026-05-10'
-  relation: related
-  strength: 0.6574
-- slug: 2026-03-05-fbi-investigates-suspicious-cyber-activity-on-system-holding-surveillance-data
-  headline: FBI investigates suspicious cyber activity on system holding surveillance data
-  publish_date: '2026-03-05'
-  relation: related
-  strength: 0.6614
-- slug: 2026-02-25-fbi-fires-more-agents-who-worked-on-trump-classified-documents-probes
-  headline: FBI fires more agents who worked on Trump classified documents probes
-  publish_date: '2026-02-25'
-  relation: related
-  strength: 0.6615
-- slug: 2026-05-04-trump-says-pentagon-will-release-very-interesting-ufo-files-soon
-  headline: Trump says Pentagon will release “very interesting” UFO files soon
-  publish_date: '2026-05-04'
-  relation: related
-  strength: 0.6497
-- slug: 2026-03-05-doj-releases-previously-withheld-epstein-files-with-uncorroborated-trump-accusat
-  headline: DOJ releases previously withheld Epstein files with uncorroborated Trump accusation
-  publish_date: '2026-03-05'
-  relation: related
-  strength: 0.6572
+  strength: 0.6761
 ---
-
 ## Unannounced FBI visits follow release of USAID's internal records
 
 **Subtype:** fact

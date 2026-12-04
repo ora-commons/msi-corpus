@@ -2,8 +2,17 @@
 headline: Nvidia falls nearly 9% as U.S. stocks retreat on AI concerns
 secondary_headline: Fed rate fears and crypto losses add pressure on tech stocks
 publish_date: '2026-12-04'
-lede: Nvidia shares fell nearly 9% on Friday as doubts about returns on heavy AI investment unsettled U.S. technology stocks and pulled the Nasdaq Composite down more than 2% in morning trading. The S&P 500 fell 1.2%, and other chipmakers and data-center companies also posted steep declines. Investors also weighed unconfirmed reports about OpenAI's revenue target and Nvidia's quarterly filing, along with rate-hike fears, weaker employment data and a cryptocurrency sell-off.
-nut_graf: The decline spread across AI-related stocks on a day when investors questioned whether companies' spending can produce matching revenue and returns. Broader signals, including a two-year low for Bitcoin and a surprise contraction in U.S. employment, were cited alongside rate-hike expectations, while the technology-light FTSE 100 rose above 11,000 for the first time.
+lede: Nvidia shares fell nearly 9% on Friday as doubts about returns on heavy AI investment
+  unsettled U.S. technology stocks and pulled the Nasdaq Composite down more than
+  2% in morning trading. The S&P 500 fell 1.2%, and other chipmakers and data-center
+  companies also posted steep declines. Investors also weighed unconfirmed reports
+  about OpenAI's revenue target and Nvidia's quarterly filing, along with rate-hike
+  fears, weaker employment data and a cryptocurrency sell-off.
+nut_graf: The decline spread across AI-related stocks on a day when investors questioned
+  whether companies' spending can produce matching revenue and returns. Broader signals,
+  including a two-year low for Bitcoin and a surprise contraction in U.S. employment,
+  were cited alongside rate-hike expectations, while the technology-light FTSE 100
+  rose above 11,000 for the first time.
 primary_entities:
 - Nvidia
 - OpenAI
@@ -50,7 +59,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -66,7 +76,8 @@ figures:
   series_id: NASDAQCOM
   transformation: raw
   as_of: '2026-12-04'
-  caption: The tech-heavy Nasdaq Composite registered a raw reading of 24,773.02 on Dec. 4 as investors weighed risks to AI investment returns.
+  caption: The tech-heavy Nasdaq Composite registered a raw reading of 24,773.02 on
+    Dec. 4 as investors weighed risks to AI investment returns.
 figures_aggregate:
   count: 1
   series_ids:
@@ -160,104 +171,43 @@ related_stories:
   headline: OpenAI revenue shortfall pressures technology stocks
   publish_date: '2026-12-04'
   relation: related
-  strength: 0.8193
+  strength: 0.8192
 - slug: 2026-12-03-bitcoin-falls-sharply-as-u-s-stocks-swing-on-nvidia-and-encryption
   headline: Bitcoin falls sharply as U.S. stocks swing on Nvidia and encryption
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.8032
+  strength: 0.8031
 - slug: 2026-12-03-ai-stock-buying-lifts-most-asian-indexes-despite-nvidia-inquiry
   headline: AI-stock buying lifts most Asian indexes despite Nvidia inquiry
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.7961
+  strength: 0.7948
 - slug: 2026-12-04-stocks-head-lower-as-crypto-selloff-and-ai-encryption-fears-spread
   headline: Stocks head lower as crypto selloff and AI encryption fears spread
   publish_date: '2026-12-04'
   relation: related
-  strength: 0.7879
+  strength: 0.7874
 - slug: 2026-11-29-u-s-stocks-swing-as-nvidia-uncertainty-and-fed-rate-bets-persist
   headline: U.S. stocks swing as Nvidia uncertainty and Fed rate bets persist
   publish_date: '2026-11-29'
   relation: related
-  strength: 0.8059
+  strength: 0.805
 - slug: 2026-11-25-nasdaq-falls-almost-4-amid-concerns-over-ai-investment
   headline: Nasdaq falls almost 4% amid concerns over AI investment
   publish_date: '2026-11-25'
   relation: related
-  strength: 0.8119
+  strength: 0.8112
 - slug: 2026-11-26-asian-stocks-rebound-as-nvidia-falls-and-ai-concerns-persist
   headline: Asian stocks rebound as Nvidia falls and AI concerns persist
   publish_date: '2026-11-26'
   relation: related
-  strength: 0.8005
+  strength: 0.7997
 - slug: 2026-11-25-ai-linked-losses-pull-most-asian-stock-markets-lower
   headline: AI-linked losses pull most Asian stock markets lower
   publish_date: '2026-11-25'
   relation: related
-  strength: 0.785
-- slug: 2026-11-24-nvidia-s-rebound-fades-as-investors-question-the-ai-boom
-  headline: Nvidia's rebound fades as investors question the AI boom
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.7815
-- slug: 2026-11-17-asian-stocks-fall-as-ai-pressure-weighs-on-nvidia-ahead-of-earnings
-  headline: Asian stocks fall as AI pressure weighs on Nvidia ahead of earnings
-  publish_date: '2026-11-17'
-  relation: related
-  strength: 0.814
-- slug: 2026-11-20-s-p-500-closes-in-a-correction-as-ai-stock-selloff-deepens
-  headline: S&P 500 closes in a correction as AI stock selloff deepens
-  publish_date: '2026-11-20'
-  relation: related
-  strength: 0.7885
-- slug: 2026-11-20-ai-stock-sell-off-drags-the-s-p-500-into-a-correction
-  headline: AI stock sell-off drags the S&P 500 into a correction
-  publish_date: '2026-11-20'
-  relation: related
-  strength: 0.7685
-- slug: 2026-11-20-nikkei-and-kospi-each-fall-4-5-in-early-friday-trading
-  headline: Nikkei and Kospi each fall 4.5% in early Friday trading
-  publish_date: '2026-11-20'
-  relation: related
-  strength: 0.7673
-- slug: 2026-11-12-nvidia-ceo-jensen-huang-resigns-cfo-colette-kress-named-interim-chief
-  headline: Nvidia CEO Jensen Huang resigns; CFO Colette Kress named interim chief
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.7776
-- slug: 2026-11-12-nvidia-shares-sink-7-premarket-as-reports-put-ceo-jensen-huang-s-tenure-at-risk
-  headline: Nvidia shares sink 7% premarket as reports put CEO Jensen Huang's tenure at risk
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.7604
-- slug: 2026-10-30-stocks-fall-sharply-as-tech-earnings-renew-concerns-over-ai-spending
-  headline: Stocks fall sharply as tech earnings renew concerns over AI spending
-  publish_date: '2026-10-30'
-  relation: related
-  strength: 0.8056
-- slug: 2026-11-05-nasdaq-drops-as-much-as-5-amid-ai-spending-and-regulation-fears
-  headline: Nasdaq drops as much as 5% amid AI spending and regulation fears
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.7751
-- slug: 2026-10-30-nasdaq-loses-nearly-1tn-in-a-week-as-worries-over-ai-returns-grow
-  headline: Nasdaq loses nearly $1tn in a week as worries over AI returns grow
-  publish_date: '2026-10-30'
-  relation: related
-  strength: 0.7629
-- slug: 2026-10-27-nvidia-advances-2-4-as-asian-indexes-diverge
-  headline: Nvidia advances 2.4% as Asian indexes diverge
-  publish_date: '2026-10-27'
-  relation: related
-  strength: 0.7601
-- slug: 2026-10-22-ai-stock-selloff-drags-global-indexes-lower-as-brent-reaches-113-17
-  headline: AI stock selloff drags global indexes lower as Brent reaches $113.17
-  publish_date: '2026-10-22'
-  relation: related
-  strength: 0.7618
+  strength: 0.7853
 ---
-
 ## Nvidia falls nearly 9% as U.S. stocks retreat on AI concerns
 
 **Subtype:** fact

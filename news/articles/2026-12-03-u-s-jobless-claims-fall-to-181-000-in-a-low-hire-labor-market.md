@@ -34,7 +34,8 @@ topic_tags:
 - economy
 - employment
 - unemployment
-storyline_nexus: []
+storyline_nexus:
+- us-labor-market-conditions
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -235,6 +236,7 @@ image:
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
 ---
+
 ## U.S. jobless claims fall to 181,000 in a low-hire labor market
 
 **Subtype:** fact

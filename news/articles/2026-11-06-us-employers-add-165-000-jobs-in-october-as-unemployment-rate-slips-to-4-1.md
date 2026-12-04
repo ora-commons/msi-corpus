@@ -29,7 +29,8 @@ primary_themes:
 - layoffs
 topic_tags:
 - employment
-storyline_nexus: []
+storyline_nexus:
+- us-labor-market-conditions
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -209,6 +210,7 @@ related_stories:
   relation: related
   strength: 0.8024
 ---
+
 ## US employers add 165,000 jobs in October as unemployment rate slips to 4.1%
 
 **Subtype:** fact
