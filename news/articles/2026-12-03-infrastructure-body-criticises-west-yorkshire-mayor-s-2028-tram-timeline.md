@@ -150,6 +150,8 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories: []
+analyses:
+- '2026-12-03-review-delays-west-yorkshire-tram-timetable-and-tightens-the-options-test'
 ---
 ## Infrastructure body criticises West Yorkshire mayor's 2028 tram timeline
 
@@ -188,3 +190,8 @@ Councillor Rebecca Poulsen, who leads the Conservatives on Bradford Council and 
 **Publication date:** 2026-12-03
 **Title:** Government body critical of mayor's tram timeline
 **URL:** https://www.bbc.co.uk/news/articles/c6m2l1jj7jm3o
+
+---
+
+<!-- analysis-link:2026-12-03-review-delays-west-yorkshire-tram-timetable-and-tightens-the-options-test -->
+**Going deeper:** [Read MSI's analysis of West Yorkshire tram timeline review →](/analyses/2026-12-03-review-delays-west-yorkshire-tram-timetable-and-tightens-the-options-test)
