@@ -15,7 +15,8 @@ gdelt_event_ids: []
 consensus_floor_version: current
 publication_mindspec_version: judas-i-mather-2026-07
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -37,7 +38,28 @@ cross_article_links:
   confidence: high
 draft: false
 backlog_release: true
+image:
+  url: /cartoons/the-patronage-crosses-the-wall-and-the-wall-keeps-its-line.png
+  alt: 'Editorial cartoon by Hector Rentier: The Patronage Crosses the Wall, and the
+    Wall Keeps Its Line'
+  caption: He called it providence. The chart read six weeks and four days.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-12-04T22:07:10-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: 'Single panel, 1:1 aspect, heavy Nast wood-engraving cross-hatch, figure-ground
+    hierarchy by outline weight, black masses balanced against carved whites. Upper
+    two-thirds: a serene barrister-preacher f'
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-04-hector-paired-with-2026-12-04-judas-i-mather-commentisfree-2026-dec-04-warren-buffett
 ---
+
+![Editorial cartoon by Hector Rentier: The Patronage Crosses the Wall, and the Wall Keeps Its Line](/cartoons/the-patronage-crosses-the-wall-and-the-wall-keeps-its-line.png)
+*He called it providence. The chart read six weeks and four days.*
 
 Moira Donegan has found a useful word in Warren Buffett: shame. Her [account of Buffett’s death and reproductive-health philanthropy](https://www.theguardian.com/commentisfree/2026/dec/04/warren-buffett-abortion-taxes) records that his foundation paid for abortion and birth-control research, clinical training, medical facilities, and procedures at a scale of billions over decades. It gave hundreds of millions of dollars to Planned Parenthood and the National Abortion Federation, helped finance the abortion pill, and supported the Guttmacher Institute and UCSF’s reproductive-health training. The [record of Buffett’s legacy](/articles/2026-12-02-warren-buffett-s-legacy-rests-on-patience-and-a-pledge-to-give-away-wealth/) supplies the older oligarch’s discipline: long holding, a modest house, and a pledge to give away wealth. The operative victory is not the size of the gift but the legal order the gift could not alter.
 
