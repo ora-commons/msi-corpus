@@ -1,9 +1,20 @@
 ---
 headline: Indiana reports first measles death as U.S. cases reach highest since 1991
-secondary_headline: DeKalb County resident died of congenital measles, state officials say
+secondary_headline: DeKalb County resident died of congenital measles, state officials
+  say
 publish_date: '2026-12-05'
-lede: Indiana health officials reported the state's first measles-related death on Friday, saying a DeKalb County resident died from congenital measles, an infection passed from mother to infant during pregnancy. The death came days after Wisconsin reported an infant's congenital measles death and as the United States recorded its highest single-year measles case count since 1991, according to the Centers for Disease Control and Prevention. The CDC issued a health advisory the same day.
-nut_graf: Congenital measles deaths sit at the most severe end of an outbreak that has reached 47 jurisdictions this year and cost the United States its measles-elimination status in November. The CDC's advisory and new state guidance for pregnant patients point to the same prevention tool — two doses of the MMR vaccine — and to a case count in which 97% of infections were among people who were unvaccinated or whose vaccination status was unknown.
+lede: Indiana health officials reported the state's first measles-related death on
+  Friday, saying a DeKalb County resident died from congenital measles, an infection
+  passed from mother to infant during pregnancy. The death came days after Wisconsin
+  reported an infant's congenital measles death and as the United States recorded
+  its highest single-year measles case count since 1991, according to the Centers
+  for Disease Control and Prevention. The CDC issued a health advisory the same day.
+nut_graf: Congenital measles deaths sit at the most severe end of an outbreak that
+  has reached 47 jurisdictions this year and cost the United States its measles-elimination
+  status in November. The CDC's advisory and new state guidance for pregnant patients
+  point to the same prevention tool — two doses of the MMR vaccine — and to a case
+  count in which 97% of infections were among people who were unvaccinated or whose
+  vaccination status was unknown.
 primary_entities:
 - Indiana
 - DeKalb County
@@ -49,7 +60,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -151,104 +163,45 @@ related_stories:
   headline: Infant dies of congenital measles as Wisconsin outbreak reaches 28 counties
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.8313
+  strength: 0.8324
 - slug: 2026-12-02-pennsylvania-measles-cases-rise-to-1-771-as-u-s-spread-continues
   headline: Pennsylvania measles cases rise to 1,771 as U.S. spread continues
   publish_date: '2026-12-02'
   relation: related
-  strength: 0.7571
+  strength: 0.7568
 - slug: 2026-11-21-virginia-child-dies-of-measles-state-s-first-such-death-of-2026
   headline: Virginia child dies of measles, state's first such death of 2026
   publish_date: '2026-11-21'
   relation: related
-  strength: 0.766
+  strength: 0.7678
 - slug: 2026-11-21-virginia-child-under-5-dies-of-measles-as-u-s-cases-top-5-800
   headline: Virginia child under 5 dies of measles as U.S. cases top 5,800
   publish_date: '2026-11-21'
   relation: related
-  strength: 0.7544
+  strength: 0.7565
 - slug: 2026-11-16-preliminary-cdc-figures-show-13-congenital-measles-cases-among-newborns
   headline: Preliminary CDC figures show 13 congenital measles cases among newborns
   publish_date: '2026-11-16'
   relation: related
-  strength: 0.766
-- slug: 2026-11-12-us-measles-deaths-reach-twice-the-2025-total-in-largest-outbreak-since-1991
-  headline: US measles deaths reach twice the 2025 total in largest outbreak since 1991
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.7717
+  strength: 0.7663
 - slug: 2026-11-05-wisconsin-infant-dies-of-measles-state-s-first-death-in-36-years
   headline: Wisconsin infant dies of measles, state's first death in 36 years
   publish_date: '2026-11-05'
   relation: related
-  strength: 0.8037
+  strength: 0.8058
+- slug: 2026-11-12-us-measles-deaths-reach-twice-the-2025-total-in-largest-outbreak-since-1991
+  headline: US measles deaths reach twice the 2025 total in largest outbreak since
+    1991
+  publish_date: '2026-11-12'
+  relation: related
+  strength: 0.7728
 - slug: 2026-11-17-cdc-scientists-report-112-cases-in-pregnant-women-and-13-congenital-measles-case
-  headline: CDC scientists report 112 cases in pregnant women and 13 congenital measles cases
+  headline: CDC scientists report 112 cases in pregnant women and 13 congenital measles
+    cases
   publish_date: '2026-11-17'
   relation: related
-  strength: 0.744
-- slug: 2026-11-17-u-s-measles-cases-top-5-400-so-far-this-year-largely-driven-by-pennsylvania
-  headline: U.S. measles cases top 5,400 so far this year, largely driven by Pennsylvania
-  publish_date: '2026-11-17'
-  relation: related
-  strength: 0.7348
-- slug: 2026-11-17-some-experts-say-no-kennedy-or-cdc-measles-briefing-is-scheduled
-  headline: Some experts say no Kennedy or CDC measles briefing is scheduled
-  publish_date: '2026-11-17'
-  relation: related
-  strength: 0.7248
-- slug: 2026-11-03-child-in-new-york-dies-of-measles-after-30-years-without-a-state-death
-  headline: Child in New York dies of measles after 30 years without a state death
-  publish_date: '2026-11-03'
-  relation: related
-  strength: 0.7414
-- slug: 2026-10-24-cdc-adds-178-us-measles-cases-as-death-tallies-diverge
-  headline: CDC adds 178 US measles cases as death tallies diverge
-  publish_date: '2026-10-24'
-  relation: related
-  strength: 0.7305
-- slug: 2026-10-25-cdc-finds-96-of-2026-measles-patients-were-unvaccinated-or-had-unknown-status
-  headline: CDC finds 96% of 2026 measles patients were unvaccinated or had unknown status
-  publish_date: '2026-10-25'
-  relation: related
-  strength: 0.7239
-- slug: 2026-10-13-pennsylvania-reports-sixth-measles-death-as-state-cases-top-1-100
-  headline: Pennsylvania reports sixth measles death as state cases top 1,100
-  publish_date: '2026-10-13'
-  relation: related
-  strength: 0.7568
-- slug: 2026-10-07-pennsylvania-measles-outbreak-tops-1-000-cases-largest-in-us-since-1991
-  headline: Pennsylvania measles outbreak tops 1,000 cases, largest in US since 1991
-  publish_date: '2026-10-07'
-  relation: related
-  strength: 0.7581
-- slug: 2026-10-13-franklin-county-coroner-reports-sixth-measles-death-in-pennsylvania
-  headline: Franklin County coroner reports sixth measles death in Pennsylvania
-  publish_date: '2026-10-13'
-  relation: related
-  strength: 0.7355
-- slug: 2026-09-29-annual-us-measles-count-exceeds-1991-levels-as-second-death-confirmed
-  headline: Annual US measles count exceeds 1991 levels as second death confirmed
-  publish_date: '2026-09-29'
-  relation: related
-  strength: 0.7593
-- slug: 2026-09-30-pennsylvania-reports-fifth-measles-related-death-of-2026
-  headline: Pennsylvania reports fifth measles-related death of 2026
-  publish_date: '2026-09-30'
-  relation: related
-  strength: 0.7429
-- slug: 2026-10-05-pennsylvania-measles-cases-top-1-000-as-state-reports-five-deaths
-  headline: Pennsylvania measles cases top 1,000 as state reports five deaths
-  publish_date: '2026-10-05'
-  relation: related
-  strength: 0.721
-- slug: 2026-09-13-u-s-measles-cases-reach-3-924-highest-in-three-decades
-  headline: U.S. measles cases reach 3,924, highest in three decades
-  publish_date: '2026-09-13'
-  relation: related
-  strength: 0.7606
+  strength: 0.7433
 ---
-
 ## Indiana reports first measles death as U.S. cases reach highest since 1991
 
 **Subtype:** fact
