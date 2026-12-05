@@ -188,6 +188,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-04-permit-threat-not-daily-fines-carries-new-mexico-s-leverage-over-the-repository'
 ---
 ## New Mexico moves to revoke repository permit over Los Alamos drums
 
@@ -237,3 +239,8 @@ The repository was carved out of an ancient salt formation about a half-mile, or
 **Publication date:** 2026-12-04
 **Title:** New Mexico threatens US with permit sanctions over 2,600 drums of radioactive waste
 **URL:** https://apnews.com/article/radioactive-waste-los-alamos-nuclear-weapons-944f5c3739b4a6a541ed1b0a0fd0b5c1
+
+---
+
+<!-- analysis-link:2026-12-04-permit-threat-not-daily-fines-carries-new-mexico-s-leverage-over-the-repository -->
+**Going deeper:** [Read MSI's analysis of New Mexico's Los Alamos waste standoff →](/analyses/2026-12-04-permit-threat-not-daily-fines-carries-new-mexico-s-leverage-over-the-repository)

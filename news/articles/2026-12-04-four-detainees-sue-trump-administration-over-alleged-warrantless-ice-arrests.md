@@ -225,6 +225,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-04-ice-s-warrantless-arrest-practice-trades-per-arrest-speed-for-class-wide-legal-r'
 ---
 ## Four detainees sue Trump administration over alleged warrantless ICE arrests
 
@@ -269,3 +271,8 @@ The lawsuit advances the earlier detention of Ricardo Larrondo Mendoza and Sofia
 **Publication date:** 2026-12-04
 **Title:** WA immigrant detainees sue Trump administration over warrantless arrests
 **URL:** https://www.newsfromthestates.com/article/wa-immigrant-detainees-sue-trump-administration-over-warrantless-arrests
+
+---
+
+<!-- analysis-link:2026-12-04-ice-s-warrantless-arrest-practice-trades-per-arrest-speed-for-class-wide-legal-r -->
+**Going deeper:** [Read MSI's analysis of ICE's warrantless-arrest legal exposure →](/analyses/2026-12-04-ice-s-warrantless-arrest-practice-trades-per-arrest-speed-for-class-wide-legal-r)

@@ -216,6 +216,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-04-secret-ballot-decouples-schumer-reelection-from-democratic-voter-leverage'
 ---
 ## Schumer’s reelection draws anger and disillusionment from Democratic voters
 
@@ -267,3 +269,8 @@ Schumer’s [38-12 secret-ballot victory over Van Hollen](/articles/2026-12-01-s
 **Publication date:** 2026-12-04
 **Title:** Democratic voters on Schumer’s re-election as Senate majority leader: ‘We feel so betrayed’
 **URL:** https://www.theguardian.com/us-news/2026/dec/04/chuck-schumer-re-election-senate-majority-leader-democratic-reader-responses
+
+---
+
+<!-- analysis-link:2026-12-04-secret-ballot-decouples-schumer-reelection-from-democratic-voter-leverage -->
+**Going deeper:** [Read MSI's analysis of the Schumer secret-ballot reelection backlash →](/analyses/2026-12-04-secret-ballot-decouples-schumer-reelection-from-democratic-voter-leverage)

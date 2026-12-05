@@ -197,6 +197,8 @@ related_stories:
   publish_date: '2026-01-03'
   relation: related
   strength: 0.7478
+analyses:
+- '2026-12-04-iran-s-security-response-disperses-opposition-and-raises-the-cost-of-a-return'
 ---
 ## Iran reports 29 protest-linked executions amid injury, detention and exile
 
@@ -246,3 +248,8 @@ The Journal reported that Iranian leaders sought to prevent a revival of the pro
 **Publication date:** 2026-12-04
 **Title:** ‘Like the Walking Dead’: Life After Iran’s Bloody Crackdown
 **URL:** https://www.wsj.com/world/middle-east/like-the-walking-dead-life-after-irans-bloody-crackdown-7f76b7b7
+
+---
+
+<!-- analysis-link:2026-12-04-iran-s-security-response-disperses-opposition-and-raises-the-cost-of-a-return -->
+**Going deeper:** [Read MSI's analysis of Iran’s dispersed protest movement →](/analyses/2026-12-04-iran-s-security-response-disperses-opposition-and-raises-the-cost-of-a-return)

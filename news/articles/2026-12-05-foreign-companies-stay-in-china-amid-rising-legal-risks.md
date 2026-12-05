@@ -212,6 +212,8 @@ related_stories:
   publish_date: '2026-11-19'
   relation: related
   strength: 0.6979
+analyses:
+- '2026-12-05-overlapping-security-rules-condition-foreign-firms-china-market-access'
 ---
 ## Foreign companies stay in China amid rising legal risks
 
@@ -268,3 +270,8 @@ Many businesses still see opportunities and room for growth in China. A broader 
 **Publication date:** 2026-12-05
 **Title:** Foreign companies grow wary of China but many are staying
 **URL:** https://apnews.com/article/china-us-business-foreign-companies-1cdfde65a713be2f74da37affd35b935
+
+---
+
+<!-- analysis-link:2026-12-05-overlapping-security-rules-condition-foreign-firms-china-market-access -->
+**Going deeper:** [Read MSI's analysis of conditional access under overlapping security rules →](/analyses/2026-12-05-overlapping-security-rules-condition-foreign-firms-china-market-access)

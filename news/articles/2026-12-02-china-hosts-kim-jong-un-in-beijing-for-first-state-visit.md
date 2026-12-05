@@ -217,6 +217,8 @@ related_stories:
   publish_date: '2026-09-23'
   relation: related
   strength: 0.7342
+analyses:
+- '2026-12-02-beijing-s-mediation-strategy-rests-on-an-unresolved-causal-claim-about-kim-jong-'
 ---
 ## China hosts Kim Jong Un in Beijing for first state visit
 
@@ -267,3 +269,8 @@ MSI [previously reported](/articles/2026-12-01-kim-jong-un-arrives-in-beijing-fo
 **Publication date:** 2026-12-02
 **Title:** By rolling out red carpet for Kim, China is positioning itself as world’s mediator
 **URL:** https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin
+
+---
+
+<!-- analysis-link:2026-12-02-beijing-s-mediation-strategy-rests-on-an-unresolved-causal-claim-about-kim-jong- -->
+**Going deeper:** [Read MSI's analysis of Beijing’s mediation of North Korea →](/analyses/2026-12-02-beijing-s-mediation-strategy-rests-on-an-unresolved-causal-claim-about-kim-jong-)

@@ -203,6 +203,8 @@ image:
   disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
   ai_model: "openrouter:meta/muse-image"
   ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+analyses:
+- '2026-12-04-supreme-court-silence-leaves-hasan-execution-resting-on-party-agreement'
 ---
 ## Trump says representatives will be present at Nidal Hasan's execution
 
@@ -242,3 +244,8 @@ The Army has released few details on how it will conduct the execution. It is un
 **Publication date:** 2026-12-04
 **Title:** Supreme Court won't halt firing squad execution of Fort Hood shooter Nidal Hasan
 **URL:** https://www.pbs.org/newshour/nation/supreme-court-wont-halt-firing-squad-execution-of-fort-hood-shooter
+
+---
+
+<!-- analysis-link:2026-12-04-supreme-court-silence-leaves-hasan-execution-resting-on-party-agreement -->
+**Going deeper:** [Read MSI's analysis of the Hasan execution's unanswered questions →](/analyses/2026-12-04-supreme-court-silence-leaves-hasan-execution-resting-on-party-agreement)

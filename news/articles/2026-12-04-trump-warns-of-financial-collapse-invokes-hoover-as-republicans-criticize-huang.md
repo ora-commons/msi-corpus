@@ -218,6 +218,8 @@ related_stories:
   publish_date: '2026-11-25'
   relation: related
   strength: 0.8055
+analyses:
+- '2026-12-04-trump-s-nvidia-defense-collides-with-congressional-oversight'
 ---
 ## Trump warns of financial collapse, invokes Hoover as Republicans criticize Huang
 
@@ -265,3 +267,8 @@ Before Huang's Senate testimony, [MSI reported that Trump's intervention to rest
 **Publication date:** 2026-12-04
 **Title:** Analysis: Trump's total backing for Nvidia's boss comes with stark political risk
 **URL:** https://www.bbc.co.uk/news/articles/cqm25j2dv11yo
+
+---
+
+<!-- analysis-link:2026-12-04-trump-s-nvidia-defense-collides-with-congressional-oversight -->
+**Going deeper:** [Read MSI's analysis of Trump’s Nvidia oversight conflict →](/analyses/2026-12-04-trump-s-nvidia-defense-collides-with-congressional-oversight)

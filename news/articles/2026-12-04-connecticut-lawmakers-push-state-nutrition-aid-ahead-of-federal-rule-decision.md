@@ -213,6 +213,8 @@ related_stories:
   publish_date: '2026-11-12'
   relation: related
   strength: 0.788
+analyses:
+- '2026-12-04-federal-snap-clock-estimate-gap-and-linked-benefits-constrain-connecticut-s-repl'
 ---
 ## Connecticut lawmakers push state nutrition aid ahead of federal rule decision
 
@@ -261,3 +263,8 @@ MSI previously reported on the U.S. Department of Agriculture's proposed SNAP el
 **Publication date:** 2026-12-04
 **Title:** CT hunger crisis could double if new SNAP restrictions are imposed
 **URL:** https://www.newsfromthestates.com/article/ct-hunger-crisis-could-double-if-new-snap-restrictions-are-imposed
+
+---
+
+<!-- analysis-link:2026-12-04-federal-snap-clock-estimate-gap-and-linked-benefits-constrain-connecticut-s-repl -->
+**Going deeper:** [Read MSI's analysis of Connecticut's state-funded SNAP replacement calculus →](/analyses/2026-12-04-federal-snap-clock-estimate-gap-and-linked-benefits-constrain-connecticut-s-repl)

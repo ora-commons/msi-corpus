@@ -202,6 +202,8 @@ related_stories:
   publish_date: '2026-09-28'
   relation: related
   strength: 0.7009
+analyses:
+- '2026-12-03-court-order-pauses-afghan-removals-as-immigration-pathways-narrow'
 ---
 ## Afghan police officer faces US removal after asylum appeal fails
 
@@ -251,3 +253,8 @@ Although deportation flights have been halted for now, uncertainty remains over 
 **Publication date:** 2026-12-03
 **Title:** Afghans face deportation from US despite fears for their safety
 **URL:** https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o
+
+---
+
+<!-- analysis-link:2026-12-03-court-order-pauses-afghan-removals-as-immigration-pathways-narrow -->
+**Going deeper:** [Read MSI's analysis of Afghan removals under legal uncertainty →](/analyses/2026-12-03-court-order-pauses-afghan-removals-as-immigration-pathways-narrow)
