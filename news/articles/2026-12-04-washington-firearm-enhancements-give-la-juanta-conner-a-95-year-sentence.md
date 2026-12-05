@@ -2,8 +2,17 @@
 headline: Washington firearm enhancements give La’Juanta Conner a 95-year sentence
 secondary_headline: Kitsap prosecutor says mandatory enhancements prevent resentencing
 publish_date: '2026-12-04'
-lede: La’Juanta Conner received a 95-year prison sentence in Washington in 2012 after prosecutors added more than a dozen firearm enhancements to convictions arising from five armed home burglaries. In September 2026, legal aid attorney Arian Noma asked Kitsap County Prosecuting Attorney Chad Enright to reconsider the sentence. Enright said his reading of state law does not permit him to reduce the mandatory enhancements, and Conner plans to seek a new review after a new prosecutor takes office in January.
-nut_graf: Washington’s 1995 Hard Time for Armed Crime law can expand a 30-year base term to 95 years through consecutive five-year penalties. Conner’s case also highlights the narrow paths to early release under Washington law and the unresolved fight over whether judges should have discretion to apply firearm enhancements.
+lede: La’Juanta Conner received a 95-year prison sentence in Washington in 2012 after
+  prosecutors added more than a dozen firearm enhancements to convictions arising
+  from five armed home burglaries. In September 2026, legal aid attorney Arian Noma
+  asked Kitsap County Prosecuting Attorney Chad Enright to reconsider the sentence.
+  Enright said his reading of state law does not permit him to reduce the mandatory
+  enhancements, and Conner plans to seek a new review after a new prosecutor takes
+  office in January.
+nut_graf: Washington’s 1995 Hard Time for Armed Crime law can expand a 30-year base
+  term to 95 years through consecutive five-year penalties. Conner’s case also highlights
+  the narrow paths to early release under Washington law and the unresolved fight
+  over whether judges should have discretion to apply firearm enhancements.
 primary_entities:
 - La’Juanta Conner
 - Washington
@@ -46,7 +55,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -143,109 +153,8 @@ cross_article_links:
   strength: 0.5927
   confidence: medium
 draft: false
-related_stories:
-- slug: 2026-12-02-howe-identifies-barrett-as-potential-deciding-vote-after-ar-15-arguments
-  headline: Howe identifies Barrett as potential deciding vote after AR-15 arguments
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.6215
-- slug: 2026-12-02-patterson-verrilli-split-over-national-standard-and-unusually-dangerous-rifles
-  headline: Patterson, Verrilli split over national standard and unusually dangerous rifles
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.6155
-- slug: 2026-12-02-supreme-court-justices-question-extending-second-amendment-rights-to-ar-15s
-  headline: Supreme Court justices question extending Second Amendment rights to AR-15s
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.6101
-- slug: 2026-12-02-sotomayor-says-an-ar-15-is-most-effective-for-the-number-of-people-it-can-kill
-  headline: Sotomayor says an AR-15 is most effective for the number of people it can kill
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.6039
-- slug: 2026-11-27-supreme-court-to-hear-case-on-whether-the-second-amendment-protects-ar-15s
-  headline: Supreme Court to hear case on whether the Second Amendment protects AR-15s
-  publish_date: '2026-11-27'
-  relation: related
-  strength: 0.6359
-- slug: 2026-12-02-states-and-cities-maintain-assault-weapons-bans-after-2004-federal-expiration
-  headline: States and cities maintain assault-weapons bans after 2004 federal expiration
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.6003
-- slug: 2026-12-02-supreme-court-appears-divided-over-ar-15-bans
-  headline: Supreme Court appears divided over AR-15 bans
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.599
-- slug: 2026-12-03-supreme-court-s-6-to-3-majority-has-mostly-ruled-for-gun-rights-totenberg-says
-  headline: Supreme Court's 6-to-3 majority has mostly ruled for gun rights, Totenberg says
-  publish_date: '2026-12-03'
-  relation: related
-  strength: 0.5912
-- slug: 2026-12-01-hockley-urges-states-to-retain-ar-15-ban-authority
-  headline: Hockley urges states to retain AR-15 ban authority
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.593
-- slug: 2026-12-01-rhode-island-advocates-press-supreme-court-to-preserve-assault-weapons-ban
-  headline: Rhode Island advocates press Supreme Court to preserve assault weapons ban
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.5926
-- slug: 2026-10-13-investigation-finds-pennsylvania-post-conviction-lawyers-allow-years-of-delay
-  headline: Investigation Finds Pennsylvania Post-Conviction Lawyers Allow Years of Delay
-  publish_date: '2026-10-13'
-  relation: related
-  strength: 0.6011
-- slug: 2026-10-11-christa-pike-survives-lethal-injection-as-us-executions-hit-a-16-year-high
-  headline: Christa Pike survives lethal injection as US executions hit a 16-year high
-  publish_date: '2026-10-11'
-  relation: related
-  strength: 0.5963
-- slug: 2026-09-23-doj-opens-gun-rights-restoration-to-ex-felons-25-million-may-qualify
-  headline: DOJ opens gun rights restoration to ex-felons, 25 million may qualify
-  publish_date: '2026-09-23'
-  relation: related
-  strength: 0.6121
-- slug: 2026-08-17-blanche-launches-doj-process-to-restore-felons-gun-rights
-  headline: Blanche launches DOJ process to restore felons' gun rights
-  publish_date: '2026-08-17'
-  relation: related
-  strength: 0.592
-- slug: 2026-04-22-california-lawmakers-rush-to-change-elderly-parole-rules-for-sex-offenders
-  headline: California lawmakers rush to change elderly parole rules for sex offenders
-  publish_date: '2026-04-22'
-  relation: related
-  strength: 0.6397
-- slug: 2026-04-23-california-lawmakers-seek-to-raise-elderly-parole-age-for-sex-offenders
-  headline: California lawmakers seek to raise elderly parole age for sex offenders
-  publish_date: '2026-04-23'
-  relation: related
-  strength: 0.6232
-- slug: 2026-06-23-supreme-court-ruling-could-return-man-freed-through-compassionate-release-to-pri
-  headline: Supreme Court ruling could return man freed through compassionate release to prison
-  publish_date: '2026-06-23'
-  relation: related
-  strength: 0.6042
-- slug: 2026-07-14-supreme-court-justices-ask-congress-for-14-6m-security-increase
-  headline: Supreme Court justices ask Congress for $14.6M security increase
-  publish_date: '2026-07-14'
-  relation: related
-  strength: 0.5917
-- slug: 2026-01-07-judge-allows-san-diego-teen-gunman-to-be-resentenced-after-23-years
-  headline: Judge allows San Diego teen gunman to be resentenced after 23 years
-  publish_date: '2026-01-07'
-  relation: related
-  strength: 0.6282
-- slug: 2026-06-26-alarm-grows-over-extreme-sentences-in-texas-ice-protest-case
-  headline: Alarm grows over extreme sentences in Texas ICE protest case
-  publish_date: '2026-06-26'
-  relation: related
-  strength: 0.5916
+related_stories: []
 ---
-
 ## Washington firearm enhancements give La’Juanta Conner a 95-year sentence
 
 **Subtype:** fact

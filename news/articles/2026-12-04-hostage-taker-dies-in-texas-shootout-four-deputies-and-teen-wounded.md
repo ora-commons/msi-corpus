@@ -1,9 +1,19 @@
 ---
 headline: Hostage taker dies in Texas shootout; four deputies and teen wounded
-secondary_headline: Man served 10 years for aggravated kidnapping before December 2025 parole
+secondary_headline: Man served 10 years for aggravated kidnapping before December
+  2025 parole
 publish_date: '2026-12-04'
-lede: Four Montgomery County sheriff's deputies and an 18-year-old were wounded by gunfire Friday when Buck Caples, a man on parole from an aggravated kidnapping conviction, broke into a home north of Houston, Texas, and held a woman and her three children hostage, Sheriff Wesley Doolittle said. Caples, 45, died in a shootout with officers inside the house near Conroe, and two deputies — one shot in the back and the other in the abdomen — required surgery.
-nut_graf: The exchange left five sheriff's deputies struck by gunfire and an 18-year-old hostage wounded in a home north of Houston, and the man holding them dead. Caples had been on parole since December 2025 after serving 10 years for aggravated kidnapping, records showed, and Montgomery County officials said the response was the kind of incident they rarely encounter.
+lede: Four Montgomery County sheriff's deputies and an 18-year-old were wounded by
+  gunfire Friday when Buck Caples, a man on parole from an aggravated kidnapping conviction,
+  broke into a home north of Houston, Texas, and held a woman and her three children
+  hostage, Sheriff Wesley Doolittle said. Caples, 45, died in a shootout with officers
+  inside the house near Conroe, and two deputies — one shot in the back and the other
+  in the abdomen — required surgery.
+nut_graf: The exchange left five sheriff's deputies struck by gunfire and an 18-year-old
+  hostage wounded in a home north of Houston, and the man holding them dead. Caples
+  had been on parole since December 2025 after serving 10 years for aggravated kidnapping,
+  records showed, and Montgomery County officials said the response was the kind of
+  incident they rarely encounter.
 primary_entities:
 - Buck Caples
 - Wesley Doolittle
@@ -44,7 +54,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -141,118 +152,21 @@ cross_article_links:
   strength: 0.6052
   confidence: medium
 draft: false
-related_stories:
-- slug: 2026-12-04-houston-area-shooting-injures-montgomery-county-sheriff-s-deputies-suspect-dies
-  headline: Houston-area shooting injures Montgomery County sheriff's deputies; suspect dies
-  publish_date: '2026-12-04'
-  relation: related
-  strength: 0.6412
-- slug: 2026-12-04-dayna-lopez-says-hasan-s-execution-could-bring-closure-for-everyone
-  headline: Dayna Lopez says Hasan's execution could bring closure for everyone
-  publish_date: '2026-12-04'
-  relation: related
-  strength: 0.602
-- slug: 2026-11-04-spokane-county-shooting-kills-three-critically-wounds-two-deputies
-  headline: Spokane County shooting kills three, critically wounds two deputies
-  publish_date: '2026-11-04'
-  relation: related
-  strength: 0.6085
-- slug: 2026-11-03-law-enforcement-recaptures-escaped-tennessee-inmate-jacob-morley-in-missouri
-  headline: Law enforcement recaptures escaped Tennessee inmate Jacob Morley in Missouri
-  publish_date: '2026-11-03'
-  relation: related
-  strength: 0.6034
-- slug: 2026-10-23-mississippi-releases-body-camera-footage-of-fatal-toddler-police-shooting
-  headline: Mississippi releases body-camera footage of fatal toddler police shooting
-  publish_date: '2026-10-23'
-  relation: related
-  strength: 0.623
-- slug: 2026-10-23-hunter-foster-resigns-from-police-after-killing-one-year-old-kohen-wiley
-  headline: Hunter Foster resigns from police after killing one-year-old Kohen Wiley
-  publish_date: '2026-10-23'
-  relation: related
-  strength: 0.6022
-- slug: 2026-08-07-mexico-arrests-texas-police-officer-over-saltillo-shooting-that-killed-3
-  headline: Mexico arrests Texas police officer over Saltillo shooting that killed 3
-  publish_date: '2026-08-07'
-  relation: related
-  strength: 0.6371
-- slug: 2026-08-19-nine-officers-fall-as-deck-collapses-during-missouri-arrest
-  headline: Nine officers fall as deck collapses during Missouri arrest
-  publish_date: '2026-08-19'
-  relation: related
-  strength: 0.6105
-- slug: 2026-06-03-fbi-kills-hostage-taker-frees-10-school-employees-in-bakersfield
-  headline: FBI kills hostage-taker, frees 10 school employees in Bakersfield
-  publish_date: '2026-06-03'
-  relation: related
-  strength: 0.6395
-- slug: 2026-07-10-sheriff-places-officer-on-leave-after-mississippi-jail-inmate-death
-  headline: Sheriff places officer on leave after Mississippi jail inmate death
-  publish_date: '2026-07-10'
-  relation: related
-  strength: 0.6224
-- slug: 2026-02-24-2-missouri-deputies-fatally-shot-suspect-dies-in-hourslong-gunbattle
-  headline: 2 Missouri deputies fatally shot; suspect dies in hourslong gunbattle
-  publish_date: '2026-02-24'
-  relation: related
-  strength: 0.6348
-- slug: 2026-04-11-sheriff-s-deputy-shot-killed-in-central-california-during-eviction-notice
-  headline: Sheriff’s deputy shot, killed in central California during eviction notice
-  publish_date: '2026-04-11'
-  relation: related
-  strength: 0.6132
-- slug: 2026-01-16-medical-examiner-finds-texas-ice-detainee-s-death-a-homicide-witness-describes-c
-  headline: Medical examiner finds Texas ICE detainee's death a homicide; witness describes chokehold
-  publish_date: '2026-01-16'
-  relation: related
-  strength: 0.6148
-- slug: 2026-05-19-three-young-people-arrested-in-series-of-random-weekend-austin-shootings
-  headline: Three young people arrested in series of random weekend Austin shootings
-  publish_date: '2026-05-19'
-  relation: related
-  strength: 0.5999
-- slug: 2026-05-18-families-protest-texas-detention-of-5-year-old-boy-and-father
-  headline: Families protest Texas detention of 5-year-old boy and father
-  publish_date: '2026-05-18'
-  relation: related
-  strength: 0.5995
-- slug: 2026-01-16-cuban-immigrant-dies-in-texas-ice-detention-medical-examiner-rules-homicide
-  headline: Cuban immigrant dies in Texas ICE detention; medical examiner rules homicide
-  publish_date: '2026-01-16'
-  relation: related
-  strength: 0.6099
-- slug: 2026-05-01-texas-executes-james-broadnax-after-supreme-court-denies-stay-request
-  headline: Texas executes James Broadnax after Supreme Court denies stay request
-  publish_date: '2026-05-01'
-  relation: related
-  strength: 0.6
-- slug: 2026-02-26-ex-pa-officer-accused-of-child-rape-killed-in-gunfire-exchange
-  headline: Ex-PA officer accused of child rape killed in gunfire exchange
-  publish_date: '2026-02-26'
-  relation: related
-  strength: 0.6068
-- slug: 2026-01-03-uvalde-officer-stands-trial-on-child-abandonment-charges-over-2022-school-shooti
-  headline: Uvalde officer stands trial on child abandonment charges over 2022 school shooting
-  publish_date: '2026-01-03'
-  relation: related
-  strength: 0.6079
-- slug: 2026-03-12-texas-man-executed-for-2013-stabbing-deaths-of-girlfriend-and-her-son
-  headline: Texas man executed for 2013 stabbing deaths of girlfriend and her son
-  publish_date: '2026-03-12'
-  relation: related
-  strength: 0.6042
+related_stories: []
 image:
   url: /articles/2026-12-04-hostage-taker-dies-in-texas-shootout-four-deputies-and-teen-wounded.png
-  alt: "Illustration accompanying article: Hostage taker dies in Texas shootout; four deputies and teen wounded"
+  alt: 'Illustration accompanying article: Hostage taker dies in Texas shootout; four
+    deputies and teen wounded'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Hostage taker dies in Texas shootout; four deputies and teen wounded
 
 **Subtype:** fact

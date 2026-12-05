@@ -1,9 +1,17 @@
 ---
-headline: 'Police: ICE officer shot person in San Antonio Friday; person taken to hospital'
-secondary_headline: Police statement says its officers provided security, were not involved in shooting
+headline: 'Police: ICE officer shot person in San Antonio Friday; person taken to
+  hospital'
+secondary_headline: Police statement says its officers provided security, were not
+  involved in shooting
 publish_date: '2026-12-04'
-lede: The San Antonio Police Department said on Friday that preliminary information indicated that an ICE officer had shot a person in San Antonio and that the person had been taken to an area hospital. The San Antonio Fire Department separately said it transported one person with a reported gunshot wound.
-nut_graf: The preliminary San Antonio report comes as immigration authorities face growing scrutiny after two U.S. citizens died in shootings in Minneapolis early this year. The initial account did not identify the person, explain how the shooting occurred or state the person's condition.
+lede: The San Antonio Police Department said on Friday that preliminary information
+  indicated that an ICE officer had shot a person in San Antonio and that the person
+  had been taken to an area hospital. The San Antonio Fire Department separately said
+  it transported one person with a reported gunshot wound.
+nut_graf: The preliminary San Antonio report comes as immigration authorities face
+  growing scrutiny after two U.S. citizens died in shootings in Minneapolis early
+  this year. The initial account did not identify the person, explain how the shooting
+  occurred or state the person's condition.
 primary_entities:
 - San Antonio Police Department
 - San Antonio Fire Department
@@ -46,7 +54,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -145,13 +154,17 @@ cross_article_links:
 draft: false
 image:
   url: /articles/2026-12-04-police-ice-officer-shot-person-in-san-antonio-friday-person-taken-to-hospital.png
-  alt: 'Illustration accompanying article: Police: ICE officer shot person in San Antonio Friday; person taken to hospital'
+  alt: 'Illustration accompanying article: Police: ICE officer shot person in San
+    Antonio Friday; person taken to hospital'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
   license: https://creativecommons.org/publicdomain/zero/1.0/
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
   ai_model: openrouter:meta/muse-image
-  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 related_stories:
 - slug: 2026-09-20-ice-agent-shoots-person-in-austin-drawing-calls-for-investigation
   headline: ICE agent shoots person in Austin, drawing calls for investigation
@@ -164,7 +177,8 @@ related_stories:
   relation: related
   strength: 0.7388
 - slug: 2026-10-08-federal-immigration-officer-shoots-person-in-new-york-s-marble-hill-mayor-report
-  headline: Federal immigration officer shoots person in New York's Marble Hill, mayor reports
+  headline: Federal immigration officer shoots person in New York's Marble Hill, mayor
+    reports
   publish_date: '2026-10-08'
   relation: related
   strength: 0.6801
@@ -184,77 +198,18 @@ related_stories:
   relation: related
   strength: 0.695
 - slug: 2026-09-17-ice-agent-christian-castro-appears-in-minnesota-court-on-immigrant-shooting-char
-  headline: ICE agent Christian Castro appears in Minnesota court on immigrant shooting charges
+  headline: ICE agent Christian Castro appears in Minnesota court on immigrant shooting
+    charges
   publish_date: '2026-09-17'
   relation: related
   strength: 0.6846
 - slug: 2026-07-22-house-democrats-say-1-ice-officer-referred-for-discipline-since-trump-took-offic
-  headline: House Democrats say 1 ICE officer referred for discipline since Trump took office
+  headline: House Democrats say 1 ICE officer referred for discipline since Trump
+    took office
   publish_date: '2026-07-22'
   relation: related
   strength: 0.7127
-- slug: 2026-07-13-biddeford-death-during-ice-operation-draws-fbi-investigation
-  headline: Biddeford death during ICE operation draws FBI investigation
-  publish_date: '2026-07-13'
-  relation: related
-  strength: 0.7017
-- slug: 2026-07-14-ice-halts-traffic-stops-after-two-fatal-shootings-in-less-than-a-week
-  headline: ICE halts traffic stops after two fatal shootings in less than a week
-  publish_date: '2026-07-14'
-  relation: related
-  strength: 0.701
-- slug: 2026-07-08-ice-officer-fatally-shoots-mexican-immigrant-in-houston-dhs-says
-  headline: ICE officer fatally shoots Mexican immigrant in Houston, DHS says
-  publish_date: '2026-07-08'
-  relation: related
-  strength: 0.6993
-- slug: 2026-07-14-ice-pauses-vehicle-stops-following-two-enforcement-shootings
-  headline: ICE pauses vehicle stops following two enforcement shootings
-  publish_date: '2026-07-14'
-  relation: related
-  strength: 0.6864
-- slug: 2026-01-09-ice-agents-shoot-two-outside-portland-hospital-oregon-ag-vows-probe
-  headline: ICE agents shoot two outside Portland hospital; Oregon AG vows probe
-  publish_date: '2026-01-09'
-  relation: related
-  strength: 0.7227
-- slug: 2026-04-14-man-shot-by-ice-in-california-arrested-by-fbi-attorney-says
-  headline: Man shot by ICE in California arrested by FBI, attorney says
-  publish_date: '2026-04-14'
-  relation: related
-  strength: 0.712
-- slug: 2026-01-25-federal-immigration-officer-shoots-and-kills-man-in-minneapolis
-  headline: Federal immigration officer shoots and kills man in Minneapolis
-  publish_date: '2026-01-25'
-  relation: related
-  strength: 0.7154
-- slug: 2026-04-08-immigration-officers-say-they-shot-suspected-gang-member-in-california
-  headline: Immigration officers say they shot suspected gang member in California
-  publish_date: '2026-04-08'
-  relation: related
-  strength: 0.709
-- slug: 2026-05-19-ice-officer-charged-in-shooting-of-venezuelan-man-during-minnesota-immigration-c
-  headline: ICE officer charged in shooting of Venezuelan man during Minnesota immigration crackdown
-  publish_date: '2026-05-19'
-  relation: related
-  strength: 0.6871
-- slug: 2026-04-26-police-officer-killed-another-critically-injured-in-chicago-hospital-shooting
-  headline: Police officer killed, another critically injured in Chicago hospital shooting
-  publish_date: '2026-04-26'
-  relation: related
-  strength: 0.6908
-- slug: 2026-05-30-ice-officer-christian-castro-arrested-in-texas-over-minneapolis-immigration-crac
-  headline: ICE officer Christian Castro arrested in Texas over Minneapolis immigration crackdown shooting
-  publish_date: '2026-05-30'
-  relation: related
-  strength: 0.6824
-- slug: 2026-05-19-minnesota-charges-ice-agent-in-jan-14-shooting-of-venezuelan-man
-  headline: Minnesota charges ICE agent in Jan. 14 shooting of Venezuelan man
-  publish_date: '2026-05-19'
-  relation: related
-  strength: 0.6806
 ---
-
 ## Police: ICE officer shot person in San Antonio Friday; person taken to hospital
 
 **Subtype:** fact
