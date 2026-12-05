@@ -52,7 +52,8 @@ primary_themes:
 - Protester resistance and attacks on security personnel
 topic_tags:
 - civil unrest
-storyline_nexus: []
+storyline_nexus:
+- iran-s-crackdown-on-protests
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -216,6 +217,7 @@ related_stories:
   relation: related
   strength: 0.7474
 ---
+
 ## Records show Iranian security forces killed thousands in January protests
 
 **Subtype:** fact

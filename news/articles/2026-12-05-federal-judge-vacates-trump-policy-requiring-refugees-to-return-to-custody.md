@@ -62,7 +62,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -251,3 +251,10 @@ A Department of Homeland Security spokesperson did not immediately respond to a 
 **Publication date:** 2026-12-05
 **Title:** Judge strikes down Trump administration policy that allows detention of refugees in country legally
 **URL:** https://apnews.com/article/trump-administration-immigration-refugees-lawsuit-ef21caeae4f250998975844997105c00
+
+### src_late_bc52922065100823 — Associated Press, wire, Tier 1, originating
+**Author:** Michael Casey, Associated Press
+**Publication date:** 2026-12-05
+**Title:** Judge strikes down Trump administration policy that allows detention of refugees in country legally
+**URL:** https://www.pbs.org/newshour/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally
+**Added after publication:** true

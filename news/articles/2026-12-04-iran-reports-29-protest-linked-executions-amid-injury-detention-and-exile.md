@@ -37,7 +37,8 @@ topic_tags:
 - civil unrest
 - fundamental rights
 - political dissent
-storyline_nexus: []
+storyline_nexus:
+- iran-s-crackdown-on-protests
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -198,8 +199,9 @@ related_stories:
   relation: related
   strength: 0.7478
 analyses:
-- '2026-12-04-iran-s-security-response-disperses-opposition-and-raises-the-cost-of-a-return'
+- 2026-12-04-iran-s-security-response-disperses-opposition-and-raises-the-cost-of-a-return
 ---
+
 ## Iran reports 29 protest-linked executions amid injury, detention and exile
 
 **Subtype:** fact
