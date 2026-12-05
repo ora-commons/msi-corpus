@@ -32,7 +32,8 @@ topic_tags:
 - arts and entertainment
 - government
 - social condition
-storyline_nexus: []
+storyline_nexus:
+- john-wayne-airport-renaming
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -164,6 +165,7 @@ related_stories:
   relation: related
   strength: 0.8645
 ---
+
 ## Airport official says FAA leaves renamings to local government
 
 **Subtype:** fact

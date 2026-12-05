@@ -37,7 +37,8 @@ primary_themes:
 - regional identity and public welcome
 topic_tags:
 - politics
-storyline_nexus: []
+storyline_nexus:
+- john-wayne-airport-renaming
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -194,6 +195,7 @@ related_stories:
   relation: related
   strength: 0.6564
 ---
+
 ## Orange County resolution directs airport renaming and federal notification
 
 **Subtype:** fact

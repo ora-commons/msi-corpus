@@ -43,7 +43,8 @@ primary_themes:
 topic_tags:
 - government
 - politics
-storyline_nexus: []
+storyline_nexus:
+- john-wayne-airport-renaming
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -206,6 +207,7 @@ related_stories:
   relation: related
   strength: 0.6668
 ---
+
 ## Trump opposes Orange County vote restoring John Wayne Airport's former name
 
 **Subtype:** fact

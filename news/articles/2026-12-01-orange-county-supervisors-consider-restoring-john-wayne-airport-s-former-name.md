@@ -30,7 +30,8 @@ topic_tags:
 - civil rights
 - government
 - transport
-storyline_nexus: []
+storyline_nexus:
+- john-wayne-airport-renaming
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -151,6 +152,7 @@ cross_article_links:
 draft: false
 related_stories: []
 ---
+
 ## Orange County supervisors consider restoring John Wayne Airport’s former name
 
 **Subtype:** fact

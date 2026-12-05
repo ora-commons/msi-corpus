@@ -39,7 +39,8 @@ topic_tags:
 - discrimination
 - government
 - political process
-storyline_nexus: []
+storyline_nexus:
+- john-wayne-airport-renaming
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -186,6 +187,7 @@ related_stories:
   relation: related
   strength: 0.65
 ---
+
 ## Orange County officials tie airport rebrand to identity, business and tourism
 
 **Subtype:** fact

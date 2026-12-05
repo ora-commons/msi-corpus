@@ -54,7 +54,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -232,3 +232,10 @@ COVID-19 vaccination rates were much lower than the flu rates. As of the end of 
 **Publication date:** 2026-12-04
 **Title:** Flu season is intensifying in US
 **URL:** https://apnews.com/article/flu-season-cdc-ac45cd8839904e43aa00f332c198d1c8
+
+### src_late_2069a3fd9caaa78e — Associated Press, wire, Tier 1, originating
+**Author:** Mike Stobbe, Associated Press
+**Publication date:** 2026-12-04
+**Title:** Flu cases surge across the U.S., fueled by holiday gatherings and shopping
+**URL:** https://www.pbs.org/newshour/health/flu-cases-surge-across-the-u-s-fueled-by-holiday-gatherings-and-shopping
+**Added after publication:** true

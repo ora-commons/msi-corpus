@@ -30,7 +30,8 @@ topic_tags:
 - politics
 - government
 - arts and entertainment
-storyline_nexus: []
+storyline_nexus:
+- john-wayne-airport-renaming
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -172,6 +173,7 @@ related_stories:
   relation: related
   strength: 0.6524
 ---
+
 ## Orange County officials vote to remove John Wayne's name from the airport
 
 **Subtype:** fact
