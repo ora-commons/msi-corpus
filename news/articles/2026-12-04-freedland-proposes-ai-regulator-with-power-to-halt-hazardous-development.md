@@ -196,6 +196,8 @@ related_stories:
   publish_date: '2026-11-09'
   relation: related
   strength: 0.7107
+analyses:
+- '2026-12-04-freedland-s-regulator-proposal-and-corporate-warning-deploy-parallel-fear-appeal'
 ---
 ## Freedland proposes AI regulator with power to halt hazardous development
 
@@ -242,3 +244,8 @@ Freedland anticipated that AI executives would object to anything that might slo
 **Publication date:** 2026-12-04
 **Title:** Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland
 **URL:** https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai
+
+---
+
+<!-- analysis-link:2026-12-04-freedland-s-regulator-proposal-and-corporate-warning-deploy-parallel-fear-appeal -->
+**Going deeper:** [Read MSI's analysis of parallel fear appeals in AI governance →](/analyses/2026-12-04-freedland-s-regulator-proposal-and-corporate-warning-deploy-parallel-fear-appeal)

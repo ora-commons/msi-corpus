@@ -204,6 +204,8 @@ related_stories:
   publish_date: '2026-11-07'
   relation: related
   strength: 0.6584
+analyses:
+- '2026-12-03-cbp-s-importer-rule-routes-compliance-costs-through-a-thin-pool-of-validated-bro'
 ---
 ## U.S. Customs increases audits and enforcement against importers
 
@@ -249,3 +251,8 @@ Importers and customs brokers warn that the changes will increase the compliance
 **Title:** Small Importers Worry About Customs Crackdown
 **URL:** https://www.wsj.com/logistics-report/small-importers-worry-about-customs-crackdown-d65a6771
 **Added after publication:** true
+
+---
+
+<!-- analysis-link:2026-12-03-cbp-s-importer-rule-routes-compliance-costs-through-a-thin-pool-of-validated-bro -->
+**Going deeper:** [Read MSI's analysis of CTPAT validation and the importer rule →](/analyses/2026-12-03-cbp-s-importer-rule-routes-compliance-costs-through-a-thin-pool-of-validated-bro)
