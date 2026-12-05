@@ -67,7 +67,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -251,3 +251,10 @@ MSI previously reported that [Mangione pleaded guilty to federal charges in the 
 **Publication date:** 2026-12-05
 **Title:** UnitedHealthcare CEO killer Mangione says he's 'not a hero'
 **URL:** https://apnews.com/article/luigi-mangione-sentencing-letter-unitedhealthcare-ceo-ee2c93491a08803951b9185a26facd3a
+
+### src_late_d7fe13caa80a9725 — Associated Press, wire, Tier 1, originating
+**Author:** Jennifer Peltz, Associated Press
+**Publication date:** 2026-12-05
+**Title:** Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO
+**URL:** https://www.pbs.org/newshour/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo
+**Added after publication:** true
