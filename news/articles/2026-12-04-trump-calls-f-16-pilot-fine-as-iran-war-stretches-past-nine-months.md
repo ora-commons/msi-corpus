@@ -77,7 +77,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -264,3 +264,10 @@ The drone-boat rescue of Friday's pilot was at least the second such rescue of s
 **Publication date:** 2026-12-04
 **Title:** F-16 goes down over Strait of Hormuz and drone boat helps rescue the pilot
 **URL:** https://apnews.com/article/f16-pilot-rescued-strait-hormuz-96ed1f4b390d5e3e8be845d7e1181b46
+
+### src_late_43a8e125fa988ac0 — Associated Press, wire, Tier 1, originating
+**Author:** Konstantin Toropin, Associated Press, Ben Finley, Associated Press
+**Publication date:** 2026-12-04
+**Title:** F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says
+**URL:** https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says
+**Added after publication:** true

@@ -72,7 +72,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -263,3 +263,10 @@ AP writers Maya Sweedler and Hyojin Yoo in New York also contributed to the repo
 **Publication date:** 2026-12-04
 **Title:** Nearly 1 in 4 members of Congress will not return next year
 **URL:** https://apnews.com/article/congress-turnover-incumbent-losses-midterms-2026-59dc6a1137fdf6a98030fd06cd82f2c0
+
+### src_late_24b50d0283055165 — Associated Press, wire, Tier 1, originating
+**Author:** Simran Parwani, Associated Press
+**Publication date:** 2026-12-04
+**Title:** 110 House members and 19 senators will not return to their seats in Congress next term
+**URL:** https://www.pbs.org/newshour/politics/110-house-members-and-19-senators-will-not-return-to-their-seats-in-congress-next-term
+**Added after publication:** true

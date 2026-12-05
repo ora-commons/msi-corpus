@@ -63,7 +63,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -234,3 +234,10 @@ The filing lands after a week in which Nvidia's compliance with U.S. export rule
 **Publication date:** 2026-12-04
 **Title:** Nvidia misses SEC deadline for quarterly report as it investigates CEO Jensen Huang's affairs
 **URL:** https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs
+
+### src_late_04f832886138b488 — Associated Press, wire, Tier 1, originating
+**Author:** Barbara Ortutay
+**Publication date:** 2026-12-04
+**Title:** Nvidia misses an SEC report deadline as it investigates CEO's affairs
+**URL:** https://apnews.com/article/nvidia-jensen-huang-sec-deadline-missed-0c915a08f80750566fd90d8086f9e270
+**Added after publication:** true
