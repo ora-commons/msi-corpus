@@ -1,9 +1,19 @@
 ---
 headline: Texas secretary of state declares elected state representative ineligible
-secondary_headline: Vacant Texas House seat awaits special election following eligibility ruling
+secondary_headline: Vacant Texas House seat awaits special election following eligibility
+  ruling
 publish_date: '2026-12-05'
-lede: Texas Secretary of State Robert S. Howden declared Democratic state House winner Ericka Lomick ineligible on Friday after the Texas Supreme Court ruled he could decide her eligibility. The decision rested on court records showing three federal felony convictions in 2011 and left the Dallas-Fort Worth area seat vacant ahead of a special election.
-nut_graf: The ruling removes a seat from the Democratic control of the Texas House that Democrats won in November and opens the vacancy to Republican Alan Blaylock, who challenged her eligibility and whose lawyer said he plans to run. The case turns on Texas law barring people with felony convictions from office unless they are pardoned or otherwise released from the resulting disabilities, and on what Ericka Lomick declared on her ballot application.
+lede: Texas Secretary of State Robert S. Howden declared Democratic state House winner
+  Ericka Lomick ineligible on Friday after the Texas Supreme Court ruled he could
+  decide her eligibility. The decision rested on court records showing three federal
+  felony convictions in 2011 and left the Dallas-Fort Worth area seat vacant ahead
+  of a special election.
+nut_graf: The ruling removes a seat from the Democratic control of the Texas House
+  that Democrats won in November and opens the vacancy to Republican Alan Blaylock,
+  who challenged her eligibility and whose lawyer said he plans to run. The case turns
+  on Texas law barring people with felony convictions from office unless they are
+  pardoned or otherwise released from the resulting disabilities, and on what Ericka
+  Lomick declared on her ballot application.
 primary_entities:
 - Ericka Lomick
 - Robert S. Howden
@@ -40,7 +50,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -138,108 +149,13 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories:
-- slug: 2026-11-19-texts-from-undisclosed-sponsor-support-eric-hafner-in-alaska-u-s-house-race
-  headline: Texts from undisclosed sponsor support Eric Hafner in Alaska U.S. House race
-  publish_date: '2026-11-19'
-  relation: related
-  strength: 0.6244
-- slug: 2026-11-18-cornyn-blocks-justice-department-nominee-for-texas-federal-judgeship
-  headline: Cornyn blocks Justice Department nominee for Texas federal judgeship
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.6235
-- slug: 2026-11-12-hyde-smith-blocked-colom-s-federal-judgeship-then-lost-to-him-in-senate-race
-  headline: Hyde-Smith blocked Colom's federal judgeship, then lost to him in Senate race
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.6317
-- slug: 2026-11-14-vladeck-says-texas-incoming-democratic-attorney-general-will-abandon-some-cases
-  headline: Vladeck says Texas' incoming Democratic attorney general will abandon some cases
-  publish_date: '2026-11-14'
-  relation: related
-  strength: 0.6128
-- slug: 2026-11-06-democrats-sweep-every-texas-statewide-office-and-take-control-of-the-statehouse
-  headline: Democrats sweep every Texas statewide office and take control of the statehouse
-  publish_date: '2026-11-06'
-  relation: related
-  strength: 0.6436
-- slug: 2026-11-11-scott-colom-leads-cindy-hyde-smith-as-mississippi-votes-remain-uncounted
-  headline: Scott Colom leads Cindy Hyde-Smith as Mississippi votes remain uncounted
-  publish_date: '2026-11-11'
-  relation: related
-  strength: 0.6134
-- slug: 2026-11-04-under-30-and-hispanic-texas-senate-voters-back-talarico
-  headline: Under-30 and Hispanic Texas Senate voters back Talarico
-  publish_date: '2026-11-04'
-  relation: related
-  strength: 0.6432
-- slug: 2026-11-06-scott-colom-holds-narrow-mississippi-senate-lead-amid-ballot-counting-dispute
-  headline: Scott Colom holds narrow Mississippi Senate lead amid ballot-counting dispute
-  publish_date: '2026-11-06'
-  relation: related
-  strength: 0.6299
-- slug: 2026-11-03-paxton-s-legal-history-and-musk-s-money-shape-pivotal-texas-senate-race
-  headline: Paxton's legal history and Musk's money shape pivotal Texas Senate race
-  publish_date: '2026-11-03'
-  relation: related
-  strength: 0.638
-- slug: 2026-11-07-underdog-democrats-win-midterm-races-with-little-money-staff-or-party-support
-  headline: Underdog Democrats win midterm races with little money, staff or party support
-  publish_date: '2026-11-07'
-  relation: related
-  strength: 0.6109
-- slug: 2026-11-04-james-talarico-defeats-ken-paxton-in-texas-senate-race
-  headline: James Talarico defeats Ken Paxton in Texas Senate race
-  publish_date: '2026-11-04'
-  relation: related
-  strength: 0.6232
-- slug: 2026-10-30-paxton-talarico-face-off-as-texas-voters-head-to-polls
-  headline: Paxton, Talarico face off as Texas voters head to polls
-  publish_date: '2026-10-30'
-  relation: related
-  strength: 0.6316
-- slug: 2026-10-23-talarico-and-paxton-enter-final-stretch-of-texas-senate-race
-  headline: Talarico and Paxton enter final stretch of Texas Senate race
-  publish_date: '2026-10-23'
-  relation: related
-  strength: 0.6191
-- slug: 2026-09-24-texas-court-declines-appeal-in-crystal-mason-voting-case
-  headline: Texas court declines appeal in Crystal Mason voting case
-  publish_date: '2026-09-24'
-  relation: related
-  strength: 0.6198
 - slug: 2026-03-04-talarico-wins-texas-senate-democratic-nomination-cornyn-paxton-face-off
-  headline: Talarico wins Texas Senate Democratic nomination; Cornyn, Paxton face off
+  headline: Talarico wins Texas Senate Democratic nomination; Cornyn, Paxton face
+    off
   publish_date: '2026-03-04'
   relation: related
-  strength: 0.6559
-- slug: 2026-03-04-voters-turned-away-in-dallas-and-williamson-after-texas-gop-primary-change
-  headline: Voters turned away in Dallas and Williamson after Texas GOP primary change
-  publish_date: '2026-03-04'
-  relation: related
-  strength: 0.6471
-- slug: 2026-06-01-texas-senate-general-election-pits-talarico-against-paxton-in-november
-  headline: Texas Senate general election pits Talarico against Paxton in November
-  publish_date: '2026-06-01'
-  relation: related
-  strength: 0.6148
-- slug: 2026-05-16-texas-high-court-rejects-removal-of-democratic-lawmakers-who-left-state-over-red
-  headline: Texas high court rejects removal of Democratic lawmakers who left state over redistricting
-  publish_date: '2026-05-16'
-  relation: related
-  strength: 0.6181
-- slug: 2026-05-16-texas-high-court-rejects-effort-to-oust-democrats-over-redistricting-walkout
-  headline: Texas high court rejects effort to oust Democrats over redistricting walkout
-  publish_date: '2026-05-16'
-  relation: related
-  strength: 0.6156
-- slug: 2026-03-05-mullin-dhs-nomination-leaves-oklahoma-senate-seat-vacant-stitt-to-appoint-succes
-  headline: Mullin DHS nomination leaves Oklahoma Senate seat vacant; Stitt to appoint successor
-  publish_date: '2026-03-05'
-  relation: related
-  strength: 0.6193
+  strength: 0.6569
 ---
-
 ## Texas secretary of state declares elected state representative ineligible
 
 **Subtype:** fact

@@ -1,9 +1,21 @@
 ---
 headline: Fatal New York City subway attack prompts charges against three young suspects
-secondary_headline: Brooklyn prosecutor plans second-degree murder charges after medical examiner report
+secondary_headline: Brooklyn prosecutor plans second-degree murder charges after medical
+  examiner report
 publish_date: '2026-12-05'
-lede: Associated Press reported that three young suspects have been charged in the subway attack that killed Chinese immigrant chef Liang Jie Cai. One of the suspects, a 12-year-old boy, was charged with attempted murder and three counts of assault. A Brooklyn grand jury indicted a 17-year-old male on a charge of second-degree attempted murder, and Eric Gonzalez, Brooklyn's district attorney, said prosecutors would seek second-degree murder charges after the medical examiner's report is complete. Cai, 42, died Friday from injuries suffered in an attack on a New York City subway platform the night before Thanksgiving.
-nut_graf: The case awaits the medical examiner's report before Brooklyn prosecutors seek second-degree murder charges against a 17-year-old, Eric Gonzalez said. Mayor Zohran Mamdani said the attack was deeply felt by Asian Americans, Chinese Americans and service workers across the city, while Sen. Chuck Schumer's office worked to get visas for Cai's relatives in China.
+lede: Associated Press reported that three young suspects have been charged in the
+  subway attack that killed Chinese immigrant chef Liang Jie Cai. One of the suspects,
+  a 12-year-old boy, was charged with attempted murder and three counts of assault.
+  A Brooklyn grand jury indicted a 17-year-old male on a charge of second-degree attempted
+  murder, and Eric Gonzalez, Brooklyn's district attorney, said prosecutors would
+  seek second-degree murder charges after the medical examiner's report is complete.
+  Cai, 42, died Friday from injuries suffered in an attack on a New York City subway
+  platform the night before Thanksgiving.
+nut_graf: The case awaits the medical examiner's report before Brooklyn prosecutors
+  seek second-degree murder charges against a 17-year-old, Eric Gonzalez said. Mayor
+  Zohran Mamdani said the attack was deeply felt by Asian Americans, Chinese Americans
+  and service workers across the city, while Sen. Chuck Schumer's office worked to
+  get visas for Cai's relatives in China.
 primary_entities:
 - Liang Jie Cai
 - New York City Police Department
@@ -46,7 +58,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -148,104 +161,13 @@ related_stories:
   headline: Brooklyn chef Jacky Jie Cai Liang reportedly dies after subway assault
   publish_date: '2026-12-04'
   relation: related
-  strength: 0.8576
-- slug: 2026-12-02-mourners-gather-for-somali-american-uber-driver-killed-in-alleged-attack
-  headline: Mourners gather for Somali American Uber driver killed in alleged attack
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.607
-- slug: 2026-11-28-moriarty-says-charges-will-be-upgraded-to-second-degree-intentional-murder
-  headline: Moriarty says charges will be upgraded to second-degree intentional murder
-  publish_date: '2026-11-28'
-  relation: related
-  strength: 0.5999
-- slug: 2026-11-28-mohamed-yusuf-dies-after-alleged-attack-while-driving-for-uber
-  headline: Mohamed Yusuf dies after alleged attack while driving for Uber
-  publish_date: '2026-11-28'
-  relation: related
-  strength: 0.5795
-- slug: 2026-11-20-funeral-for-javits-frimpong-follows-fatal-shooting-in-the-bronx
-  headline: Funeral for Javits Frimpong follows fatal shooting in the Bronx
-  publish_date: '2026-11-20'
-  relation: related
-  strength: 0.6007
-- slug: 2026-11-17-samit-apurva-patel-charged-with-attempted-murder-in-alleged-attack-on-uber-drive
-  headline: Samit Apurva Patel charged with attempted murder in alleged attack on Uber driver
-  publish_date: '2026-11-17'
-  relation: related
-  strength: 0.585
-- slug: 2026-11-12-apartment-building-collapse-kills-at-least-eight-in-brooklyn-s-flatbush
-  headline: Apartment building collapse kills at least eight in Brooklyn's Flatbush
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.5973
-- slug: 2026-11-12-brooklyn-building-collapse-kills-eight-injures-18-next-to-construction-site
-  headline: Brooklyn building collapse kills eight, injures 18 next to construction site
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.5961
-- slug: 2026-11-13-eight-die-in-brooklyn-building-collapse-as-city-widens-probe
-  headline: Eight die in Brooklyn building collapse as city widens probe
-  publish_date: '2026-11-13'
-  relation: related
-  strength: 0.585
-- slug: 2026-11-12-brooklyn-collapse-victim-identified-as-ecuadoran-immigrant-and-sole-provider
-  headline: Brooklyn collapse victim identified as Ecuadoran immigrant and sole provider
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.5791
-- slug: 2026-11-11-nima-momeni-receives-16-years-to-life-after-murder-conviction-for-bob-lee
-  headline: Nima Momeni receives 16 years to life after murder conviction for Bob Lee
-  publish_date: '2026-11-11'
-  relation: related
-  strength: 0.5835
-- slug: 2026-09-29-brooklyn-man-57-dies-after-bag-caught-in-subway-doors
-  headline: Brooklyn man, 57, dies after bag caught in subway doors
-  publish_date: '2026-09-29'
-  relation: related
-  strength: 0.6462
-- slug: 2026-10-05-chicago-woman-charged-with-murder-in-stabbing-of-7-year-old
-  headline: Chicago woman charged with murder in stabbing of 7-year-old
-  publish_date: '2026-10-05'
-  relation: related
-  strength: 0.5822
+  strength: 0.8577
 - slug: 2026-03-27-elderly-man-dies-after-shove-onto-manhattan-subway-tracks-suspect-charged
   headline: Elderly man dies after shove onto Manhattan subway tracks; suspect charged
   publish_date: '2026-03-27'
   relation: related
-  strength: 0.6569
-- slug: 2026-07-23-nypd-investigating-upper-west-side-stabbings-as-possible-hate-crime
-  headline: NYPD investigating Upper West Side stabbings as possible hate crime
-  publish_date: '2026-07-23'
-  relation: related
-  strength: 0.6163
-- slug: 2026-08-16-nypd-fatally-shoots-knife-wielding-man-on-manhattan-s-lower-east-side
-  headline: NYPD fatally shoots knife-wielding man on Manhattan's Lower East Side
-  publish_date: '2026-08-16'
-  relation: related
-  strength: 0.5932
-- slug: 2026-04-12-police-fatally-shoot-machete-man-after-subway-stabbings-at-grand-central
-  headline: Police fatally shoot machete man after subway stabbings at Grand Central
-  publish_date: '2026-04-12'
-  relation: related
-  strength: 0.647
-- slug: 2026-08-15-man-faces-hate-crime-charges-after-disrupting-manhattan-synagogue-service
-  headline: Man faces hate crime charges after disrupting Manhattan synagogue service
-  publish_date: '2026-08-15'
-  relation: related
-  strength: 0.5817
-- slug: 2026-08-03-anti-jewish-hate-crimes-rise-8-5-in-new-york-city-nypd-says
-  headline: Anti-Jewish hate crimes rise 8.5% in New York City, NYPD says
-  publish_date: '2026-08-03'
-  relation: related
-  strength: 0.5814
-- slug: 2026-05-16-iraqi-man-charged-with-nyc-synagogue-plot-europe-attacks-tied-to-iran-war
-  headline: Iraqi man charged with NYC synagogue plot, Europe attacks tied to Iran war
-  publish_date: '2026-05-16'
-  relation: related
-  strength: 0.5958
+  strength: 0.6566
 ---
-
 ## Fatal New York City subway attack prompts charges against three young suspects
 
 **Subtype:** fact
