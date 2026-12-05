@@ -39,7 +39,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -60,7 +61,28 @@ cross_article_links:
   strength: 0.6825
   confidence: high
 draft: false
+image:
+  url: /cartoons/kevin-warsh-is-poised-to-buy-lower-inflation-with-workers.png
+  alt: 'Editorial cartoon by Hector Rentier: Kevin Warsh is poised to buy lower inflation
+    with workers'' jobs'
+  caption: He bought lower inflation. He paid in other people's jobs.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-12-04T22:11:04-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: Single 1:1 panel in heavy wood-engraving cross-hatch, pure black masses
+    balanced against carved whites. Interior of a bank teller hall; an overhead prop
+    plaque reads 'RATE WINDOW' beneath a stylized F
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-04-hector-paired-with-2026-12-04-prudence-wonk-business-2026-dec-04-us-jobs-unemploymen
 ---
+
+![Editorial cartoon by Hector Rentier: Kevin Warsh is poised to buy lower inflation with workers' jobs](/cartoons/kevin-warsh-is-poised-to-buy-lower-inflation-with-workers.png)
+*He bought lower inflation. He paid in other people's jobs.*
 
 Kevin Warsh is poised to buy lower inflation with workers’ jobs.
 

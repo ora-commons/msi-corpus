@@ -31,7 +31,8 @@ primary_themes:
 topic_tags:
 - politics
 - government
-storyline_nexus: []
+storyline_nexus:
+- trump-s-search-for-a-white-house-press-secretary
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -196,8 +197,9 @@ related_stories:
   relation: related
   strength: 0.6699
 analyses:
-- '2026-11-08-trump-s-offer-to-dana-white-tests-visibility-against-briefing-continuity'
+- 2026-11-08-trump-s-offer-to-dana-white-tests-visibility-against-briefing-continuity
 ---
+
 ## Dana White says he is planning a meeting with Trump about a press secretary job
 
 **Subtype:** fact

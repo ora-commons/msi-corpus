@@ -31,7 +31,8 @@ primary_themes:
 topic_tags:
 - politics
 - government
-storyline_nexus: []
+storyline_nexus:
+- trump-s-search-for-a-white-house-press-secretary
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -197,6 +198,7 @@ related_stories:
   relation: related
   strength: 0.6536
 ---
+
 ## Dana White rejects Trump's White House press secretary offer at briefing
 
 **Subtype:** fact

@@ -37,7 +37,8 @@ primary_themes:
 - midterm election aftermath
 topic_tags:
 - politics
-storyline_nexus: []
+storyline_nexus:
+- trump-s-search-for-a-white-house-press-secretary
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -216,6 +217,7 @@ related_stories:
   relation: related
   strength: 0.6611
 ---
+
 ## White House does not respond to Dana White press offer as UFC boss is in London
 
 **Subtype:** fact

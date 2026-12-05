@@ -31,7 +31,8 @@ primary_themes:
 topic_tags:
 - politics
 - government
-storyline_nexus: []
+storyline_nexus:
+- trump-s-search-for-a-white-house-press-secretary
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -186,6 +187,7 @@ related_stories:
   relation: related
   strength: 0.6607
 ---
+
 ## Trump cites fighter list in explaining Dana White press secretary proposal
 
 **Subtype:** fact

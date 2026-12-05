@@ -36,7 +36,8 @@ primary_themes:
 topic_tags:
 - politics
 - government
-storyline_nexus: []
+storyline_nexus:
+- trump-s-search-for-a-white-house-press-secretary
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -211,6 +212,7 @@ image:
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
 ---
+
 ## Dana White receives Trump's public request to become White House press secretary
 
 **Subtype:** fact

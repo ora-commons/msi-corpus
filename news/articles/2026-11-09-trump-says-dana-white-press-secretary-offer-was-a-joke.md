@@ -28,7 +28,8 @@ primary_themes:
 topic_tags:
 - election
 - government
-storyline_nexus: []
+storyline_nexus:
+- trump-s-search-for-a-white-house-press-secretary
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -194,6 +195,7 @@ related_stories:
   relation: related
   strength: 0.7263
 ---
+
 ## Trump says Dana White press secretary offer was a joke
 
 **Subtype:** fact
