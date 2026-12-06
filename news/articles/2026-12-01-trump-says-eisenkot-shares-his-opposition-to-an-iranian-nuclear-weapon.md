@@ -27,7 +27,8 @@ topic_tags:
 - international relations
 - election
 - political process
-storyline_nexus: []
+storyline_nexus:
+- iran-nuclear-negotiations
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -190,6 +191,7 @@ related_stories:
   relation: related
   strength: 0.7628
 ---
+
 ## Trump says Eisenkot shares his opposition to an Iranian nuclear weapon
 
 **Subtype:** fact
