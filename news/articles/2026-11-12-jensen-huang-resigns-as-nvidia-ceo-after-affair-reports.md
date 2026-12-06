@@ -33,7 +33,8 @@ primary_themes:
 - executive accountability
 topic_tags:
 - artificial intelligence
-storyline_nexus: []
+storyline_nexus:
+- trump-administration-ties-to-jensen-huang-and-nvidia
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -205,6 +206,7 @@ related_stories:
   relation: related
   strength: 0.8501
 ---
+
 ## Jensen Huang resigns as Nvidia CEO after affair reports
 
 **Subtype:** fact
