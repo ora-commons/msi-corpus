@@ -220,6 +220,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-05-qatar-s-mediation-remains-open-without-a-common-u-s--iran-next-step'
 ---
 ## Qatar says mediation to end U.S.-Iran war faces challenges, at-times stalemates
 
@@ -278,3 +280,8 @@ Earlier, [MSI reported that mediators from Pakistan and Qatar traveled to Tehran
 **Publication date:** 2026-12-05
 **Title:** Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration
 **URL:** https://www.pbs.org/newshour/world/iran-says-war-with-u-s-remains-volatile-as-leaders-at-doha-forum-voice-frustration
+
+---
+
+<!-- analysis-link:2026-12-05-qatar-s-mediation-remains-open-without-a-common-u-s--iran-next-step -->
+**Going deeper:** [Read MSI's analysis of Qatar’s stalled U.S.-Iran mediation →](/analyses/2026-12-05-qatar-s-mediation-remains-open-without-a-common-u-s--iran-next-step)
