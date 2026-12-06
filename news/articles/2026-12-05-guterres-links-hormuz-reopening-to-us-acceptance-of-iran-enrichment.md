@@ -227,6 +227,8 @@ image:
   disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
   ai_model: "openrouter:meta/muse-image"
   ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+analyses:
+- '2026-12-05-guterres-s-hormuz-bargain-links-reopening-to-unresolved-enrichment-terms'
 ---
 ## Guterres links Hormuz reopening to US acceptance of Iran enrichment
 
@@ -282,3 +284,8 @@ In July, senior U.S. officials said a nuclear deal with Iran was growing increas
 **Publication date:** 2026-12-05
 **Title:** Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general
 **URL:** https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general
+
+---
+
+<!-- analysis-link:2026-12-05-guterres-s-hormuz-bargain-links-reopening-to-unresolved-enrichment-terms -->
+**Going deeper:** [Read MSI's analysis of Hormuz bargaining and verification →](/analyses/2026-12-05-guterres-s-hormuz-bargain-links-reopening-to-unresolved-enrichment-terms)

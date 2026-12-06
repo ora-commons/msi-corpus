@@ -161,6 +161,8 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories: []
+analyses:
+- '2026-12-04-colvin-letters-frame-syria-s-investment-push-as-enforcement-risk'
 ---
 ## Colvin family warns firms that Syrian assets could be enforcement targets
 
@@ -202,3 +204,8 @@ The letters warn rather than adjudicate: they advise recipients to preserve tran
 **Publication date:** 2026-12-04
 **Title:** Oil firms warned they could be liable for damages Syria owes Marie Colvin family
 **URL:** https://www.theguardian.com/media/2026/dec/04/marie-colvin-syria-damages-chevron-conocophillips
+
+---
+
+<!-- analysis-link:2026-12-04-colvin-letters-frame-syria-s-investment-push-as-enforcement-risk -->
+**Going deeper:** [Read MSI's analysis of Syrian investment and enforcement →](/analyses/2026-12-04-colvin-letters-frame-syria-s-investment-push-as-enforcement-risk)

@@ -220,6 +220,8 @@ image:
   disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
   ai_model: "openrouter:meta/muse-image"
   ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+analyses:
+- '2026-12-03-low-claims-and-lower-gross-hiring-narrow-the-u-s-job-security-claim'
 ---
 ## Simons questions reliability of U.S. jobless claims amid Thanksgiving noise
 
@@ -259,3 +261,8 @@ Economists describe the combination as a low-hire, low-fire job market, in which
 **Publication date:** 2026-12-03
 **Title:** U.S. unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce
 **URL:** https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce
+
+---
+
+<!-- analysis-link:2026-12-03-low-claims-and-lower-gross-hiring-narrow-the-u-s-job-security-claim -->
+**Going deeper:** [Read MSI's analysis of jobless claims and hiring →](/analyses/2026-12-03-low-claims-and-lower-gross-hiring-narrow-the-u-s-job-security-claim)

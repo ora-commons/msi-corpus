@@ -165,6 +165,8 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories: []
+analyses:
+- '2026-12-04-james-butare-s-lawsuit-targets-a-six-year-delay-at-the-interview-scheduling-gate'
 ---
 ## James Butare sues federal officials over six-year asylum processing delay
 
@@ -204,3 +206,8 @@ According to the complaint, Butare’s application has remained pending for more
 **Publication date:** 2026-12-04
 **Title:** Polk County man from Rwanda sues feds over six-year delay in asylum case
 **URL:** https://www.newsfromthestates.com/article/polk-county-man-rwanda-sues-feds-over-six-year-delay-asylum-case
+
+---
+
+<!-- analysis-link:2026-12-04-james-butare-s-lawsuit-targets-a-six-year-delay-at-the-interview-scheduling-gate -->
+**Going deeper:** [Read MSI's analysis of asylum scheduling and agency bottlenecks →](/analyses/2026-12-04-james-butare-s-lawsuit-targets-a-six-year-delay-at-the-interview-scheduling-gate)

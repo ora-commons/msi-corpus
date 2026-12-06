@@ -176,6 +176,8 @@ related_stories:
   publish_date: '2026-12-03'
   relation: related
   strength: 0.8173
+analyses:
+- '2026-12-05-nvidia-s-chip-compliance-chain-faces-scrutiny-beyond-huang-s-non-answers'
 ---
 ## Huang said 'I do not recall' 138 times in House testimony, transcript shows
 
@@ -213,3 +215,8 @@ On the central national security question, Huang was more definitive in public t
 **Publication date:** 2026-12-05
 **Title:** Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows
 **URL:** https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released
+
+---
+
+<!-- analysis-link:2026-12-05-nvidia-s-chip-compliance-chain-faces-scrutiny-beyond-huang-s-non-answers -->
+**Going deeper:** [Read MSI's analysis of Nvidia’s chip-compliance chain under scrutiny →](/analyses/2026-12-05-nvidia-s-chip-compliance-chain-faces-scrutiny-beyond-huang-s-non-answers)

@@ -166,6 +166,8 @@ related_stories:
   publish_date: '2026-09-18'
   relation: related
   strength: 0.6542
+analyses:
+- '2026-12-05-treasury-review-could-redirect-nature-payments-toward-joined-up-farm-plans'
 ---
 ## Treasury review puts nature payments to England's farmers at risk
 
@@ -209,3 +211,8 @@ A Defra spokesperson said: "Our commitment of £11.8bn over this parliament is t
 **Publication date:** 2026-12-05
 **Title:** Fears of rural revolt as farmers paid to protect nature in England could see funding cut
 **URL:** https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding
+
+---
+
+<!-- analysis-link:2026-12-05-treasury-review-could-redirect-nature-payments-toward-joined-up-farm-plans -->
+**Going deeper:** [Read MSI's analysis of the Treasury review of nature payments →](/analyses/2026-12-05-treasury-review-could-redirect-nature-payments-toward-joined-up-farm-plans)

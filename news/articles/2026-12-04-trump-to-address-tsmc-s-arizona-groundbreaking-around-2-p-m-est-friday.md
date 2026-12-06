@@ -198,6 +198,8 @@ related_stories:
   publish_date: '2026-11-25'
   relation: related
   strength: 0.7223
+analyses:
+- '2026-12-04-tsmc-s-arizona-expansion-outpaces-the-record-of-what-caused-it'
 ---
 ## Trump to address TSMC's Arizona groundbreaking around 2 p.m. EST Friday
 
@@ -242,3 +244,8 @@ Associated Press described Trump as one of the AI industry's biggest champions, 
 **Publication date:** 2026-12-04
 **Title:** WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny
 **URL:** https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny
+
+---
+
+<!-- analysis-link:2026-12-04-tsmc-s-arizona-expansion-outpaces-the-record-of-what-caused-it -->
+**Going deeper:** [Read MSI's analysis of what caused TSMC's Arizona expansion →](/analyses/2026-12-04-tsmc-s-arizona-expansion-outpaces-the-record-of-what-caused-it)

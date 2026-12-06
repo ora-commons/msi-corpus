@@ -235,6 +235,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-03-labor-department-data-separates-separation-risk-from-hiring-restraint'
 ---
 
 ## U.S. jobless claims fall to 181,000 in a low-hire labor market
@@ -277,3 +279,8 @@ The next scheduled read is Friday, when the Labor Department publishes its Novem
 **Publication date:** 2026-12-03
 **Title:** Labor Department: US jobless claims fall to 181,000
 **URL:** https://apnews.com/article/jobs-layoffs-economy-consumers-e4f86442b550736793527887f84f4cbb
+
+---
+
+<!-- analysis-link:2026-12-03-labor-department-data-separates-separation-risk-from-hiring-restraint -->
+**Going deeper:** [Read MSI's analysis of low claims and restrained hiring →](/analyses/2026-12-03-labor-department-data-separates-separation-risk-from-hiring-restraint)

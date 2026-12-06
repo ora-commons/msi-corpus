@@ -155,6 +155,8 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories: []
+analyses:
+- '2026-12-05-poyurs-s-denial-sends-a-russian-family-s-case-into-legal-review-and-civic-respon'
 ---
 ## New York immigration judge denies Russian family asylum and orders deportation
 
@@ -203,3 +205,8 @@ One Notice to Appear character says, “The country I have asked to protect me i
 **Publication date:** 2026-12-05
 **Title:** ‘More like the country I escaped’: the theater community fighting New York’s brutal immigration courts
 **URL:** https://www.theguardian.com/us-news/2026/dec/05/new-york-theater-community-russian-families-fighting-immigration-courts
+
+---
+
+<!-- analysis-link:2026-12-05-poyurs-s-denial-sends-a-russian-family-s-case-into-legal-review-and-civic-respon -->
+**Going deeper:** [Read MSI's analysis of asylum procedure and public response →](/analyses/2026-12-05-poyurs-s-denial-sends-a-russian-family-s-case-into-legal-review-and-civic-respon)

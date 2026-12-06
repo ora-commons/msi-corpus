@@ -209,6 +209,8 @@ related_stories:
   publish_date: '2026-10-12'
   relation: related
   strength: 0.6712
+analyses:
+- '2026-12-05-the-guardian-frames-metreweli-s-ai-warning-as-acceleration-requiring-pre-release'
 ---
 ## Metreweli warns AI accelerates threats, including Russian cognitive warfare
 
@@ -257,3 +259,8 @@ She concluded that the central problem was “not a shortage of proposals” but
 **Publication date:** 2026-12-05
 **Title:** MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare
 **URL:** https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning
+
+---
+
+<!-- analysis-link:2026-12-05-the-guardian-frames-metreweli-s-ai-warning-as-acceleration-requiring-pre-release -->
+**Going deeper:** [Read MSI's analysis of AI oversight and cognitive warfare →](/analyses/2026-12-05-the-guardian-frames-metreweli-s-ai-warning-as-acceleration-requiring-pre-release)

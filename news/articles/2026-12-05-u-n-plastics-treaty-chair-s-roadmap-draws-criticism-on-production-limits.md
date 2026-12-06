@@ -192,6 +192,8 @@ related_stories:
   publish_date: '2026-05-14'
   relation: related
   strength: 0.6527
+analyses:
+- '2026-12-05-cordano-s-aid-formalizes-the-treaty-fight-over-plastic-production'
 ---
 ## U.N. plastics treaty chair's roadmap draws criticism on production limits
 
@@ -239,3 +241,8 @@ Cordano thinks a meaningful treaty is possible in Nairobi in March. "Everybody's
 **Publication date:** 2026-12-05
 **Title:** Plastics treaty chair seeks to break deadlock in global plastics treaty talks
 **URL:** https://apnews.com/article/plastic-pollution-treaty-negotiations-united-nations-1904ff2e66de76f9661b6e36afc9ff0a
+
+---
+
+<!-- analysis-link:2026-12-05-cordano-s-aid-formalizes-the-treaty-fight-over-plastic-production -->
+**Going deeper:** [Read MSI's analysis of plastics treaty production controls →](/analyses/2026-12-05-cordano-s-aid-formalizes-the-treaty-fight-over-plastic-production)
