@@ -190,6 +190,15 @@ related_stories:
   publish_date: '2026-11-30'
   relation: related
   strength: 0.7961
+image:
+  url: /articles/2026-12-06-many-democrats-credit-chuck-schumer-s-work-for-fueling-party-wins.png
+  alt: "Illustration accompanying article: Many Democrats credit Chuck Schumer's work for fueling party wins"
+  credit: Main Street Independent (algorithmic)
+  source: ai_generated
+  license: "https://creativecommons.org/publicdomain/zero/1.0/"
+  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
+  ai_model: "openrouter:meta/muse-image"
+  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
 ---
 ## Many Democrats credit Chuck Schumer's work for fueling party wins
 
