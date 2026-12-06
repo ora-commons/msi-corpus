@@ -1,9 +1,25 @@
 ---
 headline: Republican presidential prospects reconsider bids after midterm losses
-secondary_headline: Early states show a slow start and little of the usual hiring rush
+secondary_headline: Early states show a slow start and little of the usual hiring
+  rush
 publish_date: '2026-12-06'
-lede: Republican political operatives close to several high-profile Republicans, members of Congress and governors said Vice President JD Vance is no longer the undisputed front-runner for the 2028 Republican presidential nomination after the party's historic midterm losses. They also said a widely expected Vance candidacy was no longer seen as a serious deterrent for other potential candidates' campaigns. The Associated Press spoke to nearly two dozen strategists, consultants and other people close to presidential prospects around the country, finding politicians who had previously declined to run reconsidering their options while early-state organizing remained sparse. Two people close to Vance, speaking on condition of anonymity, said his advisers believe he should run and expect him ultimately to do so.
-nut_graf: The field remains unsettled before formal campaigns begin. Senior strategists connected to multiple Republicans considering campaigns privately believe the party may struggle to win the White House regardless of the nominee. The Associated Press reported that other Republican operatives are hopeful the Democratic takeover of Congress will give them a useful foil, especially if Democrats veer far to the left. Operatives on the ground in early-voting states noticed a slow start, and many prospective candidates are expected to wait several months for a clearer political environment.
+lede: Republican political operatives close to several high-profile Republicans, members
+  of Congress and governors said Vice President JD Vance is no longer the undisputed
+  front-runner for the 2028 Republican presidential nomination after the party's historic
+  midterm losses. They also said a widely expected Vance candidacy was no longer seen
+  as a serious deterrent for other potential candidates' campaigns. The Associated
+  Press spoke to nearly two dozen strategists, consultants and other people close
+  to presidential prospects around the country, finding politicians who had previously
+  declined to run reconsidering their options while early-state organizing remained
+  sparse. Two people close to Vance, speaking on condition of anonymity, said his
+  advisers believe he should run and expect him ultimately to do so.
+nut_graf: The field remains unsettled before formal campaigns begin. Senior strategists
+  connected to multiple Republicans considering campaigns privately believe the party
+  may struggle to win the White House regardless of the nominee. The Associated Press
+  reported that other Republican operatives are hopeful the Democratic takeover of
+  Congress will give them a useful foil, especially if Democrats veer far to the left.
+  Operatives on the ground in early-voting states noticed a slow start, and many prospective
+  candidates are expected to wait several months for a clearer political environment.
 primary_entities:
 - JD Vance
 - Josh Hawley
@@ -71,7 +87,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -173,104 +190,47 @@ related_stories:
   headline: JD Vance urges Republicans to focus on economic insecurity after midterms
   publish_date: '2026-12-01'
   relation: related
-  strength: 0.7628
+  strength: 0.7629
 - slug: 2026-12-03-vance-puts-inequality-and-health-care-at-the-center-of-a-possible-2028-bid
-  headline: Vance puts inequality and health care at the center of a possible 2028 bid
+  headline: Vance puts inequality and health care at the center of a possible 2028
+    bid
   publish_date: '2026-12-03'
   relation: related
-  strength: 0.73
-- slug: 2026-11-27-republicans-shift-away-from-national-abortion-bans-after-2026-midterm-losses
-  headline: Republicans shift away from national abortion bans after 2026 midterm losses
-  publish_date: '2026-11-27'
-  relation: related
-  strength: 0.7056
+  strength: 0.7295
 - slug: 2026-11-17-arwa-mahdawi-urges-jd-vance-to-pursue-the-2028-presidency
   headline: Arwa Mahdawi urges JD Vance to pursue the 2028 presidency
   publish_date: '2026-11-17'
   relation: related
-  strength: 0.738
+  strength: 0.737
 - slug: 2026-11-13-republicans-return-to-washington-without-break-from-trump
-  headline: Republicans return to Washington showing little appetite for break from Trump
+  headline: Republicans return to Washington showing little appetite for break from
+    Trump
   publish_date: '2026-11-13'
   relation: related
-  strength: 0.7262
-- slug: 2026-11-04-democrats-midterm-gains-open-the-2028-race-as-republicans-absorb-broad-losses
-  headline: Democrats' midterm gains open the 2028 race as Republicans absorb broad losses
-  publish_date: '2026-11-04'
-  relation: related
-  strength: 0.7552
+  strength: 0.7261
 - slug: 2026-11-07-republicans-weigh-next-steps-after-midterm-losses
   headline: Republicans weigh next steps after midterm losses
   publish_date: '2026-11-07'
   relation: related
-  strength: 0.7421
+  strength: 0.7419
+- slug: 2026-11-04-democrats-midterm-gains-open-the-2028-race-as-republicans-absorb-broad-losses
+  headline: Democrats' midterm gains open the 2028 race as Republicans absorb broad
+    losses
+  publish_date: '2026-11-04'
+  relation: related
+  strength: 0.7548
 - slug: 2026-11-10-ron-johnson-concedes-john-thune-has-no-opponent-in-senate-gop-leadership
   headline: Ron Johnson concedes John Thune has no opponent in Senate GOP leadership
   publish_date: '2026-11-10'
   relation: related
   strength: 0.7093
 - slug: 2026-10-24-vance-stumps-for-republicans-as-questions-grow-about-a-2028-white-house-bid
-  headline: Vance stumps for Republicans as questions grow about a 2028 White House bid
+  headline: Vance stumps for Republicans as questions grow about a 2028 White House
+    bid
   publish_date: '2026-10-24'
   relation: related
-  strength: 0.7739
-- slug: 2026-10-30-midterms-open-high-stakes-fight-over-post-trump-future
-  headline: Midterms open high-stakes fight over post-Trump future
-  publish_date: '2026-10-30'
-  relation: related
-  strength: 0.7459
-- slug: 2026-11-05-vance-blames-iran-war-for-republican-midterm-losses-trump-largely-agrees
-  headline: Vance blames Iran war for Republican midterm losses; Trump largely agrees
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.7206
-- slug: 2026-11-05-gingrich-says-vance-s-luster-has-dimmed-as-some-republicans-look-to-take-him-dow
-  headline: Gingrich says Vance's luster has dimmed as some Republicans look to take him down
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.7165
-- slug: 2026-11-04-vance-blames-republican-midterm-losses-on-the-war-and-energy-prices
-  headline: Vance blames Republican midterm losses on the war and energy prices
-  publish_date: '2026-11-04'
-  relation: related
-  strength: 0.7157
-- slug: 2026-11-04-vance-distances-himself-from-trump-s-iran-war-defense-after-gop-losses
-  headline: Vance distances himself from Trump’s Iran war defense after GOP losses
-  publish_date: '2026-11-04'
-  relation: related
-  strength: 0.7142
-- slug: 2026-10-31-republicans-brace-for-potential-house-losses-as-trump-disapproval-hits-59
-  headline: Republicans brace for potential House losses as Trump disapproval hits 59%
-  publish_date: '2026-10-31'
-  relation: related
-  strength: 0.7251
-- slug: 2026-09-27-vance-works-to-rebuild-fractured-trump-coalition-ahead-of-midterms
-  headline: Vance works to rebuild fractured Trump coalition ahead of midterms
-  publish_date: '2026-09-27'
-  relation: related
-  strength: 0.7502
-- slug: 2026-09-11-vance-s-dallas-convention-likely-to-solidify-2028-frontrunner-status
-  headline: Vance's Dallas convention likely to solidify 2028 frontrunner status
-  publish_date: '2026-09-11'
-  relation: related
-  strength: 0.7444
-- slug: 2026-09-11-vance-delivers-prime-time-speech-on-gop-convention-s-second-night
-  headline: Vance delivers prime-time speech on GOP convention's second night
-  publish_date: '2026-09-11'
-  relation: related
-  strength: 0.7199
-- slug: 2026-09-10-convention-goers-name-vance-and-rubio-as-top-2028-contenders
-  headline: Convention-goers name Vance and Rubio as top 2028 contenders
-  publish_date: '2026-09-10'
-  relation: related
-  strength: 0.7177
-- slug: 2026-09-03-some-gop-lawmakers-publicly-warn-trump-centered-midterm-strategy-risks-defeat
-  headline: Some GOP lawmakers publicly warn Trump-centered midterm strategy risks defeat
-  publish_date: '2026-09-03'
-  relation: related
-  strength: 0.7177
+  strength: 0.7728
 ---
-
 ## Republican presidential prospects reconsider bids after midterm losses
 
 **Subtype:** fact
