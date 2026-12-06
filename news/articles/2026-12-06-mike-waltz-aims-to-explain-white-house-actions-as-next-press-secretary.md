@@ -66,7 +66,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -260,3 +260,10 @@ Waltz also promised bipartisan cooperation between the White House and Democrats
 **Publication date:** 2026-12-06
 **Title:** Mike Waltz vows to be a fighter for Trump as the next press secretary
 **URL:** https://apnews.com/article/mike-waltz-press-secretary-trump-reagan-defense-d1f97aeb1f0064012f58ef5d9e49487f
+
+### src_late_81c05fb20fc3d069 — Associated Press, wire, Tier 1, originating
+**Author:** Collin Binkley, Associated Press, Ben Finley, Associated Press
+**Publication date:** 2026-12-06
+**Title:** Mike Waltz vows to be a fighter for Trump as the next press secretary
+**URL:** https://www.pbs.org/newshour/politics/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary
+**Added after publication:** true

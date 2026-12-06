@@ -60,7 +60,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -253,3 +253,10 @@ Huang spoke behind closed doors to Republican and Democratic leaders of House co
 **Publication date:** 2026-12-06
 **Title:** CIA chief says Russia won't end Ukraine war this winter
 **URL:** https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247
+
+### src_late_056f6576d3a6b514 — Associated Press, wire, Tier 1, originating
+**Author:** Ben Finley, Associated Press
+**Publication date:** 2026-12-06
+**Title:** CIA chief says Russia won't end Ukraine war this winter, touts Trump's 'strategic patience' on Iran
+**URL:** https://www.pbs.org/newshour/world/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran
+**Added after publication:** true
