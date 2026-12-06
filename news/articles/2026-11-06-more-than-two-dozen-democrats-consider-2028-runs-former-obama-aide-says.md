@@ -33,7 +33,8 @@ primary_themes:
 topic_tags:
 - politics
 - government
-storyline_nexus: []
+storyline_nexus:
+- democratic-party-preparations-for-future-state-and-national-elections
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -197,6 +198,7 @@ related_stories:
   relation: related
   strength: 0.691
 ---
+
 ## More than two dozen Democrats consider 2028 runs, former Obama aide says
 
 **Subtype:** fact

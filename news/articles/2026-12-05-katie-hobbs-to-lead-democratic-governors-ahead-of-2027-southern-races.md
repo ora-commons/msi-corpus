@@ -49,7 +49,8 @@ topic_tags:
 - election
 - government
 - politics
-storyline_nexus: []
+storyline_nexus:
+- democratic-party-preparations-for-future-state-and-national-elections
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -210,6 +211,7 @@ related_stories:
   relation: related
   strength: 0.6771
 ---
+
 ## Katie Hobbs to lead Democratic governors ahead of 2027 Southern races
 
 **Subtype:** fact
