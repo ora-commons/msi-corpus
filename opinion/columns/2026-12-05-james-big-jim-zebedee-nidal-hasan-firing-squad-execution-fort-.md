@@ -37,7 +37,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -58,7 +59,28 @@ cross_article_links:
   strength: 0.6423
   confidence: high
 draft: false
+image:
+  url: /cartoons/trump-and-hegseth-wanted-a-firing-squad-on-live-television.png
+  alt: 'Editorial cartoon by Hector Rentier: Trump and Hegseth Wanted a Firing Squad
+    on Live Television'
+  caption: The broadcast was canceled after the objections. The execution proceeded.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-12-05T22:07:34-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: Square 1:1 single-panel Nast-style wood engraving. Donald Trump sits
+    at the center of a television control console, his public likeness fully individuated
+    and his face legible, wearing a dark suit. On
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-05-hector-paired-with-2026-12-05-james-big-jim-zebedee-nidal-hasan-firing-squad-execution-fort-
 ---
+
+![Editorial cartoon by Hector Rentier: Trump and Hegseth Wanted a Firing Squad on Live Television](/cartoons/trump-and-hegseth-wanted-a-firing-squad-on-live-television.png)
+*The broadcast was canceled after the objections. The execution proceeded.*
 
 Trump and Hegseth are killing a soldier and wanted the nation to watch. The killing is set for one o'clock Saturday afternoon at Fort Hood, where the Army will execute former Maj. Nidal Hasan by firing squad for the thirteen people he murdered on that post in 2009. It would be the military's first firing-squad execution since the Second World War and its first execution of any kind since 1961, when it hanged Private John Bennett. The watching is not my wording. The Secretary of Defense said publicly that he wanted the execution livestreamed, the whole country in the audience, and the President let that plan stand until the objections came back at him from both parties and from the churches, and only then did he cancel it. Read the sequence the way the record states it: the cancellation came after the backlash, not before it. Conscience had nothing to do with the timing. A man heard how many people were objecting and did the math.
 

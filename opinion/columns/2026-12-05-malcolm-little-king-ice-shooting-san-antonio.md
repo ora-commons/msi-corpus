@@ -1,5 +1,6 @@
 ---
-headline: ICE Shot Jose Marcos Izaguirre and Left the Public Without the Warrant and Body-Camera Answers
+headline: ICE Shot Jose Marcos Izaguirre and Left the Public Without the Warrant and
+  Body-Camera Answers
 publish_date: '2026-12-05'
 lede: ICE shot Jose Marcos Izaguirre.
 pen_name: malcolm-little-king
@@ -37,7 +38,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -53,16 +55,33 @@ figures_aggregate:
   series_ids: []
   sources: []
 image:
-  url: /articles/2026-12-05-ice-says-second-officer-fired-during-san-antonio-traffic-stop-altercation.png
-  alt: 'Illustration accompanying article: ICE says second officer fired during San Antonio traffic-stop altercation'
+  url: /cartoons/ice-shot-jose-marcos-izaguirre-and-left-the-public-without.png
+  alt: 'Editorial cartoon by Hector Rentier: ICE Shot Jose Marcos Izaguirre and Left
+    the Public Without the Warrant and Body-Camera…'
+  caption: ICE controls the first account. The public receives the questions.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
   source: ai_generated
+  attached_at: '2026-12-05T22:05:23-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: 'Square 1:1 single-panel editorial cartoon in Register 1’s moral-disgust
+    grammar—the active labor of not-seeing—rendered as a dense Nast-style wood engraving
+    with heavy cross-hatch, carved-out whites, '
+  license: https://creativecommons.org/publicdomain/zero/1.0/
 cross_article_links:
 - slug: 2026-12-05-ice-says-second-officer-fired-during-san-antonio-traffic-stop-altercation
   relation: extends
   strength: 0.5258
   confidence: high
 draft: false
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-05-hector-paired-with-2026-12-05-malcolm-little-king-ice-shooting-san-antonio
 ---
+
+![Editorial cartoon by Hector Rentier: ICE Shot Jose Marcos Izaguirre and Left the Public Without the Warrant and Body-Camera…](/cartoons/ice-shot-jose-marcos-izaguirre-and-left-the-public-without.png)
+*ICE controls the first account. The public receives the questions.*
 
 ICE shot Jose Marcos Izaguirre.
 
