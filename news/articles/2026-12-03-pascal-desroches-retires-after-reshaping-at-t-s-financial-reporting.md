@@ -29,6 +29,7 @@ topic_tags:
 - economy
 storyline_nexus:
 - alphabet-and-amazon-investment-gains-boost-q2-profits
+- executive-leadership-transitions-at-major-technology-and-telecommunicati
 storyline_continuity:
   decision: topical
   selected_prior_ids: []
@@ -157,6 +158,7 @@ related_stories:
   relation: related
   strength: 0.6626
 ---
+
 ## Pascal Desroches retires after reshaping AT&T’s financial reporting
 
 **Subtype:** fact

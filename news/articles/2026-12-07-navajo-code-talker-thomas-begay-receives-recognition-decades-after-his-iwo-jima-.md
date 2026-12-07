@@ -1,9 +1,29 @@
 ---
-headline: Navajo code talker Thomas Begay receives recognition decades after his Iwo Jima service
-secondary_headline: Defense Department pages removed during Trump's second administration were restored
+headline: Navajo code talker Thomas Begay receives recognition decades after his Iwo
+  Jima service
+secondary_headline: Defense Department pages removed during Trump's second administration
+  were restored
 publish_date: '2026-12-07'
-lede: Thomas Begay and other Navajo code talkers transmitted hundreds of encrypted messages by radio and telephone under Japanese fire as Marines fought to take Iwo Jima in February 1945, one of the bloodliest battles of the Pacific war. Begay was recognized for that service decades later. Begay was among about 400 Navajo men recruited by the US Marine Corps to learn a complex military code based on the then-unwritten Navajo language; the program was declassified in 1968, and recognition came slowly, with congressional silver medals in 2001 and an Oval Office ceremony with President Donald Trump in 2017. Begay, whose exact birth date was not recorded, was about 101. His eldest son, Ron Begay, said Thomas Begay died peacefully on Sunday morning at his home in Albuquerque, New Mexico.
-nut_graf: Begay's life traces the code talkers' hidden wartime contribution and the slow public recognition that followed it. Navajo code talkers sent thousands of secret messages on battle tactics and enemy troop movements from 1942 to 1945 that the Japanese military could not decipher. The Guardian reported that the code talkers are credited with helping secure the Allied victory. After the program was declassified in 1968, recognition came slowly through presidential certificates in 1971, the establishment of National Navajo Code Talkers Day in 1982 and congressional medals in 2001. During President Donald Trump's second administration, Defense Department webpages describing the code talkers' wartime contributions were removed and later restored, and Ron Begay said he chose not to tell his father about the removal.
+lede: Thomas Begay and other Navajo code talkers transmitted hundreds of encrypted
+  messages by radio and telephone under Japanese fire as Marines fought to take Iwo
+  Jima in February 1945, one of the bloodliest battles of the Pacific war. Begay was
+  recognized for that service decades later. Begay was among about 400 Navajo men
+  recruited by the US Marine Corps to learn a complex military code based on the then-unwritten
+  Navajo language; the program was declassified in 1968, and recognition came slowly,
+  with congressional silver medals in 2001 and an Oval Office ceremony with President
+  Donald Trump in 2017. Begay, whose exact birth date was not recorded, was about
+  101. His eldest son, Ron Begay, said Thomas Begay died peacefully on Sunday morning
+  at his home in Albuquerque, New Mexico.
+nut_graf: Begay's life traces the code talkers' hidden wartime contribution and the
+  slow public recognition that followed it. Navajo code talkers sent thousands of
+  secret messages on battle tactics and enemy troop movements from 1942 to 1945 that
+  the Japanese military could not decipher. The Guardian reported that the code talkers
+  are credited with helping secure the Allied victory. After the program was declassified
+  in 1968, recognition came slowly through presidential certificates in 1971, the
+  establishment of National Navajo Code Talkers Day in 1982 and congressional medals
+  in 2001. During President Donald Trump's second administration, Defense Department
+  webpages describing the code talkers' wartime contributions were removed and later
+  restored, and Ron Begay said he chose not to tell his father about the removal.
 primary_entities:
 - Thomas Begay
 - Ron Begay
@@ -55,7 +75,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -157,113 +178,31 @@ related_stories:
   headline: Thomas Begay served at Iwo Jima before fighting in the Korean War
   publish_date: '2026-12-07'
   relation: related
-  strength: 0.8494
+  strength: 0.8501
 - slug: 2026-12-07-navajo-code-talker-thomas-begay-dies-at-roughly-101
   headline: Navajo Code Talker Thomas Begay dies at roughly 101
   publish_date: '2026-12-07'
   relation: related
-  strength: 0.8471
-- slug: 2026-12-01-new-mexico-breaks-ground-on-farmington-museum-for-navajo-code-talkers
-  headline: New Mexico breaks ground on Farmington museum for Navajo Code Talkers
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.6392
-- slug: 2026-12-05-trump-says-faa-will-keep-john-wayne-in-airport-navigation-codes
-  headline: Trump says FAA will keep John Wayne in airport navigation codes
-  publish_date: '2026-12-05'
-  relation: related
-  strength: 0.5555
-- slug: 2026-11-18-gebhard-galle-pearl-harbor-survivor-dies-at-105-he-saved-four-sailors-in-1942
-  headline: Gebhard Galle, Pearl Harbor survivor, dies at 105; he saved four sailors in 1942
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.5583
-- slug: 2026-11-18-garcia-asks-vance-miller-and-trump-s-sons-among-others-to-preserve-documents
-  headline: Garcia asks Vance, Miller and Trump's sons, among others, to preserve documents
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.5506
+  strength: 0.8478
 - slug: 2026-08-14-phoenix-prepares-to-honor-navajo-code-talkers-on-designated-day
   headline: Phoenix prepares to honor Navajo Code Talkers on designated day
   publish_date: '2026-08-14'
   relation: related
-  strength: 0.7629
-- slug: 2026-11-10-hegseth-ends-months-long-press-silence-with-25-minute-impeachment-defense
-  headline: Hegseth ends months-long press silence with 25-minute impeachment defense
-  publish_date: '2026-11-10'
-  relation: related
-  strength: 0.5493
-- slug: 2026-11-04-navajo-voters-navigate-flood-damaged-roads-to-reach-polling-sites
-  headline: Navajo voters navigate flood-damaged roads to reach polling sites
-  publish_date: '2026-11-04'
-  relation: related
-  strength: 0.551
-- slug: 2026-10-31-trump-says-his-phone-blew-up-after-iowa-and-kansas-rally-cancellations
-  headline: Trump says his phone 'blew up' after Iowa and Kansas rally cancellations
-  publish_date: '2026-10-31'
-  relation: related
-  strength: 0.553
-- slug: 2026-10-22-burgum-orders-removal-of-cadillac-mountain-sign-about-wabanaki-history
-  headline: Burgum orders removal of Cadillac Mountain sign about Wabanaki history
-  publish_date: '2026-10-22'
-  relation: related
-  strength: 0.5635
-- slug: 2026-10-22-hegseth-reportedly-authorizes-dhs-a-seven-month-active-denial-system-loan
-  headline: Hegseth reportedly authorizes DHS a seven-month Active Denial System loan
-  publish_date: '2026-10-22'
-  relation: related
-  strength: 0.5509
-- slug: 2026-09-08-hegseth-orders-polygraph-tests-for-pentagon-officials-to-find-leakers
-  headline: Hegseth orders polygraph tests for Pentagon officials to find leakers
-  publish_date: '2026-09-08'
-  relation: related
-  strength: 0.5532
-- slug: 2026-04-16-suspect-pleads-guilty-to-robbery-in-case-of-missing-navajo-grandmother-ella-mae-
-  headline: Suspect pleads guilty to robbery in case of missing Navajo grandmother Ella Mae Begay
-  publish_date: '2026-04-16'
-  relation: related
-  strength: 0.6165
-- slug: 2026-05-09-suspect-in-navajo-elder-ella-mae-begay-s-disappearance-sentenced-to-5-years
-  headline: Suspect in Navajo elder Ella Mae Begay’s disappearance sentenced to 5 years
-  publish_date: '2026-05-09'
-  relation: related
-  strength: 0.6117
-- slug: 2026-07-17-trump-uses-prime-time-speech-to-allege-election-system-compromised
-  headline: Trump uses prime-time speech to allege election system compromised
-  publish_date: '2026-07-17'
-  relation: related
-  strength: 0.5767
-- slug: 2026-06-18-man-who-robbed-missing-navajo-elder-released-from-prison
-  headline: Man who robbed missing Navajo elder released from prison
-  publish_date: '2026-06-18'
-  relation: related
-  strength: 0.5883
-- slug: 2026-04-04-choctaw-code-talker-descendants-unveil-marker-at-fort-worth-veterans-park
-  headline: Choctaw code talker descendants unveil marker at Fort Worth veterans park
-  publish_date: '2026-04-04'
-  relation: related
-  strength: 0.6031
-- slug: 2026-01-26-army-posthumously-promotes-seven-japanese-american-wwii-soldiers
-  headline: Army posthumously promotes seven Japanese American WWII soldiers
-  publish_date: '2026-01-26'
-  relation: related
-  strength: 0.5852
-- slug: 2026-04-10-judge-rejects-plea-deal-for-missing-navajo-elder-ella-mae-begay-case
-  headline: Judge rejects plea deal for missing Navajo elder Ella Mae Begay case
-  publish_date: '2026-04-10'
-  relation: related
-  strength: 0.5767
+  strength: 0.7641
 image:
   url: /articles/2026-12-07-navajo-code-talker-thomas-begay-receives-recognition-decades-after-his-iwo-jima-.png
-  alt: "Illustration accompanying article: Navajo code talker Thomas Begay receives recognition decades after his Iwo Jima service"
+  alt: 'Illustration accompanying article: Navajo code talker Thomas Begay receives
+    recognition decades after his Iwo Jima service'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## Navajo code talker Thomas Begay receives recognition decades after his Iwo Jima service
 
 **Subtype:** fact

@@ -30,7 +30,8 @@ topic_tags:
 - artificial intelligence
 - market and exchange
 - employment
-storyline_nexus: []
+storyline_nexus:
+- executive-leadership-transitions-at-major-technology-and-telecommunicati
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -190,6 +191,7 @@ related_stories:
   relation: related
   strength: 0.8161
 ---
+
 ## Nvidia reinstates Jensen Huang as governance experts question the precedent
 
 **Subtype:** fact

@@ -2,8 +2,20 @@
 headline: Greene and Carlson criticize Trump after the November 3 midterms
 secondary_headline: Former loyalists point to Iran, Israel and America First
 publish_date: '2026-12-07'
-lede: Former Trump loyalists Marjorie Taylor Greene and Tucker Carlson have criticized Trump after the November 3 midterm elections, citing foreign policy and “America First” commitments. A PeakMetrics analysis for Reuters found that more than 20% of self-described MAGA loyalists questioned the movement’s leadership and direction in the hours following the November 3 election. A dispute involving Laura Loomer and Raquel Debono illustrated infighting within Trump-aligned circles after Loomer publicly claimed multiple MAGA influencers were secretly paid to promote Qatar. The reported fractures concern the Iran war, Israel’s influence on U.S. policy, the Epstein files and Trump’s support for Israel.
-nut_graf: The split matters because The Guardian said loyalty to Trump has always seemed to be MAGA’s most important rule, and public arguments among prominent backers leave the extent of private doubt unresolved. Rich Logis, who founded Leaving Maga, said the movement was weakened but still strong while maintaining that millions of adherents were questioning it in private.
+lede: Former Trump loyalists Marjorie Taylor Greene and Tucker Carlson have criticized
+  Trump after the November 3 midterm elections, citing foreign policy and “America
+  First” commitments. A PeakMetrics analysis for Reuters found that more than 20%
+  of self-described MAGA loyalists questioned the movement’s leadership and direction
+  in the hours following the November 3 election. A dispute involving Laura Loomer
+  and Raquel Debono illustrated infighting within Trump-aligned circles after Loomer
+  publicly claimed multiple MAGA influencers were secretly paid to promote Qatar.
+  The reported fractures concern the Iran war, Israel’s influence on U.S. policy,
+  the Epstein files and Trump’s support for Israel.
+nut_graf: The split matters because The Guardian said loyalty to Trump has always
+  seemed to be MAGA’s most important rule, and public arguments among prominent backers
+  leave the extent of private doubt unresolved. Rich Logis, who founded Leaving Maga,
+  said the movement was weakened but still strong while maintaining that millions
+  of adherents were questioning it in private.
 primary_entities:
 - Donald Trump
 - Marjorie Taylor Greene
@@ -47,7 +59,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -149,104 +162,44 @@ related_stories:
   headline: Conservative outlets split over distancing from Trump after midterms
   publish_date: '2026-11-22'
   relation: related
-  strength: 0.72
+  strength: 0.7202
 - slug: 2026-11-14-midterm-rout-leaves-trump-facing-constrained-final-two-years
   headline: Midterm rout leaves Trump facing constrained final two years
   publish_date: '2026-11-14'
   relation: related
-  strength: 0.6529
+  strength: 0.6534
 - slug: 2026-11-07-maga-coalition-fractures-after-democrats-sweeping-2026-midterm-repudiation
   headline: Maga coalition fractures after Democrats' sweeping 2026 midterm repudiation
   publish_date: '2026-11-07'
   relation: related
-  strength: 0.6759
+  strength: 0.6769
 - slug: 2026-11-06-democratic-wave-ousts-republican-incumbents-as-maga-confronts-historic-defeat
-  headline: Democratic wave ousts Republican incumbents as MAGA confronts historic defeat
+  headline: Democratic wave ousts Republican incumbents as MAGA confronts historic
+    defeat
   publish_date: '2026-11-06'
   relation: related
-  strength: 0.6689
+  strength: 0.6694
 - slug: 2026-11-05-dozens-of-trump-endorsed-republicans-lose-in-2026-midterms
   headline: Dozens of Trump-endorsed Republicans lose in 2026 midterms
   publish_date: '2026-11-05'
   relation: related
-  strength: 0.6535
+  strength: 0.6542
 - slug: 2026-11-04-poll-finds-voters-rejecting-republicans-more-than-embracing-democrats
   headline: Poll finds voters rejecting Republicans more than embracing Democrats
   publish_date: '2026-11-04'
   relation: related
-  strength: 0.6501
-- slug: 2026-11-05-white-house-tells-3-000-conservative-groups-it-is-monitoring-their-statements
-  headline: White House tells 3,000 conservative groups it is monitoring their statements
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.6421
-- slug: 2026-11-02-midterm-voters-weigh-immigration-iran-war-and-economic-pressure
-  headline: Midterm voters weigh immigration, Iran war and economic pressure
-  publish_date: '2026-11-02'
-  relation: related
-  strength: 0.6457
-- slug: 2026-11-01-trump-s-policies-put-republican-congressional-majorities-at-risk-in-the-midterms
-  headline: Trump’s policies put Republican congressional majorities at risk in the midterms
-  publish_date: '2026-11-01'
-  relation: related
-  strength: 0.6463
+  strength: 0.6503
 - slug: 2026-09-29-trump-approval-hits-record-lows-as-2024-backers-break-with-president
   headline: Trump approval hits record lows as 2024 backers break with president
   publish_date: '2026-09-29'
   relation: related
-  strength: 0.7087
+  strength: 0.7083
 - slug: 2026-10-10-trump-launches-rally-blitz-to-boost-gop-midterm-turnout
   headline: Trump launches rally blitz to boost GOP midterm turnout
   publish_date: '2026-10-10'
   relation: related
   strength: 0.6503
-- slug: 2026-09-26-trump-approval-hits-37-lowest-midterm-rating-in-wsj-polling-since-1990
-  headline: Trump approval hits 37%, lowest midterm rating in WSJ polling since 1990
-  publish_date: '2026-09-26'
-  relation: related
-  strength: 0.6728
-- slug: 2026-09-25-republicans-break-with-trump-on-iran-war-and-immigration-ahead-of-midterms
-  headline: Republicans break with Trump on Iran war and immigration ahead of midterms
-  publish_date: '2026-09-25'
-  relation: related
-  strength: 0.6597
-- slug: 2026-06-24-marjorie-taylor-greene-joins-tucker-carlson-in-breaking-with-republican-party
-  headline: Marjorie Taylor Greene joins Tucker Carlson in breaking with Republican Party
-  publish_date: '2026-06-24'
-  relation: related
-  strength: 0.7505
-- slug: 2026-09-17-republicans-break-publicly-with-trump-on-immigration-iran-ahead-of-midterms
-  headline: Republicans break publicly with Trump on immigration, Iran ahead of midterms
-  publish_date: '2026-09-17'
-  relation: related
-  strength: 0.6509
-- slug: 2026-09-19-vulnerable-republicans-push-back-on-trump-over-tariffs-iran-data-centers
-  headline: Vulnerable Republicans push back on Trump over tariffs, Iran, data centers
-  publish_date: '2026-09-19'
-  relation: related
-  strength: 0.6418
-- slug: 2026-09-03-some-gop-lawmakers-publicly-warn-trump-centered-midterm-strategy-risks-defeat
-  headline: Some GOP lawmakers publicly warn Trump-centered midterm strategy risks defeat
-  publish_date: '2026-09-03'
-  relation: related
-  strength: 0.6459
-- slug: 2026-08-24-maga-inc-spends-more-than-800-000-on-graham-runoff-outreach
-  headline: MAGA Inc. spends more than $800,000 on Graham runoff outreach
-  publish_date: '2026-08-24'
-  relation: related
-  strength: 0.6562
-- slug: 2026-03-05-iran-war-shows-cracks-in-trump-s-conservative-media-support
-  headline: Iran war shows cracks in Trump’s conservative media support
-  publish_date: '2026-03-05'
-  relation: related
-  strength: 0.7171
-- slug: 2026-04-11-trump-s-tenuous-iran-exit-plan-is-doing-little-to-heal-gop-rifts
-  headline: Trump’s tenuous Iran exit plan is doing little to heal GOP rifts
-  publish_date: '2026-04-11'
-  relation: related
-  strength: 0.6821
 ---
-
 ## Greene and Carlson criticize Trump after the November 3 midterms
 
 **Subtype:** fact
