@@ -64,9 +64,10 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - BBC News
+  - NPR
   outlet_classes:
   - public_broadcaster
   highest_reliability_tier: 1
@@ -229,3 +230,10 @@ What the schedule produces in practice is unsettled. Martin's expectation is a w
 **Publication date:** 2026-12-07
 **Title:** Wall Street's new 23-hour-a-day trading kicks off in Asia
 **URL:** https://www.bbc.co.uk/news/articles/cm7025epy6n3o
+
+### src_late_e52dd4ede77625c2 — NPR, public_broadcaster, Tier 1, originating
+**Author:** Leila Fadel
+**Publication date:** 2026-12-07
+**Title:** Why 5 major U.S. stock exchanges are extending trading hours
+**URL:** https://www.npr.org/2026/12/07/nx-s1-6065202/why-5-major-u-s-stock-exchanges-are-extending-trading-hours
+**Added after publication:** true

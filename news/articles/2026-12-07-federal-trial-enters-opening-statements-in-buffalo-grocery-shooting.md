@@ -54,10 +54,12 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
+  - NPR
   outlet_classes:
+  - public_broadcaster
   - wire
   highest_reliability_tier: 1
   has_originating: true
@@ -215,3 +217,10 @@ Williams reported from Detroit.
 **Publication date:** 2026-12-07
 **Title:** Federal hate trial to begin for shooter in Buffalo grocery store massacre
 **URL:** https://apnews.com/article/buffalo-grocery-store-death-penalty-payton-gendron-8c44ef5ff3f08e30b78a25d8ac1e847b
+
+### src_late_6783fdd494b186a4 — NPR, public_broadcaster, Tier 1, originating
+**Author:** NPR
+**Publication date:** 2026-12-07
+**Title:** Death penalty trial for gunman in Buffalo supermarket mass shooting begins
+**URL:** https://www.npr.org/2026/12/07/nx-s1-6067280/death-penalty-trial-for-gunman-in-buffalo-supermarket-mass-shooting-begins
+**Added after publication:** true
