@@ -217,6 +217,8 @@ image:
   ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
+analyses:
+- '2026-12-06-miliband-s-settlement-sanctions-could-widen-without-reaching-settlement-finance'
 ---
 ## UK settlement sanctions need broader reach, pro-Palestinian experts say
 
@@ -269,3 +271,8 @@ The scope distinction remains central. The coalition calls for a general ban on 
 **Publication date:** 2026-12-06
 **Title:** UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband
 **URL:** https://www.theguardian.com/politics/2026/dec/06/uk-israeli-settlement-sanctions-pro-palestinian-experts-ed-miliband
+
+---
+
+<!-- analysis-link:2026-12-06-miliband-s-settlement-sanctions-could-widen-without-reaching-settlement-finance -->
+**Going deeper:** [Read MSI's analysis of the UK settlement-finance gap →](/analyses/2026-12-06-miliband-s-settlement-sanctions-could-widen-without-reaching-settlement-finance)

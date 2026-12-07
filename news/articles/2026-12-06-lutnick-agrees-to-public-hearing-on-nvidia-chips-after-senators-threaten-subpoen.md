@@ -64,7 +64,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - NPR
   outlet_classes:
@@ -243,3 +243,10 @@ Shivaram said Trump and his administration were trying to lean into AI, tech dev
 **Publication date:** 2026-12-06
 **Title:** Politics chat: Huang hearing, G20 summit, Schumer's last term
 **URL:** https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term
+
+### src_late_21a9e02a1f8a64b8 — NPR, public_broadcaster, Tier 1, originating
+**Author:** Deepa Shivaram
+**Publication date:** 2026-12-07
+**Title:** Nvidia CEO faces hearing with House Intelligence Committee
+**URL:** https://www.npr.org/2026/12/07/nx-s1-6065244/nvidia-ceo-faces-hearing-with-house-intelligence-committee
+**Added after publication:** true

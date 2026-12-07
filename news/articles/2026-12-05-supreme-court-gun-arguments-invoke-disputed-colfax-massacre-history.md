@@ -178,6 +178,8 @@ image:
   disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
   ai_model: "openrouter:meta/muse-image"
   ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+analyses:
+- '2026-12-05-sauer-s-colfax-analogy-places-racial-context-at-issue-in-gun-case'
 ---
 ## Supreme Court gun arguments invoke disputed Colfax massacre history
 
@@ -222,3 +224,8 @@ At Wednesday’s arguments challenging assault-weapons bans in Cook County, Illi
 **Publication date:** 2026-12-05
 **Title:** At Supreme Court, a small town's name transports a reporter back 4 decades
 **URL:** https://apnews.com/article/racial-massacre-colfax-supreme-court-assault-weapons-91785dd3b8876177f2556473337557f6
+
+---
+
+<!-- analysis-link:2026-12-05-sauer-s-colfax-analogy-places-racial-context-at-issue-in-gun-case -->
+**Going deeper:** [Read MSI's analysis of Colfax analogy and gun-policy context →](/analyses/2026-12-05-sauer-s-colfax-analogy-places-racial-context-at-issue-in-gun-case)
