@@ -48,10 +48,12 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
+  - PBS News
   outlet_classes:
+  - public_broadcaster
   - wire
   highest_reliability_tier: 1
   has_originating: true
@@ -198,3 +200,10 @@ Madigan, 84, reported to a minimum-security prison in West Virginia in October 2
 **Publication date:** 2026-12-07
 **Title:** US Supreme Court declines to review corruption conviction for disgraced Illinois House speaker
 **URL:** https://apnews.com/article/illinois-house-michael-madigan-supreme-court-corruption-13b23be8ed6d516b5008e97608b8b4fa
+
+### src_late_2d8cc58a267233ab — PBS News, public_broadcaster, Tier 1, originating
+**Author:** Cybele Mayes-Osterman
+**Publication date:** 2026-12-07
+**Title:** Supreme Court will not review case of Illinois political leader convicted of corruption
+**URL:** https://www.pbs.org/newshour/nation/supreme-court-will-not-review-case-of-illinois-political-leader-convicted-of-corruption
+**Added after publication:** true
