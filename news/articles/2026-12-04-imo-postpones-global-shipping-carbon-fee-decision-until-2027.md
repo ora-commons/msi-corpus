@@ -175,6 +175,8 @@ related_stories:
   publish_date: '2026-02-11'
   relation: related
   strength: 0.6896
+analyses:
+- '2026-12-04-imo-delay-turns-global-shipping-climate-rules-into-an-investment-test'
 ---
 ## IMO postpones global shipping carbon fee decision until 2027
 
@@ -222,3 +224,8 @@ If governments adopt the regulations next year, they could enter into force in 2
 **Publication date:** 2026-12-04
 **Title:** UN shipping agency puts off carbon fee decision until 2027
 **URL:** https://apnews.com/article/shipping-climate-emissions-imo-460f6d9c433b43f8ccf13e6957cc416a
+
+---
+
+<!-- analysis-link:2026-12-04-imo-delay-turns-global-shipping-climate-rules-into-an-investment-test -->
+**Going deeper:** [Read MSI's analysis of global shipping’s regulatory delay →](/analyses/2026-12-04-imo-delay-turns-global-shipping-climate-rules-into-an-investment-test)
