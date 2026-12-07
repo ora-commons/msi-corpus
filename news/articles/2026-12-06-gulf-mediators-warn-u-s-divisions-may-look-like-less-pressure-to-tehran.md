@@ -65,7 +65,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - The Guardian
   outlet_classes:
@@ -250,6 +250,12 @@ Earlier, [Iran’s top politicians urged an end to the war as the economy deteri
 **Publication date:** 2026-12-06
 **Title:** Gulf mediators urge US Democrats not to let Iran think pressure is lifting
 **URL:** https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure
+
+### src_late_b42d20c9e1887f6b — The Guardian, national_daily, Tier 2, originating
+**Publication date:** 2026-12-07
+**Title:** Pentagon to drop the term ‘friendly fire’ after ‘incorrect targeting’ of US fighter jet near strait of Hormuz – US politics live
+**URL:** https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates
+**Added after publication:** true
 
 ---
 
