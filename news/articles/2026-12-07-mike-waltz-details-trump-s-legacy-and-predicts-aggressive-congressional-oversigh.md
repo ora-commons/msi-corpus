@@ -84,7 +84,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -270,3 +270,10 @@ Trump had already announced Waltz’s selection on Truth Social on Dec. 5 after 
 **Publication date:** 2026-12-07
 **Title:** Waltz makes an unusual pivot from the UN to Trump's briefing room
 **URL:** https://apnews.com/article/trump-mike-waltz-press-secretary-585ecf4dd992bdc276c59fe574f01326
+
+### src_late_cf1682a8a0db46fd — Associated Press, wire, Tier 1, originating
+**Author:** Collin Binkley, Associated Press
+**Publication date:** 2026-12-07
+**Title:** From Congress to the Situation Room to the UN, Mike Waltz is about to take on Trump's briefing room
+**URL:** https://www.pbs.org/newshour/politics/from-congress-to-the-situation-room-to-the-un-mike-waltz-is-about-to-take-on-trumps-briefing-room
+**Added after publication:** true
