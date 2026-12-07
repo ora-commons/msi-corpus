@@ -194,6 +194,8 @@ related_stories:
   publish_date: '2026-11-22'
   relation: related
   strength: 0.6636
+analyses:
+- '2026-12-05-trump-bolton-split-shows-shared-iran-tactic-competing-control'
 ---
 ## Trump and Bolton split over foreign policy on Iran, Afghanistan and North Korea
 
@@ -240,3 +242,8 @@ The Guardian assessed that Bolton was unlikely to receive similar leniency, citi
 **Publication date:** 2026-12-05
 **Title:** Prison beckons for John Bolton, hawk’s hawk whose dalliance with Trump turned sour
 **URL:** https://www.theguardian.com/us-news/2026/dec/05/john-bolton-trump-adviser-prison
+
+---
+
+<!-- analysis-link:2026-12-05-trump-bolton-split-shows-shared-iran-tactic-competing-control -->
+**Going deeper:** [Read MSI's analysis of Trump and Bolton’s competing interests →](/analyses/2026-12-05-trump-bolton-split-shows-shared-iran-tactic-competing-control)

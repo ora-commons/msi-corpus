@@ -181,6 +181,8 @@ related_stories:
   publish_date: '2026-12-04'
   relation: related
   strength: 0.8394
+analyses:
+- '2026-12-05-army-execution-plan-hinges-on-kansas-ruling-and-unreported-procedures'
 ---
 ## Army prepares to execute Nidal Hasan by firing squad at Fort Hood
 
@@ -223,3 +225,8 @@ MSI previously reported that the [Supreme Court rejected Hasan's emergency appea
 **Publication date:** 2026-12-05
 **Title:** Nidal Hasan set to die by firing squad for killing 13 at Fort Hood
 **URL:** https://apnews.com/article/nidal-hasan-firing-squad-execution-fort-hood-b51d6938e90e97eff319af229f0a2487
+
+---
+
+<!-- analysis-link:2026-12-05-army-execution-plan-hinges-on-kansas-ruling-and-unreported-procedures -->
+**Going deeper:** [Read MSI's analysis of the Army's Hasan execution plan →](/analyses/2026-12-05-army-execution-plan-hinges-on-kansas-ruling-and-unreported-procedures)
