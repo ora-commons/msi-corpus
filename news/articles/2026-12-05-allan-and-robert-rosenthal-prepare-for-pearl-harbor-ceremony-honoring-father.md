@@ -58,7 +58,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -208,3 +208,10 @@ On Monday, the brothers plan to join veterans and family members for the 85th an
 **Publication date:** 2026-12-05
 **Title:** Sons of a Pearl Harbor survivor say a night out before the attack likely saved his life
 **URL:** https://apnews.com/article/peal-harbor-85th-anniversary-bdcb5ff963424e3de567ae9930bf3548
+
+### src_late_74bb6748835c8bf5 — Associated Press, wire, Tier 1, originating
+**Author:** Russ Bynum, Associated Press
+**Publication date:** 2026-12-07
+**Title:** How a fateful night out 85 years ago may have saved an Army private's life from Pearl Harbor attack
+**URL:** https://www.pbs.org/newshour/nation/how-a-fateful-night-out-85-years-ago-may-have-saved-an-army-privates-life-from-pearl-harbor-attack
+**Added after publication:** true

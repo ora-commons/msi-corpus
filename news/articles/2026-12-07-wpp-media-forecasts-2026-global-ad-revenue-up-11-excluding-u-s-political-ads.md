@@ -56,7 +56,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - The Wall Street Journal
   outlet_classes:
@@ -205,3 +205,10 @@ The size of the market is a constraint of its own. "It's always difficult to con
 **Publication date:** 2026-12-07
 **Title:** AI Helps Spur Ad Growth to Higher-Than-Expected 11% in 2026, New Forecast Says
 **URL:** https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998
+
+### src_late_4a88603dc803090e — The Wall Street Journal, national_daily, Tier 1, originating
+**Author:** Nat Ives, WSJ Leadership Institute
+**Publication date:** 2026-12-07
+**Title:** Global Ad Spending Surges 11% This Year, With AI and Commerce Fueling a Boom
+**URL:** https://www.wsj.com/cmo-today/global-ad-spending-surges-11-this-year-with-ai-and-commerce-fueling-a-boom-a56486c9
+**Added after publication:** true
