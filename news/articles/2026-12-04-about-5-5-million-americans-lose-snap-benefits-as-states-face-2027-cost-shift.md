@@ -214,6 +214,8 @@ related_stories:
   publish_date: '2026-11-16'
   relation: related
   strength: 0.795
+analyses:
+- '2026-12-04-congress-shifts-snap-costs-to-states-as-usda-proposes-narrower-eligibility'
 ---
 ## About 5.5 million Americans lose SNAP benefits as states face 2027 cost shift
 
@@ -264,3 +266,8 @@ MSI [previously reported the USDA proposal’s projected enrollment effects and 
 **Publication date:** 2026-12-04
 **Title:** Amid rising hunger, Trump changes could push millions more off federal food aid
 **URL:** https://www.newsfromthestates.com/article/amid-rising-hunger-trump-changes-could-push-millions-more-federal-food-aid
+
+---
+
+<!-- analysis-link:2026-12-04-congress-shifts-snap-costs-to-states-as-usda-proposes-narrower-eligibility -->
+**Going deeper:** [Read MSI's analysis of SNAP’s federal-state cost shift →](/analyses/2026-12-04-congress-shifts-snap-costs-to-states-as-usda-proposes-narrower-eligibility)
