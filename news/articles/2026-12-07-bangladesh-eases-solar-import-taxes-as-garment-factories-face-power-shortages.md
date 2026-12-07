@@ -210,6 +210,8 @@ related_stories:
   publish_date: '2026-05-12'
   relation: related
   strength: 0.669
+analyses:
+- '2026-12-07-bangladesh-s-solar-package-faces-factory-constraints-on-finance-and-grid-rules'
 ---
 ## Bangladesh eases solar import taxes as garment factories face power shortages
 
@@ -274,3 +276,8 @@ MSI previously reported that [Iran war disruptions had driven fuel shortages in 
 **Publication date:** 2026-12-07
 **Title:** Bangladesh speeds incentives for solar energy for garment makers
 **URL:** https://apnews.com/article/bangladesh-garment-factory-renewable-solar-1a448f937d2f3e9ab55617796ecb21ac
+
+---
+
+<!-- analysis-link:2026-12-07-bangladesh-s-solar-package-faces-factory-constraints-on-finance-and-grid-rules -->
+**Going deeper:** [Read MSI's analysis of Bangladesh's rooftop solar transition →](/analyses/2026-12-07-bangladesh-s-solar-package-faces-factory-constraints-on-finance-and-grid-rules)

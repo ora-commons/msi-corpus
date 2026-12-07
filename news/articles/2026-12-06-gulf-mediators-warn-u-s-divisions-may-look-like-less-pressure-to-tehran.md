@@ -201,6 +201,8 @@ related_stories:
   publish_date: '2026-09-27'
   relation: related
   strength: 0.7718
+analyses:
+- '2026-12-06-gulf-mediators-identify-a-signal-gap-in-u-s-pressure-on-iran'
 ---
 ## Gulf mediators warn U.S. divisions may look like less pressure to Tehran
 
@@ -248,3 +250,8 @@ Earlier, [Iran’s top politicians urged an end to the war as the economy deteri
 **Publication date:** 2026-12-06
 **Title:** Gulf mediators urge US Democrats not to let Iran think pressure is lifting
 **URL:** https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure
+
+---
+
+<!-- analysis-link:2026-12-06-gulf-mediators-identify-a-signal-gap-in-u-s-pressure-on-iran -->
+**Going deeper:** [Read MSI's analysis of the U.S.-Iran pressure signal gap →](/analyses/2026-12-06-gulf-mediators-identify-a-signal-gap-in-u-s-pressure-on-iran)

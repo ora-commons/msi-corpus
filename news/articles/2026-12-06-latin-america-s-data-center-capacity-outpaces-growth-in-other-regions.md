@@ -212,6 +212,8 @@ related_stories:
   publish_date: '2026-10-14'
   relation: related
   strength: 0.6721
+analyses:
+- '2026-12-06-data-center-growth-tests-latin-america-s-development-bargain'
 ---
 ## Latin America's data-center capacity outpaces growth in other regions
 
@@ -263,3 +265,8 @@ The practical questions remained unresolved. New transmission lines would be req
 **Publication date:** 2026-12-06
 **Title:** Eager Latin America Is a World Away From the Data-Center Backlash
 **URL:** https://www.wsj.com/tech/ai/eager-latin-america-is-a-world-away-from-the-data-center-backlash-d2f50308
+
+---
+
+<!-- analysis-link:2026-12-06-data-center-growth-tests-latin-america-s-development-bargain -->
+**Going deeper:** [Read MSI's analysis of Latin America’s data-center development bargain →](/analyses/2026-12-06-data-center-growth-tests-latin-america-s-development-bargain)

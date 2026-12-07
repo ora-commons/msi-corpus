@@ -154,6 +154,8 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories: []
+analyses:
+- '2026-12-06-westminster-s-3bn-vote-tests-whether-safety-work-preserves-restoration-options'
 ---
 ## MPs to take free vote on first £3bn phase of Westminster restoration
 
@@ -204,3 +206,8 @@ A UK parliament spokesperson said the health, safety and wellbeing of everyone w
 **Publication date:** 2026-12-06
 **Title:** Unions urge MPs to back plan of up to £40bn for parliament – or put lives at risk
 **URL:** https://www.theguardian.com/uk-news/2026/dec/06/unions-palace-of-westminster-modernise
+
+---
+
+<!-- analysis-link:2026-12-06-westminster-s-3bn-vote-tests-whether-safety-work-preserves-restoration-options -->
+**Going deeper:** [Read MSI's analysis of Westminster’s staged restoration vote →](/analyses/2026-12-06-westminster-s-3bn-vote-tests-whether-safety-work-preserves-restoration-options)

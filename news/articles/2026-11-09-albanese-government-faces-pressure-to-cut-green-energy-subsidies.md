@@ -37,7 +37,8 @@ topic_tags:
 - economy
 - government
 - environment
-storyline_nexus: []
+storyline_nexus:
+- albanese-government-subsidy-reforms
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -168,6 +169,7 @@ related_stories:
   relation: related
   strength: 0.6603
 ---
+
 ## Albanese government faces pressure to cut green energy subsidies
 
 **Subtype:** fact

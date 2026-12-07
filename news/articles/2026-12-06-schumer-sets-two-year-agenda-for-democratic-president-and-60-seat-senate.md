@@ -198,6 +198,8 @@ related_stories:
   publish_date: '2026-12-01'
   relation: related
   strength: 0.7571
+analyses:
+- '2026-12-06-schumer-links-senate-control-to-a-2028-succession-plan'
 ---
 ## Schumer sets two-year agenda for Democratic president and 60-seat Senate
 
@@ -246,3 +248,8 @@ Schumer’s two-year plan links governing objectives to political succession. He
 **Publication date:** 2026-12-06
 **Title:** Chuck Schumer will use the next two years to usher in ‘Rooseveltian’ era
 **URL:** https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-senate-retirement
+
+---
+
+<!-- analysis-link:2026-12-06-schumer-links-senate-control-to-a-2028-succession-plan -->
+**Going deeper:** [Read MSI's analysis of Schumer’s 2028 Senate strategy →](/analyses/2026-12-06-schumer-links-senate-control-to-a-2028-succession-plan)
