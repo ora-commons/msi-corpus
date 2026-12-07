@@ -28,7 +28,8 @@ topic_tags:
 - politics
 - government
 - political process
-storyline_nexus: []
+storyline_nexus:
+- the-race-for-chuck-schumer-s-senate-seat
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -191,6 +192,7 @@ related_stories:
   relation: related
   strength: 0.6951
 ---
+
 ## Ocasio-Cortez could try both presidential and Senate routes in sequence
 
 **Subtype:** fact

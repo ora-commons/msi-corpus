@@ -32,6 +32,7 @@ topic_tags:
 - government
 storyline_nexus:
 - senate-democratic-leadership
+- the-race-for-chuck-schumer-s-senate-seat
 storyline_continuity:
   decision: direct
   selected_prior_ids:
@@ -200,6 +201,7 @@ related_stories:
   relation: related
   strength: 0.7243
 ---
+
 ## Schumer announces 2028 Senate retirement on December 6 and explains decision
 
 **Subtype:** fact
