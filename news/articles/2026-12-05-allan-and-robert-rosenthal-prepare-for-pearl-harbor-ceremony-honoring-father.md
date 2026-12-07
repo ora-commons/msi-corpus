@@ -32,7 +32,8 @@ topic_tags:
 - armed conflict
 - human interest
 - family
-storyline_nexus: []
+storyline_nexus:
+- pearl-harbor-survivors-and-their-stories
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -154,14 +155,19 @@ draft: false
 related_stories: []
 image:
   url: /articles/2026-12-05-allan-and-robert-rosenthal-prepare-for-pearl-harbor-ceremony-honoring-father.png
-  alt: "Illustration accompanying article: Allan and Robert Rosenthal prepare for Pearl Harbor ceremony honoring father"
+  alt: 'Illustration accompanying article: Allan and Robert Rosenthal prepare for
+    Pearl Harbor ceremony honoring father'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
+
 ## Allan and Robert Rosenthal prepare for Pearl Harbor ceremony honoring father
 
 **Subtype:** fact

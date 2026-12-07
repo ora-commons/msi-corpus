@@ -30,7 +30,8 @@ primary_themes:
 - military remembrance
 topic_tags:
 - human interest
-storyline_nexus: []
+storyline_nexus:
+- pearl-harbor-survivors-and-their-stories
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -167,6 +168,7 @@ related_stories:
   relation: related
   strength: 0.6807
 ---
+
 ## Gebhard Galle, Pearl Harbor survivor, dies at 105; he saved four sailors in 1942
 
 **Subtype:** fact
