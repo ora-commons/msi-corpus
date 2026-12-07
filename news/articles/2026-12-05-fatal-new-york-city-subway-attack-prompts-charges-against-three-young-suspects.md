@@ -37,7 +37,8 @@ topic_tags:
 - prosecution
 - law enforcement
 - judiciary
-storyline_nexus: []
+storyline_nexus:
+- brooklyn-subway-killing-of-chef-liang-jie-cai
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -168,6 +169,7 @@ related_stories:
   relation: related
   strength: 0.6566
 ---
+
 ## Fatal New York City subway attack prompts charges against three young suspects
 
 **Subtype:** fact

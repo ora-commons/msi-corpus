@@ -43,7 +43,8 @@ primary_themes:
 - Youth violence
 topic_tags:
 - crime
-storyline_nexus: []
+storyline_nexus:
+- brooklyn-subway-killing-of-chef-liang-jie-cai
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -185,6 +186,7 @@ related_stories:
   relation: related
   strength: 0.8365
 ---
+
 ## Subway video and family appeal detail Liang Jie Cai attack
 
 **Subtype:** fact

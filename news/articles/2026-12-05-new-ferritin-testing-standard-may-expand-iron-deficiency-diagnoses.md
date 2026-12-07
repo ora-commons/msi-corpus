@@ -55,7 +55,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -219,3 +219,10 @@ Dietary changes can help. Experts listed dark-green leafy vegetables, nuts, seed
 **Publication date:** 2026-12-05
 **Title:** Ferritin tests are newly recommended for checking iron deficiency
 **URL:** https://apnews.com/article/iron-deficiency-ferritin-test-standard-e7f2c8f75748e84ad0dbf93016cb4f85
+
+### src_late_b7e8db3464e7a534 — Associated Press, wire, Tier 1, originating
+**Author:** Mike Stobbe, Associated Press
+**Publication date:** 2026-12-07
+**Title:** More Americans will be diagnosed with iron deficiency under new guidelines
+**URL:** https://www.pbs.org/newshour/health/more-americans-will-be-diagnosed-with-iron-deficiency-under-new-guidelines
+**Added after publication:** true

@@ -26,7 +26,8 @@ primary_themes:
 - New York City transit safety
 topic_tags:
 - crime
-storyline_nexus: []
+storyline_nexus:
+- brooklyn-subway-killing-of-chef-liang-jie-cai
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -152,6 +153,7 @@ related_stories:
   relation: related
   strength: 0.6635
 ---
+
 ## Brooklyn chef Jacky Jie Cai Liang reportedly dies after subway assault
 
 **Subtype:** fact

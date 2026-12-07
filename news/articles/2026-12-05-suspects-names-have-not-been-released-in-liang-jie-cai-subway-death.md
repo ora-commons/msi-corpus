@@ -31,7 +31,8 @@ primary_themes:
 - Community response to a transit death
 topic_tags:
 - crime
-storyline_nexus: []
+storyline_nexus:
+- brooklyn-subway-killing-of-chef-liang-jie-cai
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -168,6 +169,7 @@ related_stories:
   relation: related
   strength: 0.8345
 ---
+
 ## Suspects’ names have not been released in Liang Jie Cai subway death
 
 **Subtype:** fact

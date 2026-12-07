@@ -29,7 +29,8 @@ primary_themes:
 - Prosecutorial charging decision
 topic_tags:
 - crime
-storyline_nexus: []
+storyline_nexus:
+- brooklyn-subway-killing-of-chef-liang-jie-cai
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -161,6 +162,7 @@ related_stories:
   relation: related
   strength: 0.8246
 ---
+
 ## New York City march calls for justice after Liang Jie Cai subway killing
 
 **Subtype:** fact
