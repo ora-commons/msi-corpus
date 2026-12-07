@@ -2,8 +2,23 @@
 headline: Pentagon scales back military sexual assault prevention under Hegseth
 secondary_headline: Military prevention hiring expected to finish by late 2030
 publish_date: '2026-12-07'
-lede: Pete Hegseth’s Pentagon has reduced staffing, delayed hiring and canceled a five-year evaluation of the military’s sexual assault prevention program, according to a ProPublica investigation published Dec. 7, 2026. The Pentagon says it will need two additional years, until late 2030, to put all 2,500 prevention specialists in place, while more than 30 survivors, advocates, prevention workers, lawyers, policy experts and researchers told ProPublica that the urgency to address sexual violence had slipped away under Hegseth. The Pentagon says it remains committed to preventing sexual assault and harassment and cites an estimate that 20,000 of 1.3 million active-duty troops experienced assault in fiscal 2025, nearly 30% fewer than in fiscal 2023.
-nut_graf: The prevention system was built after the murder of Army Spc. Vanessa Guillén and a 2021 commission finding that commanders gave sexual harassment and assault less attention than broken vehicles. The Pentagon cites a lower survey estimate and requested $1.07 billion for its broader fiscal 2027 sexual assault prevention and response budget, a 5% increase over the prior year, while former workers and survivor advocates say the changes have pushed the program backward and the canceled evaluation left the reforms’ effectiveness undetermined.
+lede: Pete Hegseth’s Pentagon has reduced staffing, delayed hiring and canceled a
+  five-year evaluation of the military’s sexual assault prevention program, according
+  to a ProPublica investigation published Dec. 7, 2026. The Pentagon says it will
+  need two additional years, until late 2030, to put all 2,500 prevention specialists
+  in place, while more than 30 survivors, advocates, prevention workers, lawyers,
+  policy experts and researchers told ProPublica that the urgency to address sexual
+  violence had slipped away under Hegseth. The Pentagon says it remains committed
+  to preventing sexual assault and harassment and cites an estimate that 20,000 of
+  1.3 million active-duty troops experienced assault in fiscal 2025, nearly 30% fewer
+  than in fiscal 2023.
+nut_graf: The prevention system was built after the murder of Army Spc. Vanessa Guillén
+  and a 2021 commission finding that commanders gave sexual harassment and assault
+  less attention than broken vehicles. The Pentagon cites a lower survey estimate
+  and requested $1.07 billion for its broader fiscal 2027 sexual assault prevention
+  and response budget, a 5% increase over the prior year, while former workers and
+  survivor advocates say the changes have pushed the program backward and the canceled
+  evaluation left the reforms’ effectiveness undetermined.
 primary_entities:
 - Pete Hegseth
 - Defense Department
@@ -47,7 +62,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -146,107 +162,47 @@ cross_article_links:
 draft: false
 related_stories:
 - slug: 2026-11-25-pentagon-hires-contractors-for-military-school-audit-and-classical-p-e-pilot
-  headline: Pentagon hires contractors for military school audit and classical P.E. pilot
+  headline: Pentagon hires contractors for military school audit and classical P.E.
+    pilot
   publish_date: '2026-11-25'
   relation: related
-  strength: 0.6806
+  strength: 0.6799
+- slug: 2026-11-10-pete-hegseth-defends-iran-war-as-lawmakers-consider-his-impeachment
+  headline: Pete Hegseth defends Iran war as lawmakers consider his impeachment
+  publish_date: '2026-11-10'
+  relation: related
+  strength: 0.6707
 - slug: 2026-11-07-hegseth-s-team-prepares-response-to-possible-house-impeachment-vote
   headline: Hegseth's team prepares response to possible House impeachment vote
   publish_date: '2026-11-07'
   relation: related
-  strength: 0.6739
+  strength: 0.6725
 - slug: 2026-10-30-hegseth-dismisses-army-general-who-oversaw-pentagon-planning
   headline: Hegseth dismisses Army general who oversaw Pentagon planning
   publish_date: '2026-10-30'
   relation: related
-  strength: 0.6747
+  strength: 0.675
 - slug: 2026-09-29-hegseth-to-announce-20-cut-to-general-admiral-positions
   headline: Hegseth to announce 20% cut to general, admiral positions
   publish_date: '2026-09-29'
   relation: related
-  strength: 0.7348
+  strength: 0.7338
 - slug: 2026-09-30-hegseth-calls-press-coverage-treason-says-flag-officer-corps-cut-10
   headline: Hegseth calls press coverage 'treason,' says flag-officer corps cut 10%
   publish_date: '2026-09-30'
   relation: related
-  strength: 0.7286
+  strength: 0.7262
 - slug: 2026-09-30-hegseth-confirms-20-reduction-in-generals-admirals-at-quantico-address
   headline: Hegseth confirms 20% reduction in generals, admirals at Quantico address
   publish_date: '2026-09-30'
   relation: related
-  strength: 0.713
+  strength: 0.7117
 - slug: 2026-09-30-at-least-20-generals-admirals-departed-under-hegseth
   headline: At least 20 generals, admirals departed under Hegseth
   publish_date: '2026-09-30'
   relation: related
-  strength: 0.7088
-- slug: 2026-09-30-hegseth-attacks-press-doubles-general-officer-cut-at-quantico
-  headline: Hegseth attacks press, doubles general-officer cut at Quantico
-  publish_date: '2026-09-30'
-  relation: related
-  strength: 0.6981
-- slug: 2026-09-22-hegseth-announces-battlefield-style-officer-promotion-assessment
-  headline: Hegseth announces battlefield-style officer promotion assessment
-  publish_date: '2026-09-22'
-  relation: related
-  strength: 0.7091
-- slug: 2026-09-19-pentagon-defends-hegseth-s-record-as-senate-panel-opposes-army-pick
-  headline: Pentagon defends Hegseth's record as Senate panel opposes Army pick
-  publish_date: '2026-09-19'
-  relation: related
-  strength: 0.7076
-- slug: 2026-08-21-pentagon-reports-continued-decline-in-unwanted-sexual-contact-among-troops
-  headline: Pentagon reports continued decline in unwanted sexual contact among troops
-  publish_date: '2026-08-21'
-  relation: related
-  strength: 0.7407
-- slug: 2026-09-15-pentagon-sets-physical-standards-for-hegseth-s-september-speech
-  headline: Pentagon sets physical standards for Hegseth's September speech
-  publish_date: '2026-09-15'
-  relation: related
-  strength: 0.6897
-- slug: 2026-09-18-pentagon-mandates-testosterone-screening-for-service-members-over-30
-  headline: Pentagon mandates testosterone screening for service members over 30
-  publish_date: '2026-09-18'
-  relation: related
-  strength: 0.6807
-- slug: 2026-08-28-hegseth-may-reconvene-top-military-leaders-at-quantico-this-year
-  headline: Hegseth may reconvene top military leaders at Quantico this year
-  publish_date: '2026-08-28'
-  relation: related
-  strength: 0.6907
-- slug: 2026-07-15-hegseth-orders-testosterone-screening-for-troops-30-and-older
-  headline: Hegseth orders testosterone screening for troops 30 and older
-  publish_date: '2026-07-15'
-  relation: related
-  strength: 0.7227
-- slug: 2026-09-03-pentagon-extends-middle-east-deployments-as-iran-conflict-enters-seventh-month
-  headline: Pentagon extends Middle East deployments as Iran conflict enters seventh month
-  publish_date: '2026-09-03'
-  relation: related
-  strength: 0.6712
-- slug: 2026-03-05-hegseth-moves-to-end-wokeness-in-military-education-severing-ivy-ties
-  headline: Hegseth moves to end “wokeness” in military education, severing Ivy ties
-  publish_date: '2026-03-05'
-  relation: related
-  strength: 0.7374
-- slug: 2026-06-10-pentagon-held-far-fewer-briefings-during-iran-war-review-finds
-  headline: Pentagon held far fewer briefings during Iran war, review finds
-  publish_date: '2026-06-10'
-  relation: related
-  strength: 0.6929
-- slug: 2026-06-02-hegseth-blocked-nine-air-force-colonel-promotions-delayed-dozens-more
-  headline: Hegseth blocked nine Air Force colonel promotions, delayed dozens more
-  publish_date: '2026-06-02'
-  relation: related
-  strength: 0.6923
-- slug: 2026-06-03-hegseth-removes-all-women-some-black-officers-from-navy-promotion-list
-  headline: Hegseth removes all women, some Black officers from Navy promotion list
-  publish_date: '2026-06-03'
-  relation: related
-  strength: 0.6913
+  strength: 0.7073
 ---
-
 ## Pentagon scales back military sexual assault prevention under Hegseth
 
 **Subtype:** fact
