@@ -1,7 +1,9 @@
 ---
 headline: The Voucher Plan Dissolves Public Housing
 publish_date: '2026-12-06'
-lede: The plan for Fulton and Elliott-Chelsea does not merely rebuild public housing; it dissolves the institution, puts construction in private developers’ hands, and makes the tenants’ claim dependent on vouchers in a mixed-income building.
+lede: The plan for Fulton and Elliott-Chelsea does not merely rebuild public housing;
+  it dissolves the institution, puts construction in private developers’ hands, and
+  makes the tenants’ claim dependent on vouchers in a mixed-income building.
 pen_name: wendell-burke
 primary_entities: []
 primary_themes: []
@@ -15,7 +17,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -37,7 +40,27 @@ cross_article_links:
   confidence: high
 draft: false
 backlog_release: true
+image:
+  url: /cartoons/the-voucher-plan-dissolves-public-housing.png
+  alt: 'Editorial cartoon by Hector Rentier: The Voucher Plan Dissolves Public Housing'
+  caption: Tenants may get apartments. The public housing institution still disappears.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-12-06T22:16:34-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: 'Square 1:1 single panel in dense Nast-style wood engraving: heavy cross-hatch,
+    strong black masses, carved white faces, and exactly one restrained sepia accent
+    (#6B4226) on the small Section 8 ticket.'
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-06-hector-paired-with-2026-12-06-wendell-burke-us-news-2026-dec-05-new-york-city-public
 ---
+
+![Editorial cartoon by Hector Rentier: The Voucher Plan Dissolves Public Housing](/cartoons/the-voucher-plan-dissolves-public-housing.png)
+*Tenants may get apartments. The public housing institution still disappears.*
 
 The plan for Fulton and Elliott-Chelsea does not merely rebuild public housing; it dissolves the institution, puts construction in private developers’ hands, and makes the tenants’ claim dependent on vouchers in a mixed-income building. [Main Street Independent’s report](https://mainstreetindependent.com/articles/2026-12-06-fulton-and-elliott-chelsea-redevelopment-plan-shifts-to-section-8-vouchers/), drawing on [The Guardian’s account](https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally), describes the mechanism: private developers would build mixed-income units on the razed site, the development would shift from Section 9 public housing to a Section 8 voucher model, and tenants have been promised apartments in the replacement. The administrative words hide the institutional fact: the tenant’s claim is recast as a voucher-backed tenancy, not as a durable claim on public housing. That is the betrayal in one plan: the public promise is made to survive through private control.
 

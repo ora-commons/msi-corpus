@@ -1,7 +1,9 @@
 ---
-headline: Equal Opportunity Without Enforcement Is Employer Discretion With Better Branding
+headline: Equal Opportunity Without Enforcement Is Employer Discretion With Better
+  Branding
 publish_date: '2026-12-06'
-lede: Equal opportunity without enforceable power is employer discretion with better branding.
+lede: Equal opportunity without enforceable power is employer discretion with better
+  branding.
 pen_name: carla-marks
 primary_entities:
 - Tom Athron
@@ -44,7 +46,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -65,7 +68,28 @@ cross_article_links:
   strength: 1.0
   confidence: high
 draft: false
+image:
+  url: /cartoons/equal-opportunity-without-enforcement-is-employer.png
+  alt: 'Editorial cartoon by Hector Rentier: Equal Opportunity Without Enforcement
+    Is Employer Discretion With Better Branding'
+  caption: The taskforce brought minutes. The gate stayed private.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-12-06T22:18:37-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:google/gemini-3.1-flash-image
+  ai_prompt: Square 1:1 single-panel wood engraving in the Nast tradition, staged
+    inside the documented Piccadilly launch of Fortnum & Mason. At center, Tom Athron,
+    rendered as a fully individuated public executiv
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-06-hector-paired-with-2026-12-06-carla-marks-dec-06-fortnum-mason-boss-diversity-init
 ---
+
+![Editorial cartoon by Hector Rentier: Equal Opportunity Without Enforcement Is Employer Discretion With Better Branding](/cartoons/equal-opportunity-without-enforcement-is-employer.png)
+*The taskforce brought minutes. The gate stayed private.*
 
 Equal opportunity without enforceable power is employer discretion with better branding. At a launch inside Fortnum & Mason’s Piccadilly store, [dozens of British business leaders formed a taskforce to defend and strengthen the Equality Act 2010](https://mainstreetindependent.com/articles/2026-12-06-equality-act-taskforce-launches-at-fortnum-mason/), and chief executive Tom Athron vowed to double down on inclusive hiring after watching American companies rapidly dismantle their programs following Donald Trump’s reelection in 2024. The taskforce’s case is straightforward: the law bars discrimination on specified grounds and permits internships for underrepresented groups. The legal floor is right. The enforcement machinery is what is missing.
 

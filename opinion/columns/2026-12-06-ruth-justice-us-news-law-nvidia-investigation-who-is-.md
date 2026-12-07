@@ -1,7 +1,8 @@
 ---
 headline: Nvidia Restored Huang Before Hiring Kim
 publish_date: '2026-12-06'
-lede: Nvidia restored Jensen Huang before it hired Joon Kim to investigate him, and the same board did both.
+lede: Nvidia restored Jensen Huang before it hired Joon Kim to investigate him, and
+  the same board did both.
 pen_name: ruth-justice
 primary_entities:
 - Joon Kim
@@ -39,7 +40,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -60,7 +62,28 @@ cross_article_links:
   strength: 0.9157
   confidence: high
 draft: false
+image:
+  url: /cartoons/nvidia-restored-huang-before-hiring-kim.png
+  alt: 'Editorial cartoon by Hector Rentier: Nvidia Restored Huang Before Hiring Kim'
+  caption: They restored the chief, hired someone to investigate him, and kept control
+    of the inquiry.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-12-06T22:14:30-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: 'Square 1:1 single-panel editorial wood engraving in dense Nast-style
+    cross-hatch, with strong outline hierarchy, pure black masses, and exactly one
+    restrained sepia accent (#6B4226) on a “SAME BOARD” '
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-06-hector-paired-with-2026-12-06-ruth-justice-us-news-law-nvidia-investigation-who-is-
 ---
+
+![Editorial cartoon by Hector Rentier: Nvidia Restored Huang Before Hiring Kim](/cartoons/nvidia-restored-huang-before-hiring-kim.png)
+*They restored the chief, hired someone to investigate him, and kept control of the inquiry.*
 
 Nvidia restored Jensen Huang before it hired Joon Kim to investigate him, and the same board did both. The board unanimously accepted Huang’s resignation, said it would not reinstate him, and then gave him his job back at the Trump administration’s urging. Government officials found no evidence that Huang had broken the law or posed a national-security risk. The board restored him anyway.
 
