@@ -2,8 +2,19 @@
 headline: Five US stock exchanges begin 23-hour trading week for Asia-based investors
 secondary_headline: Dan Ives warns of volatility and thin liquidity in off-hours trading
 publish_date: '2026-12-07'
-lede: Five US stock exchanges, including the technology-heavy Nasdaq, began trading US shares nearly around the clock on Sunday evening at 21:00 ET, opening the market to investors in Asia during their own working day. Investors can now buy and sell shares in some of the world's biggest companies 23 hours a day, five days a week. Intercontinental Exchange's NYSE Arca, Cboe EDGX, MEMX and 24X will also adopt the extended hours, with the week running to 20:00 ET on Friday and a one-hour break each evening for maintenance.
-nut_graf: The schedule change reshapes who can reach US equity markets and when, arriving as artificial-intelligence-related shares have swung sharply on investor concern about trillions of dollars of technology spending. Exchange leadership argues that longer sessions will add liquidity and reduce volatility; other investors argue the opposite, warning that off-hours trading thins the order book and makes prices harder to read.
+lede: Five US stock exchanges, including the technology-heavy Nasdaq, began trading
+  US shares nearly around the clock on Sunday evening at 21:00 ET, opening the market
+  to investors in Asia during their own working day. Investors can now buy and sell
+  shares in some of the world's biggest companies 23 hours a day, five days a week.
+  Intercontinental Exchange's NYSE Arca, Cboe EDGX, MEMX and 24X will also adopt the
+  extended hours, with the week running to 20:00 ET on Friday and a one-hour break
+  each evening for maintenance.
+nut_graf: The schedule change reshapes who can reach US equity markets and when, arriving
+  as artificial-intelligence-related shares have swung sharply on investor concern
+  about trillions of dollars of technology spending. Exchange leadership argues that
+  longer sessions will add liquidity and reduce volatility; other investors argue
+  the opposite, warning that off-hours trading thins the order book and makes prices
+  harder to read.
 primary_entities:
 - Nasdaq
 - NYSE
@@ -49,7 +60,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -151,104 +163,34 @@ related_stories:
   headline: Five US stock exchanges to begin 23-hour trading on Sunday
   publish_date: '2026-12-04'
   relation: related
-  strength: 0.8875
+  strength: 0.8876
 - slug: 2026-12-06-investors-to-get-nbbo-quotes-across-four-trading-blocks
   headline: Investors to get NBBO quotes across four trading blocks
   publish_date: '2026-12-06'
   relation: related
-  strength: 0.8211
+  strength: 0.821
 - slug: 2026-12-06-just-0-8-of-trading-came-through-brokerages-and-investment-banks-overnight
   headline: Just 0.8% of trading came through brokerages and investment banks overnight
   publish_date: '2026-12-06'
   relation: related
-  strength: 0.6774
-- slug: 2026-11-30-ai-driven-sell-off-pushes-global-stocks-toward-worst-month-since-march
-  headline: AI-driven sell-off pushes global stocks toward worst month since March
-  publish_date: '2026-11-30'
-  relation: related
-  strength: 0.6367
+  strength: 0.677
 - slug: 2026-10-19-nyse-launches-extended-hours-sessions-for-25-stocks-5-etfs
   headline: NYSE launches extended-hours sessions for 25 stocks, 5 ETFs
   publish_date: '2026-10-19'
   relation: related
-  strength: 0.8064
-- slug: 2026-11-25-nasdaq-falls-almost-4-amid-concerns-over-ai-investment
-  headline: Nasdaq falls almost 4% amid concerns over AI investment
-  publish_date: '2026-11-25'
-  relation: related
-  strength: 0.6441
-- slug: 2026-11-23-tech-sell-off-tests-investors-diversification-strategies
-  headline: Tech sell-off tests investors' diversification strategies
-  publish_date: '2026-11-23'
-  relation: related
-  strength: 0.6396
-- slug: 2026-11-21-nasdaq-falls-10-for-the-week-as-investors-retreat-from-tech-stocks
-  headline: Nasdaq falls 10% for the week as investors retreat from tech stocks
-  publish_date: '2026-11-21'
-  relation: related
-  strength: 0.6362
-- slug: 2026-11-16-a-volatile-month-rewrites-wall-street-s-ai-trade
-  headline: A volatile month rewrites Wall Street's AI trade
-  publish_date: '2026-11-16'
-  relation: related
-  strength: 0.638
-- slug: 2026-11-06-nasdaq-opens-higher-after-rout-erased-trillions-in-tech-stock-value
-  headline: Nasdaq opens higher after rout erased trillions in tech stock value
-  publish_date: '2026-11-06'
-  relation: related
-  strength: 0.6425
-- slug: 2026-11-05-nasdaq-drops-as-much-as-5-amid-ai-spending-and-regulation-fears
-  headline: Nasdaq drops as much as 5% amid AI spending and regulation fears
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.642
-- slug: 2026-10-30-stocks-fall-sharply-as-tech-earnings-renew-concerns-over-ai-spending
-  headline: Stocks fall sharply as tech earnings renew concerns over AI spending
-  publish_date: '2026-10-30'
-  relation: related
-  strength: 0.6327
-- slug: 2026-10-30-intel-shares-fall-as-much-as-30-as-nasdaq-opens-at-two-month-low
-  headline: Intel shares fall as much as 30% as Nasdaq opens at two-month low
-  publish_date: '2026-10-30'
-  relation: related
-  strength: 0.6309
-- slug: 2026-10-24-ai-concerns-test-u-s-stock-gains-amid-intense-market-volatility
-  headline: AI concerns test U.S. stock gains amid intense market volatility
-  publish_date: '2026-10-24'
-  relation: related
-  strength: 0.6351
-- slug: 2026-10-21-tech-shares-rise-musk-reported-spacex-profit-anthropic-revenue-nvidia-keynote
-  headline: 'Tech shares rise: Musk-reported SpaceX profit, Anthropic revenue, Nvidia keynote'
-  publish_date: '2026-10-21'
-  relation: related
-  strength: 0.6319
-- slug: 2026-10-20-nasdaq-100-falls-5-5-as-imf-cites-ai-investment-bubble-among-top-global-risks
-  headline: Nasdaq 100 falls 5.5% as IMF cites AI investment bubble among top global risks
-  publish_date: '2026-10-20'
-  relation: related
-  strength: 0.6317
-- slug: 2026-09-15-wall-street-buys-ai-hyperscalers-despite-executives-slowdown-calls
-  headline: Wall Street buys AI hyperscalers despite executives' slowdown calls
-  publish_date: '2026-09-15'
-  relation: related
-  strength: 0.6431
-- slug: 2026-09-14-ai-stocks-slide-worldwide-after-anthropic-ceo-urges-industry-slowdown
-  headline: AI stocks slide worldwide after Anthropic CEO urges industry slowdown
-  publish_date: '2026-09-14'
-  relation: related
-  strength: 0.6336
+  strength: 0.8063
 - slug: 2026-07-11-texas-stock-exchange-begins-trading-as-state-challenges-nyse-nasdaq-duopoly
   headline: Texas Stock Exchange begins trading as state challenges NYSE-Nasdaq duopoly
   publish_date: '2026-07-11'
   relation: related
-  strength: 0.6513
+  strength: 0.6511
 - slug: 2026-06-14-index-providers-fast-track-spacex-into-benchmarks-raising-bubble-worries-for-pas
-  headline: Index providers fast-track SpaceX into benchmarks, raising bubble worries for passive investors
+  headline: Index providers fast-track SpaceX into benchmarks, raising bubble worries
+    for passive investors
   publish_date: '2026-06-14'
   relation: related
-  strength: 0.6614
+  strength: 0.6616
 ---
-
 ## Five US stock exchanges begin 23-hour trading week for Asia-based investors
 
 **Subtype:** fact

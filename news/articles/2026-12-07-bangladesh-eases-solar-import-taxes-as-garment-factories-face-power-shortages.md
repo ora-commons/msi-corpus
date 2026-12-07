@@ -1,9 +1,22 @@
 ---
 headline: Bangladesh eases solar import taxes as garment factories face power shortages
-secondary_headline: Study maps about 3,320 factories; optimal setups could meet 30% to 40% of energy needs
+secondary_headline: Study maps about 3,320 factories; optimal setups could meet 30%
+  to 40% of energy needs
 publish_date: '2026-12-07'
-lede: The Bangladesh government has cut import taxes on solar installation equipment to zero, reserved 1.5 billion Bangladeshi taka (about $12 million) for project finance and developed a policy to buy surplus rooftop power through February 2027. The package comes as garment-industry leaders press for solar reform amid shortages that have slowed factory production. Factory owner Mahmud Hasan Khan kept his machinery running with panels installed in 2019 while other factories lost output amid fuel shortages and rising prices.
-nut_graf: Bangladesh introduced reforms to make solar more accessible and affordable as garment-industry leaders pressed for change amid shortages that slowed production. The ready-made garment sector employs more than 4 million workers and accounts for over 80% of export earnings, according to government data. A survey by the Bangladesh Knitwear Manufacturers and Exporters Association found that about 90% of factories reported disruptions from power shortages and that about 78% of surveyed companies were forced to scale back production, leading to order cancellations or outsourcing.
+lede: The Bangladesh government has cut import taxes on solar installation equipment
+  to zero, reserved 1.5 billion Bangladeshi taka (about $12 million) for project finance
+  and developed a policy to buy surplus rooftop power through February 2027. The package
+  comes as garment-industry leaders press for solar reform amid shortages that have
+  slowed factory production. Factory owner Mahmud Hasan Khan kept his machinery running
+  with panels installed in 2019 while other factories lost output amid fuel shortages
+  and rising prices.
+nut_graf: Bangladesh introduced reforms to make solar more accessible and affordable
+  as garment-industry leaders pressed for change amid shortages that slowed production.
+  The ready-made garment sector employs more than 4 million workers and accounts for
+  over 80% of export earnings, according to government data. A survey by the Bangladesh
+  Knitwear Manufacturers and Exporters Association found that about 90% of factories
+  reported disruptions from power shortages and that about 78% of surveyed companies
+  were forced to scale back production, leading to order cancellations or outsourcing.
 primary_entities:
 - Bangladesh
 - Mahmud Hasan Khan
@@ -55,7 +68,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -153,108 +167,50 @@ cross_article_links:
   confidence: medium
 draft: false
 related_stories:
-- slug: 2026-12-04-renewables-grow-despite-cop31-ending-without-a-fossil-fuel-agreement
-  headline: Renewables grow despite COP31 ending without a fossil-fuel agreement
-  publish_date: '2026-12-04'
-  relation: related
-  strength: 0.6434
-- slug: 2026-11-14-india-sets-900-gigawatt-clean-power-goal-for-2035-approves-grid-upgrades
-  headline: India sets 900-gigawatt clean power goal for 2035, approves grid upgrades
-  publish_date: '2026-11-14'
-  relation: related
-  strength: 0.646
 - slug: 2026-11-10-five-countries-back-plan-to-double-homes-with-rooftop-solar-by-2030
   headline: Five countries back plan to double homes with rooftop solar by 2030
   publish_date: '2026-11-10'
   relation: related
-  strength: 0.6644
-- slug: 2026-11-12-turkey-rallies-world-leaders-behind-goal-to-electrify-35-of-energy-use-by-2035
-  headline: Turkey rallies world leaders behind goal to electrify 35% of energy use by 2035
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.6275
-- slug: 2026-11-09-albanese-government-faces-pressure-to-cut-green-energy-subsidies
-  headline: Albanese government faces pressure to cut green energy subsidies
-  publish_date: '2026-11-09'
-  relation: related
-  strength: 0.6195
-- slug: 2026-11-09-outdated-power-grids-threaten-renewable-energy-expansion
-  headline: Outdated power grids threaten renewable energy expansion
-  publish_date: '2026-11-09'
-  relation: related
-  strength: 0.6187
-- slug: 2026-11-06-turkey-unveils-2040-energy-plan-to-shift-from-coal-ahead-of-cop31-summit
-  headline: Turkey unveils 2040 energy plan to shift from coal ahead of COP31 summit
-  publish_date: '2026-11-06'
-  relation: related
-  strength: 0.6149
-- slug: 2026-10-29-china-s-clean-tech-exports-likely-to-avert-450-million-metric-tons-of-co2-a-year
-  headline: China's clean tech exports likely to avert 450 million metric tons of CO2 a year
-  publish_date: '2026-10-29'
-  relation: related
-  strength: 0.6223
+  strength: 0.6654
 - slug: 2026-05-09-war-in-iran-fuels-energy-crisis-in-bangladesh-choking-growth-and-garment-exports
-  headline: War in Iran fuels energy crisis in Bangladesh, choking growth and garment exports
+  headline: War in Iran fuels energy crisis in Bangladesh, choking growth and garment
+    exports
   publish_date: '2026-05-09'
   relation: related
-  strength: 0.7335
+  strength: 0.7303
 - slug: 2026-08-09-cuba-adds-solar-capacity-with-china-s-help-as-blackouts-persist
   headline: Cuba adds solar capacity with China's help as blackouts persist
   publish_date: '2026-08-09'
   relation: related
-  strength: 0.6841
+  strength: 0.684
 - slug: 2026-05-09-iran-war-disruptions-spark-higher-costs-and-lost-income-in-bangladesh
   headline: Iran war disruptions spark higher costs and lost income in Bangladesh
   publish_date: '2026-05-09'
   relation: related
-  strength: 0.7293
-- slug: 2026-09-02-india-curtailed-nearly-11-twh-of-solar-power-over-15-months
-  headline: India Curtailed Nearly 11 TWh of Solar Power Over 15 Months
-  publish_date: '2026-09-02'
-  relation: related
-  strength: 0.6194
+  strength: 0.7261
 - slug: 2026-03-23-africa-solar-market-braces-for-higher-costs-as-china-cuts-export-rebates
   headline: Africa solar market braces for higher costs as China cuts export rebates
   publish_date: '2026-03-23'
   relation: related
-  strength: 0.6826
-- slug: 2026-08-04-south-korea-excludes-electric-vehicles-from-new-production-tax-credit
-  headline: South Korea excludes electric vehicles from new production tax credit
-  publish_date: '2026-08-04'
-  relation: related
-  strength: 0.6349
+  strength: 0.6839
 - slug: 2026-05-26-renewable-energy-projects-overtake-hydroelectric-coal-in-africa-s-power-pipeline
-  headline: Renewable energy projects overtake hydroelectric, coal in Africa’s power pipeline
+  headline: Renewable energy projects overtake hydroelectric, coal in Africa’s power
+    pipeline
   publish_date: '2026-05-26'
   relation: related
-  strength: 0.6711
+  strength: 0.6725
 - slug: 2026-02-13-imports-from-china-make-africa-the-fastest-growing-solar-market-report-says
-  headline: Imports from China make Africa the fastest-growing solar market, report says
+  headline: Imports from China make Africa the fastest-growing solar market, report
+    says
   publish_date: '2026-02-13'
   relation: related
-  strength: 0.6801
+  strength: 0.6817
 - slug: 2026-05-12-iran-war-fuel-shocks-drive-rooftop-solar-surge-across-energy-hungry-asia
   headline: Iran war fuel shocks drive rooftop solar surge across energy-hungry Asia
   publish_date: '2026-05-12'
   relation: related
-  strength: 0.6696
-- slug: 2026-08-11-trump-signs-solar-import-minimums-expected-to-benefit-hanwha
-  headline: Trump signs solar import minimums expected to benefit Hanwha
-  publish_date: '2026-08-11'
-  relation: related
-  strength: 0.6226
-- slug: 2026-05-12-iran-war-drives-solar-sales-in-energy-hungry-asia
-  headline: Iran war drives solar sales in energy-hungry Asia
-  publish_date: '2026-05-12'
-  relation: related
-  strength: 0.6463
-- slug: 2026-07-19-china-s-battery-storage-surges-to-155-gw-chinese-suppliers-capture-90-of-market
-  headline: China's battery storage surges to 155 GW, Chinese suppliers capture 90% of market
-  publish_date: '2026-07-19'
-  relation: related
-  strength: 0.6166
+  strength: 0.669
 ---
-
 ## Bangladesh eases solar import taxes as garment factories face power shortages
 
 **Subtype:** fact
