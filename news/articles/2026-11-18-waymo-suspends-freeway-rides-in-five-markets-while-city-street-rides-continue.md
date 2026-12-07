@@ -38,7 +38,8 @@ primary_themes:
 - Specialist freeway testing
 topic_tags:
 - transport
-storyline_nexus: []
+storyline_nexus:
+- waymo-s-suspension-of-freeway-autonomous-vehicle-operations
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -202,6 +203,7 @@ related_stories:
   relation: related
   strength: 0.6684
 ---
+
 ## Waymo suspends freeway rides in five markets while city-street rides continue
 
 **Subtype:** fact

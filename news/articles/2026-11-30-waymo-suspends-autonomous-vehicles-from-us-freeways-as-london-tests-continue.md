@@ -35,7 +35,8 @@ primary_themes:
 - Public acceptance of autonomous vehicles
 topic_tags:
 - employment
-storyline_nexus: []
+storyline_nexus:
+- waymo-s-suspension-of-freeway-autonomous-vehicle-operations
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -212,8 +213,9 @@ image:
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
 analyses:
-- '2026-11-30-waymo-s-freeway-suspension-sharpens-the-evidence-gap-in-london-s-robotaxi-debate'
+- 2026-11-30-waymo-s-freeway-suspension-sharpens-the-evidence-gap-in-london-s-robotaxi-debate
 ---
+
 ## Waymo suspends autonomous vehicles from US freeways as London tests continue
 
 **Subtype:** fact
