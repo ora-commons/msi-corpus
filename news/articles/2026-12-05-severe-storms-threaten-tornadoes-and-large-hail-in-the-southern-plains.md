@@ -38,7 +38,8 @@ primary_themes:
 - snow and strong winds
 topic_tags:
 - weather
-storyline_nexus: []
+storyline_nexus:
+- severe-storms-and-tornado-outbreaks-in-the-southern-us
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -214,6 +215,7 @@ image:
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
 ---
+
 ## Severe storms threaten tornadoes and large hail in the southern Plains
 
 **Subtype:** fact

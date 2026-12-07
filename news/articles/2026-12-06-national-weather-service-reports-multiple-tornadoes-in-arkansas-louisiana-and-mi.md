@@ -37,7 +37,8 @@ primary_themes:
 - emergency response and recovery
 topic_tags:
 - environment
-storyline_nexus: []
+storyline_nexus:
+- severe-storms-and-tornado-outbreaks-in-the-southern-us
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -199,14 +200,19 @@ related_stories:
   strength: 0.6789
 image:
   url: /articles/2026-12-06-national-weather-service-reports-multiple-tornadoes-in-arkansas-louisiana-and-mi.png
-  alt: "Illustration accompanying article: National Weather Service reports multiple tornadoes in Arkansas, Louisiana and Mississippi"
+  alt: 'Illustration accompanying article: National Weather Service reports multiple
+    tornadoes in Arkansas, Louisiana and Mississippi'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
+
 ## National Weather Service reports multiple tornadoes in Arkansas, Louisiana and Mississippi
 
 **Subtype:** fact

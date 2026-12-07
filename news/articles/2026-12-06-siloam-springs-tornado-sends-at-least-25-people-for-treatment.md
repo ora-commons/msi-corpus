@@ -47,7 +47,7 @@ topic_tags:
 - natural disaster
 - weather
 storyline_nexus:
-- extreme-weather-disasters
+- severe-storms-and-tornado-outbreaks-in-the-southern-us
 storyline_continuity:
   decision: topical
   selected_prior_ids: []
@@ -230,6 +230,7 @@ image:
     linework dominant, varied pen technique | square 1:1 composition, full-bleed square
     frame that fills the entire canvas edge to edg
 ---
+
 ## Siloam Springs tornado sends at least 25 people for treatment
 
 **Subtype:** fact

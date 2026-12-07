@@ -33,7 +33,8 @@ topic_tags:
 - weather
 - disaster
 - natural disaster
-storyline_nexus: []
+storyline_nexus:
+- severe-storms-and-tornado-outbreaks-in-the-southern-us
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -196,14 +197,19 @@ related_stories:
   strength: 0.6981
 image:
   url: /articles/2026-12-06-tornado-traps-some-residents-in-siloam-springs-nearly-5-million-under-watch.png
-  alt: "Illustration accompanying article: Tornado traps some residents in Siloam Springs; nearly 5 million under watch"
+  alt: 'Illustration accompanying article: Tornado traps some residents in Siloam
+    Springs; nearly 5 million under watch'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
+
 ## Tornado traps some residents in Siloam Springs; nearly 5 million under watch
 
 **Subtype:** fact
