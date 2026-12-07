@@ -1,9 +1,13 @@
 ---
-headline: Jonathan Kreiss-Tomkins to become Alaska's first Democratic governor in decades
+headline: Jonathan Kreiss-Tomkins to become Alaska's first Democratic governor in
+  decades
 secondary_headline: His swearing-in will make him the state's youngest governor
 publish_date: '2026-12-07'
-lede: Jonathan Kreiss-Tomkins will be sworn in Monday as Alaska's first Democratic governor in two decades, according to NPR. He also will be the state's youngest governor when he takes office.
-nut_graf: 'The planned oath-taking will mark two milestones: Alaska''s first Democratic governorship in two decades and the start of its youngest governor''s tenure.'
+lede: Jonathan Kreiss-Tomkins will be sworn in Monday as Alaska's first Democratic
+  governor in two decades, according to NPR. He also will be the state's youngest
+  governor when he takes office.
+nut_graf: 'The planned oath-taking will mark two milestones: Alaska''s first Democratic
+  governorship in two decades and the start of its youngest governor''s tenure.'
 primary_entities:
 - Jonathan Kreiss-Tomkins
 - Alaska
@@ -36,7 +40,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -154,88 +159,18 @@ related_stories:
   publish_date: '2026-11-18'
   relation: related
   strength: 0.719
-- slug: 2026-12-01-senate-confirms-kyle-reardon-for-alaska-s-third-federal-judgeship
-  headline: Senate confirms Kyle Reardon for Alaska's third federal judgeship
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.5878
-- slug: 2026-11-24-alaska-certifies-peltola-s-senate-victory-as-house-recount-remains-pending
-  headline: Alaska certifies Peltola’s Senate victory as House recount remains pending
-  publish_date: '2026-11-24'
-  relation: related
-  strength: 0.5954
 - slug: 2026-11-05-alaska-s-ballot-count-continues-with-senate-governor-races-too-early-to-call
-  headline: Alaska's ballot count continues with Senate, governor races too early to call
+  headline: Alaska's ballot count continues with Senate, governor races too early
+    to call
   publish_date: '2026-11-05'
   relation: related
   strength: 0.6555
-- slug: 2026-11-18-georgia-voters-elect-black-women-to-eight-of-10-statewide-offices
-  headline: Georgia voters elect Black women to eight of 10 statewide offices
-  publish_date: '2026-11-18'
-  relation: related
-  strength: 0.5882
-- slug: 2026-11-14-alaska-senate-race-with-two-dan-sullivans-likely-moves-to-ranked-choice
-  headline: Alaska Senate race with two Dan Sullivans likely moves to ranked choice
-  publish_date: '2026-11-14'
-  relation: related
-  strength: 0.6068
-- slug: 2026-11-17-mary-peltola-wins-alaska-senate-race-against-republican-dan-sullivan
-  headline: Mary Peltola wins Alaska Senate race against Republican Dan Sullivan
-  publish_date: '2026-11-17'
-  relation: related
-  strength: 0.5872
 - slug: 2026-10-02-kreiss-tomkins-campaigns-for-alaska-governor-in-ranked-choice-race
   headline: Kreiss-Tomkins campaigns for Alaska governor in ranked-choice race
   publish_date: '2026-10-02'
   relation: related
   strength: 0.7226
-- slug: 2026-11-03-keisha-lance-bottoms-wins-georgia-governor-race
-  headline: Keisha Lance Bottoms wins Georgia governor race
-  publish_date: '2026-11-03'
-  relation: related
-  strength: 0.6201
-- slug: 2026-11-09-democrats-take-georgia-house-control-as-republicans-retain-state-senate
-  headline: Democrats take Georgia House control as Republicans retain state Senate
-  publish_date: '2026-11-09'
-  relation: related
-  strength: 0.5918
-- slug: 2026-11-05-mike-johnson-plans-to-step-down-as-top-house-republican-after-midterms
-  headline: Mike Johnson plans to step down as top House Republican after midterms
-  publish_date: '2026-11-05'
-  relation: related
-  strength: 0.5989
-- slug: 2026-11-06-gina-hinojosa-pledges-bipartisan-administration-after-ousting-abbott-in-texas
-  headline: Gina Hinojosa pledges bipartisan administration after ousting Abbott in Texas
-  publish_date: '2026-11-06'
-  relation: related
-  strength: 0.5854
-- slug: 2026-11-04-keisha-lance-bottoms-wins-georgia-governor-race-in-historic-upset
-  headline: Keisha Lance Bottoms wins Georgia governor race in historic upset
-  publish_date: '2026-11-04'
-  relation: related
-  strength: 0.5923
-- slug: 2026-11-04-historic-firsts-and-party-tests-follow-democratic-midterm-victories
-  headline: Historic firsts and party tests follow Democratic midterm victories
-  publish_date: '2026-11-04'
-  relation: related
-  strength: 0.5847
-- slug: 2026-10-30-arizona-voters-decide-governor-congressional-races-tuesday
-  headline: Arizona voters decide governor, congressional races Tuesday
-  publish_date: '2026-10-30'
-  relation: related
-  strength: 0.5882
-- slug: 2026-10-25-arkansas-democrats-push-affordability-message-in-final-midterm-stretch
-  headline: Arkansas Democrats push affordability message in final midterm stretch
-  publish_date: '2026-10-25'
-  relation: related
-  strength: 0.5899
-- slug: 2026-10-23-sullivan-s-spokesperson-says-senator-will-let-the-doj-complain-run-its-course
-  headline: Sullivan's spokesperson says senator will 'let the DOJ complain run its course'
-  publish_date: '2026-10-23'
-  relation: related
-  strength: 0.5934
 ---
-
 ## Jonathan Kreiss-Tomkins to become Alaska's first Democratic governor in decades
 
 **Subtype:** fact

@@ -2,8 +2,17 @@
 headline: California lawmaker seeks constitutional limit on AI in lawmaking
 secondary_headline: Amendment would invalidate laws where AI replaced human decision-making
 publish_date: '2026-12-07'
-lede: California Assembly member Maggy Krell plans to introduce a constitutional amendment on Dec. 7 that would prohibit artificial intelligence from replacing human decision-making in state lawmaking. If approved by voters, the measure would place a constitutional limit on AI's role in the legislative process while leaving the technology available for research and analysis, Krell said. The amendment would need two-thirds majorities in the State Assembly and State Senate to reach the ballot.
-nut_graf: The proposal arrives as government agencies and lawmakers are incorporating AI into developing laws and regulations, and as some technology companies market specialized tools for drafting legislation and other legislative work. It would not bar AI-assisted drafting; it would draw a line between assistance and the replacement of human judgment, and put that line to voters in a constitutional amendment.
+lede: California Assembly member Maggy Krell plans to introduce a constitutional amendment
+  on Dec. 7 that would prohibit artificial intelligence from replacing human decision-making
+  in state lawmaking. If approved by voters, the measure would place a constitutional
+  limit on AI's role in the legislative process while leaving the technology available
+  for research and analysis, Krell said. The amendment would need two-thirds majorities
+  in the State Assembly and State Senate to reach the ballot.
+nut_graf: The proposal arrives as government agencies and lawmakers are incorporating
+  AI into developing laws and regulations, and as some technology companies market
+  specialized tools for drafting legislation and other legislative work. It would
+  not bar AI-assisted drafting; it would draw a line between assistance and the replacement
+  of human judgment, and put that line to voters in a constitutional amendment.
 primary_entities:
 - Maggy Krell
 - California
@@ -42,7 +51,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -144,113 +154,58 @@ related_stories:
   headline: States advance AI rules as federal action stalls
   publish_date: '2026-12-04'
   relation: related
-  strength: 0.6621
-- slug: 2026-12-03-permitting-bill-would-require-new-ai-data-centers-to-address-power-demand
-  headline: Permitting bill would require new AI data centers to address power demand
-  publish_date: '2026-12-03'
-  relation: related
-  strength: 0.6469
-- slug: 2026-12-02-bernie-sanders-urges-congress-to-pause-advanced-ai-and-ban-superintelligence
-  headline: Bernie Sanders urges Congress to pause advanced AI and ban superintelligence
-  publish_date: '2026-12-02'
-  relation: related
-  strength: 0.6424
+  strength: 0.6618
 - slug: 2026-11-25-sanders-and-schneier-urge-democrats-to-adopt-a-federal-ai-regulatory-platform
   headline: Sanders and Schneier urge Democrats to adopt a federal AI regulatory platform
   publish_date: '2026-11-25'
   relation: related
-  strength: 0.6741
+  strength: 0.6736
 - slug: 2026-11-16-democratic-lawmakers-set-ai-regulation-as-top-priority
   headline: Democratic lawmakers set AI regulation as top priority
   publish_date: '2026-11-16'
   relation: related
-  strength: 0.684
-- slug: 2026-11-12-advocacy-groups-sue-five-ai-companies-to-halt-new-model-development
-  headline: Advocacy groups sue five AI companies to halt new model development
-  publish_date: '2026-11-12'
-  relation: related
-  strength: 0.6374
-- slug: 2026-11-02-doj-takes-california-voter-roll-dispute-to-supreme-court
-  headline: DOJ takes California voter-roll dispute to Supreme Court
-  publish_date: '2026-11-02'
-  relation: related
-  strength: 0.6353
+  strength: 0.6835
 - slug: 2026-10-22-voters-will-decide-mail-ballot-identification-measures-in-california-colorado-an
-  headline: Voters will decide mail-ballot identification measures in California, Colorado and Nevada
+  headline: Voters will decide mail-ballot identification measures in California,
+    Colorado and Nevada
   publish_date: '2026-10-22'
   relation: related
-  strength: 0.6497
+  strength: 0.6501
 - slug: 2026-10-03-california-ai-laws-aim-to-target-bathroom-heat-maps-tone-of-voice-scoring
   headline: California AI laws aim to target bathroom heat maps, tone-of-voice scoring
   publish_date: '2026-10-03'
   relation: related
-  strength: 0.6725
+  strength: 0.6724
 - slug: 2026-10-01-newsom-signs-california-laws-curbing-ai-in-workplace-decisions
   headline: Newsom signs California laws curbing AI in workplace decisions
   publish_date: '2026-10-01'
   relation: related
-  strength: 0.6593
-- slug: 2026-10-01-california-s-no-robo-bosses-act-leaves-key-compliance-trigger-undefined
-  headline: California's 'No Robo Bosses Act' leaves key compliance trigger undefined
-  publish_date: '2026-10-01'
-  relation: related
-  strength: 0.6443
-- slug: 2026-09-26-democratic-2028-hopefuls-stake-out-ai-positions-from-guardrails-to-moratorium
-  headline: Democratic 2028 hopefuls stake out AI positions from guardrails to moratorium
-  publish_date: '2026-09-26'
-  relation: related
-  strength: 0.6474
-- slug: 2026-09-15-congress-builds-bipartisan-push-for-ai-guardrails-as-trump-dismisses-risks
-  headline: Congress builds bipartisan push for AI guardrails as Trump dismisses risks
-  publish_date: '2026-09-15'
-  relation: related
-  strength: 0.6499
-- slug: 2026-09-23-senate-staff-restricted-to-basic-ai-tools-as-congress-debates-regulation
-  headline: Senate staff restricted to basic AI tools as Congress debates regulation
-  publish_date: '2026-09-23'
-  relation: related
-  strength: 0.6303
+  strength: 0.6588
 - slug: 2026-08-06-california-bill-would-restrict-ai-chatbots-used-for-therapy
   headline: California bill would restrict AI chatbots used for therapy
   publish_date: '2026-08-06'
   relation: related
-  strength: 0.6941
-- slug: 2026-09-15-leading-ai-companies-discuss-joint-standards-to-limit-catastrophic-harms
-  headline: Leading AI companies discuss joint standards to limit catastrophic harms
-  publish_date: '2026-09-15'
-  relation: related
-  strength: 0.6394
-- slug: 2026-09-11-bipartisan-lawmakers-push-new-ai-oversight-proposals-after-researcher-warning
-  headline: Bipartisan lawmakers push new AI oversight proposals after researcher warning
-  publish_date: '2026-09-11'
-  relation: related
-  strength: 0.6345
+  strength: 0.6942
 - slug: 2026-06-08-schiff-bill-would-restrict-pentagon-ai-use-as-democrats-flood-congress-with-prop
-  headline: Schiff bill would restrict Pentagon AI use as Democrats flood Congress with proposals
+  headline: Schiff bill would restrict Pentagon AI use as Democrats flood Congress
+    with proposals
   publish_date: '2026-06-08'
   relation: related
-  strength: 0.6725
-- slug: 2026-05-08-greece-proposes-constitutional-safeguards-on-artificial-intelligence
-  headline: Greece proposes constitutional safeguards on artificial intelligence
-  publish_date: '2026-05-08'
-  relation: related
-  strength: 0.6742
-- slug: 2026-07-23-bipartisan-bill-would-give-dhs-power-to-shut-down-dangerous-ai-models
-  headline: Bipartisan bill would give DHS power to shut down dangerous AI models
-  publish_date: '2026-07-23'
-  relation: related
-  strength: 0.6377
+  strength: 0.6717
 image:
   url: /articles/2026-12-07-california-lawmaker-seeks-constitutional-limit-on-ai-in-lawmaking.png
-  alt: "Illustration accompanying article: California lawmaker seeks constitutional limit on AI in lawmaking"
+  alt: 'Illustration accompanying article: California lawmaker seeks constitutional
+    limit on AI in lawmaking'
   credit: Main Street Independent (algorithmic)
   source: ai_generated
-  license: "https://creativecommons.org/publicdomain/zero/1.0/"
-  disclosure: AI-generated image. Prompt summary and model identifier available in metadata.
-  ai_model: "openrouter:meta/muse-image"
-  ai_prompt: "hand-drawn, black ink linework, solid white background, fully opaque, linework dominant, varied pen technique | square 1:1 composition, full-bleed square frame that fills the entire canvas edge to edg"
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  disclosure: AI-generated image. Prompt summary and model identifier available in
+    metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: hand-drawn, black ink linework, solid white background, fully opaque,
+    linework dominant, varied pen technique | square 1:1 composition, full-bleed square
+    frame that fills the entire canvas edge to edg
 ---
-
 ## California lawmaker seeks constitutional limit on AI in lawmaking
 
 **Subtype:** fact
