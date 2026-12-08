@@ -37,7 +37,8 @@ topic_tags:
 - politics
 - election
 - government
-storyline_nexus: []
+storyline_nexus:
+- senate-democratic-leadership
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -199,8 +200,9 @@ related_stories:
   relation: related
   strength: 0.7571
 analyses:
-- '2026-12-06-schumer-links-senate-control-to-a-2028-succession-plan'
+- 2026-12-06-schumer-links-senate-control-to-a-2028-succession-plan
 ---
+
 ## Schumer sets two-year agenda for Democratic president and 60-seat Senate
 
 **Subtype:** fact

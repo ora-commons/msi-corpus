@@ -40,7 +40,8 @@ topic_tags:
 - election
 - welfare
 - health
-storyline_nexus: []
+storyline_nexus:
+- senate-democratic-leadership
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -202,6 +203,7 @@ related_stories:
   relation: related
   strength: 0.7717
 ---
+
 ## Schumer says Senate Democrats back economic populism after leadership win
 
 **Subtype:** fact
