@@ -65,7 +65,7 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
   outlet_classes:
@@ -264,3 +264,10 @@ Schumer’s bill sequence advances the two-year agenda he set out a day earlier.
 **Publication date:** 2026-12-07
 **Title:** Schumer lays out agenda for Democratic majority in the Senate
 **URL:** https://apnews.com/article/senate-democrats-chuck-schumer-bea58e21ded428a716c6b14bf285f39e
+
+### src_late_58840efeb7542677 — Associated Press, wire, Tier 1, originating
+**Author:** Mary Clare Jalonick, Associated Press
+**Publication date:** 2026-12-07
+**Title:** Schumer says Democrats will launch new majority with bills on stock trading, healthcare and tariffs
+**URL:** https://www.pbs.org/newshour/politics/schumer-says-democrats-will-launch-new-majority-with-bills-on-stock-trading-healthcare-and-tariffs
+**Added after publication:** true

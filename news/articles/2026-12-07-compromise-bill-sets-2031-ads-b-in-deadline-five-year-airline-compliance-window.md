@@ -59,10 +59,12 @@ ai_disclosure: This article was generated algorithmically by Main Street Indepen
   from the public sources listed in its Sources section.
 ai_generated: true
 sources:
-  count: 1
+  count: 2
   outlets:
   - Associated Press
+  - The Guardian
   outlet_classes:
+  - national_daily
   - wire
   highest_reliability_tier: 1
   has_originating: true
@@ -253,3 +255,9 @@ Beyond the equipment mandate, the bill would create a new office to share inform
 **Publication date:** 2026-12-07
 **Title:** Congress poised to vote on aviation safety reforms to prevent another D.C. midair collision
 **URL:** https://www.pbs.org/newshour/nation/congress-poised-to-vote-on-aviation-safety-reforms-to-prevent-another-d-c-midair-collision
+
+### src_late_d29f0a9f37a0c592 — The Guardian, national_daily, Tier 2, originating
+**Publication date:** 2026-12-07
+**Title:** New bill requires US military and civilian aircraft to be equipped with traffic detection technology
+**URL:** https://www.theguardian.com/us-news/2026/dec/07/military-civilian-aircraft-traffic-detention-bill
+**Added after publication:** true
