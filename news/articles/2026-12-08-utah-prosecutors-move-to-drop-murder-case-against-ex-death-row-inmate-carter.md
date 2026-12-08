@@ -1,9 +1,21 @@
 ---
 headline: Utah prosecutors move to drop murder case against ex-death row inmate Carter
-secondary_headline: Carter plans to file a petition for factual innocence, his attorney says
+secondary_headline: Carter plans to file a petition for factual innocence, his attorney
+  says
 publish_date: '2026-12-08'
-lede: Utah prosecutors moved Monday to drop the aggravated murder charge against Douglas Stewart Carter, a 71-year-old Black man who spent decades on death row in Utah before he was released on bail in September. Utah County Attorney Jeff Gray wrote in a court filing that prosecutors reviewed the available evidence and "concluded that it is not sufficient to proceed with trial at this time." Defense attorney Neal Hamilton said he expects Judge Derek Pullan to rule on the motion during a hearing Tuesday morning.
-nut_graf: The motion stands to end, at least for now, a case that has moved through Utah's courts for more than four decades. Carter was convicted of the 1985 killing of Eva Olesen, a white woman who was the aunt of a police chief; the jury relied on a signed confession and on the testimony of two witnesses who recanted years later, and no physical evidence linked him to the crime scene. Prosecutors are seeking dismissal without prejudice, meaning the case could be refiled.
+lede: Utah prosecutors moved Monday to drop the aggravated murder charge against Douglas
+  Stewart Carter, a 71-year-old Black man who spent decades on death row in Utah before
+  he was released on bail in September. Utah County Attorney Jeff Gray wrote in a
+  court filing that prosecutors reviewed the available evidence and "concluded that
+  it is not sufficient to proceed with trial at this time." Defense attorney Neal
+  Hamilton said he expects Judge Derek Pullan to rule on the motion during a hearing
+  Tuesday morning.
+nut_graf: The motion stands to end, at least for now, a case that has moved through
+  Utah's courts for more than four decades. Carter was convicted of the 1985 killing
+  of Eva Olesen, a white woman who was the aunt of a police chief; the jury relied
+  on a signed confession and on the testimony of two witnesses who recanted years
+  later, and no physical evidence linked him to the crime scene. Prosecutors are seeking
+  dismissal without prejudice, meaning the case could be refiled.
 primary_entities:
 - Douglas Stewart Carter
 - Jeff Gray
@@ -43,7 +55,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -145,104 +158,18 @@ related_stories:
   headline: Utah frees Carter on bail after 41 years on death row
   publish_date: '2026-09-29'
   relation: related
-  strength: 0.8714
-- slug: 2026-11-09-utah-judge-sets-july-2028-trial-in-charlie-kirk-murder-case
-  headline: Utah judge sets July 2028 trial in Charlie Kirk murder case
-  publish_date: '2026-11-09'
-  relation: related
-  strength: 0.6467
-- slug: 2026-11-13-murdaugh-lawyers-ask-judge-to-dismiss-indictments-saying-investigator-lied
-  headline: Murdaugh lawyers ask judge to dismiss indictments, saying investigator lied
-  publish_date: '2026-11-13'
-  relation: related
-  strength: 0.6128
-- slug: 2026-11-09-judge-tony-graf-expected-to-set-robinson-trial-date-in-charlie-kirk-case-monday
-  headline: Judge Tony Graf expected to set Robinson trial date in Charlie Kirk case Monday
-  publish_date: '2026-11-09'
-  relation: related
-  strength: 0.6305
+  strength: 0.8722
 - slug: 2026-04-04-former-death-row-inmate-asks-utah-judge-to-dismiss-case-for-retrial
   headline: Former death row inmate asks Utah judge to dismiss case for retrial
   publish_date: '2026-04-04'
   relation: related
-  strength: 0.865
-- slug: 2026-10-30-ohio-prosecutors-drop-charges-against-man-held-in-toledo-festival-shooting
-  headline: Ohio prosecutors drop charges against man held in Toledo festival shooting
-  publish_date: '2026-10-30'
-  relation: related
-  strength: 0.621
-- slug: 2026-10-23-utah-judge-leaves-trial-date-unset-in-tyler-robinson-s-charlie-kirk-case
-  headline: Utah judge leaves trial date unset in Tyler Robinson's Charlie Kirk case
-  publish_date: '2026-10-23'
-  relation: related
-  strength: 0.6291
-- slug: 2026-10-29-mohamed-soliman-to-change-federal-hate-crime-plea-in-boulder-firebombing
-  headline: Mohamed Soliman to change federal hate crime plea in Boulder firebombing
-  publish_date: '2026-10-29'
-  relation: related
-  strength: 0.6039
-- slug: 2026-09-27-federal-judge-refers-philadelphia-da-krasner-to-doj-for-investigation
-  headline: Federal judge refers Philadelphia DA Krasner to DOJ for investigation
-  publish_date: '2026-09-27'
-  relation: related
-  strength: 0.6032
-- slug: 2026-09-25-kirk-family-rejects-uvu-report-s-no-bad-faith-finding-plans-wrongful-death-suit
-  headline: Kirk family rejects UVU report's no-bad-faith finding, plans wrongful-death suit
-  publish_date: '2026-09-25'
-  relation: related
-  strength: 0.6056
-- slug: 2026-09-01-utah-judge-to-weigh-aggravated-murder-trial-for-tyler-robinson
-  headline: Utah judge to weigh aggravated murder trial for Tyler Robinson
-  publish_date: '2026-09-01'
-  relation: related
-  strength: 0.6344
-- slug: 2026-09-02-utah-judge-sends-tyler-robinson-to-trial-on-aggravated-murder
-  headline: Utah judge sends Tyler Robinson to trial on aggravated murder
-  publish_date: '2026-09-02'
-  relation: related
-  strength: 0.6293
-- slug: 2026-08-18-tyrone-noling-seeks-pardon-from-ohio-parole-board-after-30-years-on-death-row
-  headline: Tyrone Noling seeks pardon from Ohio parole board after 30 years on death row
-  publish_date: '2026-08-18'
-  relation: related
-  strength: 0.6423
-- slug: 2026-09-03-anderson-pleads-guilty-to-reckless-homicide-in-2022-killing-of-donovan-lewis
-  headline: Anderson pleads guilty to reckless homicide in 2022 killing of Donovan Lewis
-  publish_date: '2026-09-03'
-  relation: related
-  strength: 0.6117
+  strength: 0.8649
 - slug: 2026-01-16-defense-seeks-to-disqualify-utah-prosecutors-in-charlie-kirk-killing-case
   headline: Defense seeks to disqualify Utah prosecutors in Charlie Kirk killing case
   publish_date: '2026-01-16'
   relation: related
-  strength: 0.6941
-- slug: 2026-07-10-dna-evidence-roommate-testimony-presented-in-charlie-kirk-preliminary-hearing
-  headline: DNA evidence, roommate testimony presented in Charlie Kirk preliminary hearing
-  publish_date: '2026-07-10'
-  relation: related
-  strength: 0.6371
-- slug: 2026-07-06-prosecutors-present-evidence-in-charlie-kirk-murder-hearing
-  headline: Prosecutors present evidence in Charlie Kirk murder hearing
-  publish_date: '2026-07-06'
-  relation: related
-  strength: 0.6256
-- slug: 2026-06-30-charlie-kirk-s-family-to-attend-preliminary-hearing-in-murder-case
-  headline: Charlie Kirk's family to attend preliminary hearing in murder case
-  publish_date: '2026-06-30'
-  relation: related
-  strength: 0.6234
-- slug: 2026-06-24-two-former-death-row-inmates-sue-alameda-county-over-jury-manipulation
-  headline: Two former Death Row inmates sue Alameda County over jury manipulation
-  publish_date: '2026-06-24'
-  relation: related
-  strength: 0.6194
-- slug: 2026-06-04-jesse-calhoun-pleads-not-guilty-to-murder-of-fifth-woman-in-oregon
-  headline: Jesse Calhoun pleads not guilty to murder of fifth woman in Oregon
-  publish_date: '2026-06-04'
-  relation: related
-  strength: 0.605
+  strength: 0.6938
 ---
-
 ## Utah prosecutors move to drop murder case against ex-death row inmate Carter
 
 **Subtype:** fact
