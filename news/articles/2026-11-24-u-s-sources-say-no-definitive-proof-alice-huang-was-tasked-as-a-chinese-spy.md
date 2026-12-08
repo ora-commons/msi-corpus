@@ -33,7 +33,8 @@ primary_themes:
 - Nvidia chip export restrictions
 topic_tags:
 - artificial intelligence
-storyline_nexus: []
+storyline_nexus:
+- alice-huang-china-espionage-scandal
 storyline_continuity:
   decision: none
   selected_prior_ids: []
@@ -196,6 +197,7 @@ related_stories:
   relation: related
   strength: 0.8362
 ---
+
 ## U.S. sources say no definitive proof Alice Huang was tasked as a Chinese spy
 
 **Subtype:** fact
