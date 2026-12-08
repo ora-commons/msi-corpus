@@ -1,9 +1,20 @@
 ---
 headline: Walter identifies three tipping points in Schumer's Senate departure
-secondary_headline: Keith says Trump gets no more favorable funding bill after January 3
+secondary_headline: Keith says Trump gets no more favorable funding bill after January
+  3
 publish_date: '2026-12-07'
-lede: 'Amy Walter told PBS NewsHour on December 7 that Chuck Schumer’s December 6 decision not to seek reelection in 2028 marked a tipping point at three levels: generational change among Senate Democrats, a rare open New York Senate seat and implications for Alexandria Ocasio-Cortez’s 2028 choice. Tamara Keith said a government shutdown would not give President Trump more funding leverage after January 3, when fewer Republicans would remain in Congress, and would muddy Democrats’ planned “100-days agenda.”'
-nut_graf: 'Walter’s three-part account ties Schumer’s succession to the recent election history of Senate Democrats and to the rarity of a competitive New York primary. Keith’s account focuses on the incentives surrounding Friday’s midnight funding deadline: Trump would not gain leverage after January 3, while a shutdown would obscure the legislative agenda Democrats planned after taking control.'
+lede: 'Amy Walter told PBS NewsHour on December 7 that Chuck Schumer’s December 6
+  decision not to seek reelection in 2028 marked a tipping point at three levels:
+  generational change among Senate Democrats, a rare open New York Senate seat and
+  implications for Alexandria Ocasio-Cortez’s 2028 choice. Tamara Keith said a government
+  shutdown would not give President Trump more funding leverage after January 3, when
+  fewer Republicans would remain in Congress, and would muddy Democrats’ planned “100-days
+  agenda.”'
+nut_graf: 'Walter’s three-part account ties Schumer’s succession to the recent election
+  history of Senate Democrats and to the rarity of a competitive New York primary.
+  Keith’s account focuses on the incentives surrounding Friday’s midnight funding
+  deadline: Trump would not gain leverage after January 3, while a shutdown would
+  obscure the legislative agenda Democrats planned after taking control.'
 primary_entities:
 - Amy Walter
 - Tamara Keith
@@ -44,7 +55,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -146,104 +158,44 @@ related_stories:
   headline: Ocasio-Cortez could try both presidential and Senate routes in sequence
   publish_date: '2026-12-06'
   relation: related
-  strength: 0.7728
+  strength: 0.7737
 - slug: 2026-12-06-schumer-sets-two-year-agenda-for-democratic-president-and-60-seat-senate
   headline: Schumer sets two-year agenda for Democratic president and 60-seat Senate
   publish_date: '2026-12-06'
   relation: related
-  strength: 0.7721
+  strength: 0.7726
 - slug: 2026-12-06-schumer-lays-out-democratic-trifecta-plan-while-ruling-out-2028-re-election
   headline: Schumer lays out Democratic trifecta plan while ruling out 2028 re-election
   publish_date: '2026-12-06'
   relation: related
-  strength: 0.7658
+  strength: 0.7663
 - slug: 2026-12-06-schumer-announces-2028-senate-retirement-on-december-6-and-explains-decision
   headline: Schumer announces 2028 Senate retirement on December 6 and explains decision
   publish_date: '2026-12-06'
   relation: related
-  strength: 0.765
+  strength: 0.7651
 - slug: 2026-12-07-chuck-schumer-s-2028-retirement-shifts-focus-to-party-direction
   headline: Chuck Schumer’s 2028 retirement shifts focus to party direction
   publish_date: '2026-12-07'
   relation: related
-  strength: 0.7545
+  strength: 0.7551
 - slug: 2026-12-06-sanders-and-el-sayed-back-van-hollen-s-bid-for-senate-democratic-leader
   headline: Sanders and El-Sayed back Van Hollen's bid for Senate Democratic leader
   publish_date: '2026-12-06'
   relation: related
-  strength: 0.7386
+  strength: 0.7398
 - slug: 2026-12-06-schumer-says-senators-he-spoke-with-did-not-condition-leadership-on-2028-exit
-  headline: Schumer says senators he spoke with did not condition leadership on 2028 exit
+  headline: Schumer says senators he spoke with did not condition leadership on 2028
+    exit
   publish_date: '2026-12-06'
   relation: related
-  strength: 0.7366
+  strength: 0.7382
 - slug: 2026-12-07-ocasio-cortez-draws-senate-endorsements-while-weighing-presidential-bid
   headline: Ocasio-Cortez draws Senate endorsements while weighing presidential bid
   publish_date: '2026-12-07'
   relation: related
-  strength: 0.7152
-- slug: 2026-12-06-brian-schatz-is-an-early-front-runner-to-succeed-schumer
-  headline: Brian Schatz is an early front-runner to succeed Schumer
-  publish_date: '2026-12-06'
-  relation: related
-  strength: 0.7206
-- slug: 2026-12-07-schumer-presents-three-part-agenda-in-senate-floor-speech
-  headline: Schumer presents three-part agenda in Senate floor speech
-  publish_date: '2026-12-07'
-  relation: related
-  strength: 0.7107
-- slug: 2026-12-06-schumer-rules-out-seeking-senate-re-election-in-2028
-  headline: Schumer rules out seeking Senate re-election in 2028
-  publish_date: '2026-12-06'
-  relation: related
-  strength: 0.6962
-- slug: 2026-12-07-schumer-outlines-democrats-first-bills-for-senate-majority
-  headline: Schumer outlines Democrats’ first bills for Senate majority
-  publish_date: '2026-12-07'
-  relation: related
-  strength: 0.6889
-- slug: 2026-12-06-many-democrats-credit-chuck-schumer-s-work-for-fueling-party-wins
-  headline: Many Democrats credit Chuck Schumer's work for fueling party wins
-  publish_date: '2026-12-06'
-  relation: related
-  strength: 0.695
-- slug: 2026-12-06-chuck-schumer-faces-pressure-from-progressives-and-potential-primary-challenges
-  headline: Chuck Schumer faces pressure from progressives and potential primary challenges
-  publish_date: '2026-12-06'
-  relation: related
-  strength: 0.6904
-- slug: 2026-12-06-chuck-schumer-has-led-senate-democrats-since-2021
-  headline: Chuck Schumer has led Senate Democrats since 2021
-  publish_date: '2026-12-06'
-  relation: related
-  strength: 0.6893
-- slug: 2026-11-30-van-hollen-s-challenge-tests-democrats-coalition-and-2028-strategy
-  headline: Van Hollen's challenge tests Democrats' coalition and 2028 strategy
-  publish_date: '2026-11-30'
-  relation: related
-  strength: 0.7168
-- slug: 2026-12-01-van-hollen-expects-caucus-changes-after-challenging-schumer
-  headline: Van Hollen expects caucus changes after challenging Schumer
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.7051
-- slug: 2026-12-01-chris-van-hollen-makes-case-for-senate-leadership-change
-  headline: Chris Van Hollen makes case for Senate leadership change
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.698
-- slug: 2026-11-30-schumer-remains-favorite-for-senate-democratic-leader-as-van-hollen-gathers-back
-  headline: Schumer remains favorite for Senate Democratic leader as Van Hollen gathers backers
-  publish_date: '2026-11-30'
-  relation: related
-  strength: 0.7016
-- slug: 2026-12-01-schumer-retains-senate-democratic-leadership-with-blumenthal-s-backing
-  headline: Schumer retains Senate Democratic leadership with Blumenthal's backing
-  publish_date: '2026-12-01'
-  relation: related
-  strength: 0.6901
+  strength: 0.7163
 ---
-
 ## Walter identifies three tipping points in Schumer's Senate departure
 
 **Subtype:** fact
