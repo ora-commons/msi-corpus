@@ -1,7 +1,8 @@
 ---
 headline: I picked the perfect fighter, and the new Democratic majority is doomed
 publish_date: '2026-12-07'
-lede: Mike Waltz accidentally included a journalist in a group chat about military strikes, and nineteen months later I gave him the podium.
+lede: Mike Waltz accidentally included a journalist in a group chat about military
+  strikes, and nineteen months later I gave him the podium.
 pen_name: diklis-chump
 parody: true
 parody_subject: Donald J. Trump
@@ -44,7 +45,8 @@ gdelt_event_ids: []
 consensus_floor_version: v0.3.0
 publication_mindspec_version: v0.3.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -60,9 +62,20 @@ figures_aggregate:
   series_ids: []
   sources: []
 image:
-  url: /articles/2026-12-07-waltz-s-u-n-post-became-an-audition-for-trump-s-press-secretary-role.png
-  alt: 'Illustration accompanying article: Waltz’s U.N. post became an audition for Trump’s press secretary role'
+  url: /cartoons/i-picked-the-perfect-fighter-and-the-new-democratic.png
+  alt: 'Editorial cartoon by Hector Rentier: I picked the perfect fighter, and the
+    new Democratic majority is doomed'
+  caption: The reward for the mistake is the microphone that explains it.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
   source: ai_generated
+  attached_at: '2026-12-07T22:22:06-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: 'Single 1:1 panel, heavy wood-engraving cross-hatch, pure black masses
+    against carved whites. A banner scroll across the top carries the quotation: ''If
+    politics is like show business, then the idea is '
+  license: https://creativecommons.org/publicdomain/zero/1.0/
 cross_article_links:
 - slug: 2026-12-07-waltz-s-u-n-post-became-an-audition-for-trump-s-press-secretary-role
   relation: extends
@@ -70,7 +83,13 @@ cross_article_links:
   confidence: high
 draft: false
 backlog_release: true
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-07-hector-paired-with-2026-12-07-diklis-chump-cy-how-mike-waltz-fought-his-way-back-in
 ---
+
+![Editorial cartoon by Hector Rentier: I picked the perfect fighter, and the new Democratic majority is doomed](/cartoons/i-picked-the-perfect-fighter-and-the-new-democratic.png)
+*The reward for the mistake is the microphone that explains it.*
 
 Mike Waltz accidentally included a journalist in a group chat about military strikes, and nineteen months later I gave him the podium. Marianne LeVine’s December 7 report in The Wall Street Journal says Waltz spent months rebuilding his standing with me before his October confrontation with a Cuban official at the United Nations, and that his U.N. posting became an audition for the press-secretary job I offered him aboard Air Force One on Friday. I removed him as national security adviser amid the fallout from the [Signal chat episode and public sparring](/articles/2026-12-05-signal-chat-episode-and-public-sparring-precede-waltz-s-return-as-press-secretar/). Then Democrats regained control of Congress, scrutiny mounted, and I brought back the fighter. My White House posted a comic-book cartoon of Waltz towering over the cowering Cuban official, and now the fighter is getting my “largest megaphone.” The good news is real: I got my loyal ally back. It is a successful comeback. It is also exactly the kind of comeback I understand: make the fight the product, make the noise enormous, and put my biggest fighter behind the podium.
 

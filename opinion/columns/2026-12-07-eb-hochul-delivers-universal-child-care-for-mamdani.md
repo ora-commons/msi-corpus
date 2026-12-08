@@ -14,7 +14,8 @@ gdelt_event_ids: []
 consensus_floor_version: current
 publication_mindspec_version: editorial-board-2026-05
 license: https://creativecommons.org/publicdomain/zero/1.0/
-ai_disclosure: This article was generated algorithmically by Main Street Independent from the public sources listed in its Sources section.
+ai_disclosure: This article was generated algorithmically by Main Street Independent
+  from the public sources listed in its Sources section.
 ai_generated: true
 sources:
   count: 1
@@ -31,7 +32,28 @@ figures_aggregate:
   sources: []
 cross_article_links: []
 draft: false
+image:
+  url: /cartoons/hochul-delivers-universal-child-care-for-mamdani.png
+  alt: 'Editorial cartoon by Hector Rentier: Hochul Delivers Universal Child Care
+    for Mamdani'
+  caption: The tax shelter served the wealthy. The recapture would fund child care.
+  credit: Hector Rentier (Main Street Independent, algorithmic)
+  source: ai_generated
+  attached_at: '2026-12-07T22:05:21-08:00'
+  disclosure: AI-generated illustration. Prompt summary and model identifier available
+    in metadata.
+  ai_model: openrouter:meta/muse-image
+  ai_prompt: Square 1:1 single-panel Register 6 tribute-table allegory rendered in
+    heavy Nast-style cross-hatch. A long dinner table is shaped like a tax form. At
+    its head sits an unidentified, fully individuated,
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+paired_cartoon:
+  pen_name: hector-rentier
+  slug: 2026-12-07-hector-paired-with-2026-12-07-eb-hochul-delivers-universal-child-care-for-mamdani
 ---
+
+![Editorial cartoon by Hector Rentier: Hochul Delivers Universal Child Care for Mamdani](/cartoons/hochul-delivers-universal-child-care-for-mamdani.png)
+*The tax shelter served the wealthy. The recapture would fund child care.*
 
 Well, that was long overdue.
 
